@@ -26,6 +26,8 @@ var Progress = (function () {
 
   // Each person has their own copy in the browser. Without a name, the old single key is used.
   var USERS = ['Prathamesh', 'Mukesh', 'Kirti', 'Ruchi', 'Suraj'], USER_KEY = 'pyq_user';
+  var TITLES = { Prathamesh: 'sir', Mukesh: 'sir', Kirti: 'ma’am', Ruchi: 'ma’am', Suraj: 'sir' };   // shown on the page only; saved data uses the plain name
+  function label(u) { return u ? u + ' ' + TITLES[u] : ''; }
   function user() { try { var u = localStorage.getItem(USER_KEY); return USERS.indexOf(u) !== -1 ? u : null; } catch (e) { return null; } }
   function key() { var u = user(); return u ? KEY + ':' + u : KEY; }
   function setUser(u) {
@@ -233,7 +235,7 @@ var Progress = (function () {
 
   function reset() { localStorage.removeItem(key()); }
 
-  return { USERS: USERS, user: user, setUser: setUser, save: save, merge: merge, mistakes: mistakes, upgradeAttempts: upgradeAttempts,
+  return { USERS: USERS, label: label, user: user, setUser: setUser, save: save, merge: merge, mistakes: mistakes, upgradeAttempts: upgradeAttempts,
            load: load, attempts: attempts, addAttempt: addAttempt, getInProgress: getInProgress,
            setInProgress: setInProgress, clearInProgress: clearInProgress,
            exportFile: exportFile, importFile: importFile, importReport: importReport, exportCode: exportCode, importCode: importCode, readReport: readReport, loadFromRepo: loadFromRepo, reset: reset };

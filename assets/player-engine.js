@@ -166,7 +166,7 @@
         a.paper = cfg.paper; a.refs = refs;
         a.res = qids.map(q => !a.answers[q] ? 's' : questions[q].correctAll.includes(a.answers[q]) ? 'c' : 'w').join('');
       });
-      statusEl.textContent = `${qids.length} questions loaded.` + (Progress.user() ? ` Saving for ${Progress.user()}.` : '');
+      statusEl.textContent = `${qids.length} questions loaded.` + (Progress.user() ? ` Saving for ${Progress.label(Progress.user())}.` : '');
       receiveHandoff(location.hash);
       renderStart();
       if (window.Sync && Sync.on()) Sync.run().then(() => { if (onStart) renderStart(); }).catch(() => {});

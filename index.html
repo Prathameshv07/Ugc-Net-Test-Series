@@ -122,7 +122,7 @@
     const u = Progress.user();
     who.innerHTML = '';
     if (!u) who.add(new Option('Pick your name', ''));
-    Progress.USERS.forEach(n => who.add(new Option(n, n)));
+    Progress.USERS.forEach(n => who.add(new Option(Progress.label(n), n)));
     who.value = u || '';
     document.getElementById('whoMsg').textContent = u ? 'Scores and notes are kept separately for each name.' : 'Pick it before your first test.';
     const on = Sync.on(), last = Sync.last();
