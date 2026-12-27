@@ -17,6 +17,11 @@
   <div class="sub">Each paper is split into 5 daily sets of 30 questions (10 from Paper 1, 20 from Paper 2 · 36 min), in the paper's own order. You can also take Paper 1, Paper 2 or the full mock (3 h). 2 marks per question, no negative marking. Open a test and pick <b>Revise</b> to see every answer.</div>
 
   <div class="progress-bar">
+    <div class="who-row"><label for="whoSel"><b>Who is practising?</b></label>
+      <select id="whoSel" class="btn"></select> <span id="whoMsg" class="meta"></span></div>
+  </div>
+
+  <div class="progress-bar">
     <div><b>Progress</b> <span id="progSummary" class="meta"></span></div>
     <div class="progress-actions">
       <button class="btn" id="exportBtn">⬇ Export file</button>
@@ -34,13 +39,36 @@
       <label class="btn" for="reportInput">⬆ Import report page</label>
       <input type="file" id="reportInput" accept=".html,.htm,.txt" hidden>
     </div>
-    <div id="progMsg" class="meta"></div>
+    <div id="progMsg" class="meta" role="status"></div>
+    <details class="sync-box" id="syncBox">
+      <summary>Sync laptop and phone <span id="syncState" class="meta"></span></summary>
+      <div id="syncOff">
+        <p>Optional. Without it, your progress is saved only in this browser. You need your own free GitHub account.</p>
+        <ol>
+          <li>Pick your name above.</li>
+          <li>Open <a id="tokenLink" target="_blank" rel="noopener" href="https://github.com/settings/personal-access-tokens/new?name=UGC%20NET%20practice%20sync&amp;description=Saves%20my%20practice%20progress%20in%20my%20own%20gist&amp;expires_in=240&amp;gists=write">GitHub's new token page ↗</a> and sign in to <b>your own</b> account.</li>
+          <li>Set the expiry to after your exam.</li>
+          <li>Under <b>Permissions → Account</b>, add <b>Gists: Read and write</b>. Add nothing else.</li>
+          <li>Press <b>Generate token</b>, copy it and paste it here. Do the same on your other device with the same token.</li>
+        </ol>
+        <form id="syncForm" class="handoff-row">
+          <input class="handoff-link" id="syncToken" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Your GitHub token">
+          <button class="btn btn-primary">Turn on sync</button>
+        </form>
+        <p class="meta">The token stays in this browser and is sent only to GitHub. Never share it, and don't use sync on a shared computer. Progress and notes go to a secret gist in your account: it isn't listed, but anyone who has its link can read it.</p>
+      </div>
+      <div id="syncOn" hidden>
+        <p>Progress and notes sync when you open the site, during a test and when you submit.</p>
+        <div class="progress-actions"><button class="btn" id="syncNow">↻ Sync now</button><button class="btn" id="syncStop">Turn off on this device</button></div>
+      </div>
+    </details>
   </div>
 
   <div id="grid" class="test-grid"></div>
 </main>
 <script src="assets/tests-manifest.js"></script>
 <script src="assets/progress.js"></script>
+<script src="assets/sync.js"></script>
 <script src="assets/report-map.js"></script>
 <script>
   const msg = t => { document.getElementById('progMsg').textContent = t; };
@@ -75,9 +103,48 @@
         a.innerHTML = `<span>${t.title.split(' · ')[1]}</span><span class="meta">${status}</span>`;
         card.appendChild(a);
       });
+      const paper = groups[cat][0].paper, redo = 'redo-' + paper;
+      const left = paper ? Progress.mistakes(paper).length : 0;
+      if (left) {
+        const a = document.createElement('a');
+        a.className = 'redo-link';
+        a.href = `player.html?test=${encodeURIComponent(redo)}`;
+        a.innerHTML = `<span>↻ Redo mistakes</span><span class="meta">${data.inProgress[redo] ? '⏸ unfinished · ' : ''}${left} question${left === 1 ? '' : 's'}</span>`;
+        card.appendChild(a);
+      }
       grid.appendChild(card);
     });
   }
+
+  // ---- names and sync ----
+  const who = document.getElementById('whoSel');
+  function drawWho() {
+    const u = Progress.user();
+    who.innerHTML = '';
+    if (!u) who.add(new Option('Pick your name', ''));
+    Progress.USERS.forEach(n => who.add(new Option(n, n)));
+    who.value = u || '';
+    document.getElementById('whoMsg').textContent = u ? 'Scores and notes are kept separately for each name.' : 'Pick it before your first test.';
+    const on = Sync.on(), last = Sync.last();
+    document.getElementById('syncOff').hidden = on;
+    document.getElementById('syncOn').hidden = !on;
+    document.getElementById('syncState').textContent = !on ? '· off' : '· on' + (last ? ', last ' + new Date(last).toLocaleString([], { dateStyle: 'medium', timeStyle: 'short' }) : '');
+  }
+  function sync(p, okText) {
+    msg('Syncing…');
+    return p.then(() => { render(); msg(okText); }).catch(e => msg('Sync failed: ' + e.message + ' Your progress is safe in this browser.')).finally(drawWho);
+  }
+  who.onchange = () => { Progress.setUser(who.value); msg(''); drawWho(); render(); if (Sync.on()) sync(Sync.run(), 'Synced.'); };
+  document.getElementById('syncForm').onsubmit = e => {
+    e.preventDefault();
+    const box = document.getElementById('syncToken'), t = box.value.trim();
+    if (!Progress.user()) { msg('Pick your name first.'); return; }
+    if (!t) { msg('Paste your token first.'); return; }
+    box.value = '';
+    sync(Sync.start(t), 'Sync is on.');
+  };
+  document.getElementById('syncNow').onclick = () => sync(Sync.run(), 'Synced.');
+  document.getElementById('syncStop').onclick = () => { Sync.stop(); drawWho(); msg('Sync is off on this device. Your progress is still here.'); };
 
   document.getElementById('exportBtn').onclick = () => { Progress.exportFile(); msg('Saved progress.json — keep it in Drive or upload it to the repo’s progress/ folder.'); };
   document.getElementById('importInput').onchange = e => {
@@ -111,7 +178,9 @@
       msg(`Combo Test ${sel.value} report imported — Paper 1: ${s.p1}; Paper 2: ${s.p2}.`);
     }).catch(err => msg('Report import failed: ' + err.message)).finally(() => { e.target.value = ''; });
   };
+  drawWho();
   render();
+  if (Sync.on()) sync(Sync.run(), 'Synced.');
 </script>
 </body>
 </html>

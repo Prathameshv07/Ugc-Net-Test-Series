@@ -5,7 +5,7 @@
 
 For every question it keeps the text, options, answer and topic, and
   - removes the source site's explanation and puts ours in its place, from tools/fixes/<paper>-why.md
-    (one "# n" heading per question: Paper 1 first, then "## Paper 2"), with a small link to the source,
+    (one "# n" heading per question: Paper 1 first, then "## Paper 2"),
   - escapes * and $ in options, so formulas are not shown as italics or maths,
   - applies the hand-checked corrections and notes in tools/fixes/<paper>.json.
 It then checks the result and lists every problem. It never guesses an answer.
@@ -63,7 +63,7 @@ def main(paper):
                     '**Topic:** ' + (topic[1].strip() if topic else ''),
                     '**Source:** %s · Paper %s · %s' % (fx['name'], tag[1], qid), '']
             if f.get('note'): out += ['> **⚠ Note:** ' + f['note'], '']
-            out += [why[tag].get(qid, ''), '', '<small><a href="%s" target="_blank" rel="noopener">Compare on TheWholeTest (Paper %s, Question %s) ↗</a></small>' % (fx['explain'][tag], tag[1], qid[1:]), '']
+            out += [why[tag].get(qid, ''), '']
         if len(q) != EXPECT[tag]: problems.append('%s: %d questions, expected %d' % (tag, len(q), EXPECT[tag]))
         for k in set(fixes) - set(q): problems.append('%s: fix for missing %s' % (tag, k))
         path = os.path.join(ROOT, 'pyq-papers', '%s-%s.md' % (paper, tag))

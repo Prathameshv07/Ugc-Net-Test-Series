@@ -11,7 +11,7 @@ PYQ_PAPERS.forEach(function (p) {
   function add(tag, title, minutes, parts) {
     TESTS_MANIFEST.push({
       slug: 'pyq-' + p.id + '-' + tag, title: p.name + ' · ' + title, category: p.name + ' (' + p.session + ')',
-      parts: parts,                                             // [{ file, from, to }] question numbers, inclusive
+      paper: p.id, parts: parts,                                             // [{ file, from, to }] question numbers, inclusive
       questions: parts.reduce(function (n, x) { return n + x.to - x.from + 1; }, 0),
       minutes: minutes, marksPerQuestion: 2, negativeMarking: 0
     });

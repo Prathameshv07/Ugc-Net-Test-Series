@@ -283,3 +283,21 @@ table{ display:block; overflow-x:auto; width:auto; max-width:100%; }
 /* ---- time per question ---- */
 .time-grid{ display:grid; grid-template-columns:repeat(auto-fit, minmax(120px, 1fr)); gap:10px; }
 .time-line{ font-size:12px; color:var(--muted); margin-top:8px; overflow-wrap:anywhere; }
+
+/* ---- names, sync, notes, guessed / no idea, mock reminders ---- */
+[hidden]{ display:none !important; }
+.who-row{ display:flex; gap:10px; align-items:center; flex-wrap:wrap; }
+.sync-box{ font-size:14px; }
+.sync-box summary{ cursor:pointer; color:var(--accent); }
+.sync-box ol{ padding-left:1.3em; line-height:1.6; }
+.redo-link{ border-color:var(--warn) !important; }
+.how-row{ display:flex; gap:8px; margin:4px 0 10px; }
+.how-row .btn{ margin-left:0; min-height:34px; }
+.how-btn.on{ background:var(--warn); border-color:var(--warn); color:#fff; }
+.tag.how{ background:rgba(184,121,43,.15); color:var(--warn); }
+.note-box{ width:100%; font:inherit; font-size:16px; padding:9px 11px; border:1px solid var(--line); border-radius:8px; background:var(--paper); color:inherit; resize:vertical; }
+.note-box:disabled{ opacity:.55; }
+.my-note{ margin-top:10px; padding:8px 12px; border-left:3px solid var(--accent); background:var(--paper); font-size:14.5px; white-space:pre-wrap; overflow-wrap:anywhere; }
+.time-alert{ position:fixed; left:50%; top:76px; transform:translateX(-50%); z-index:40; width:min(460px, calc(100vw - 24px));
+  background:var(--surface); border:2px solid var(--warn); border-radius:10px; padding:12px 14px; box-shadow:0 6px 24px rgba(0,0,0,.25); display:grid; gap:8px; }
+.time-alert .btn-small{ margin:0 8px 0 0; }

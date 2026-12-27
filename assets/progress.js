@@ -6,7 +6,9 @@
      tests: {
        "<slug>": { attempts: [ { id, date, correct, wrong, skipped, total, marks,
                                  maxMarks, timeTakenSec, answers: {Q1:"B",...},
-                                 topics: { "<topic>": {correct,wrong,skipped,total} } } ] }
+                                 topics: { "<topic>": {correct,wrong,skipped,total} },
+                                 paper, refs: ["p2:41",...], res: "cwsc...",       // question, c/w/s
+                                 how: {Q3:"guess"|"noidea"}, notes: {Q3:"..."} } ] }
      },
      inProgress: {
        "<slug>": { answers, visited, current, remainingMs, savedAt }
@@ -22,11 +24,22 @@ var Progress = (function () {
   var KEY = 'combo_progress_v1';
   var REPO_FILE = 'progress/progress.json';   // optional copy kept in the repo
 
+  // Each person has their own copy in the browser. Without a name, the old single key is used.
+  var USERS = ['Prathamesh', 'Mukesh', 'Kirti', 'Ruchi', 'Suraj'], USER_KEY = 'pyq_user';
+  function user() { try { var u = localStorage.getItem(USER_KEY); return USERS.indexOf(u) !== -1 ? u : null; } catch (e) { return null; } }
+  function key() { var u = user(); return u ? KEY + ':' + u : KEY; }
+  function setUser(u) {
+    if (USERS.indexOf(u) === -1) return;
+    var old = localStorage.getItem(KEY), mine = localStorage.getItem(KEY + ':' + u);
+    localStorage.setItem(USER_KEY, u);
+    if (old && !mine) { localStorage.setItem(KEY + ':' + u, old); localStorage.removeItem(KEY); }   // keep what was done before names
+  }
+
   function empty() { return { app: 'ugc-net-combo', version: 1, updated: null, tests: {}, inProgress: {} }; }
 
   function load() {
     var data;
-    try { data = JSON.parse(localStorage.getItem(KEY)) || empty(); } catch (e) { data = empty(); }
+    try { data = JSON.parse(localStorage.getItem(key())) || empty(); } catch (e) { data = empty(); }
     data.tests = data.tests || {}; data.inProgress = data.inProgress || {};
     // one-time migration of the old "last score only" record
     try {
@@ -46,7 +59,7 @@ var Progress = (function () {
 
   function save(data) {
     data.updated = new Date().toISOString();
-    try { localStorage.setItem(KEY, JSON.stringify(data)); } catch (e) { console.warn('could not save progress', e); }
+    try { localStorage.setItem(key(), JSON.stringify(data)); } catch (e) { console.warn('could not save progress', e); }
   }
 
   function attempts(slug) { var t = load().tests[slug]; return t ? t.attempts : []; }
@@ -62,8 +75,40 @@ var Progress = (function () {
   }
 
   function getInProgress(slug) { return load().inProgress[slug] || null; }
-  function setInProgress(slug, state) { var d = load(); state.savedAt = new Date().toISOString(); d.inProgress[slug] = state; save(d); }
+  function setInProgress(slug, state) { var d = load(); state.savedAt = state.savedAt || new Date().toISOString(); d.inProgress[slug] = state; save(d); }
   function clearInProgress(slug) { var d = load(); delete d.inProgress[slug]; save(d); }
+
+  // fills in fields that attempts saved by an older version don't have
+  function upgradeAttempts(slug, fn) {
+    var d = load(), t = d.tests[slug], changed = false;
+    if (t) t.attempts.forEach(function (a) { if (a.answers && !a.res) { fn(a); changed = true; } });
+    if (changed) save(d);
+  }
+
+  // Every question of a paper whose LATEST result is wrong, skipped, guessed or no idea.
+  // Longest-ago first, so repeated redo sets work through all of them.
+  function mistakes(paper) {
+    var d = load(), all = [], last = {};
+    Object.keys(d.tests).forEach(function (slug) { d.tests[slug].attempts.forEach(function (a) { if (a.paper === paper && a.refs && a.res) all.push(a); }); });
+    all.sort(function (x, y) { return String(x.date || '').localeCompare(String(y.date || '')); });
+    all.forEach(function (a, n) {
+      a.refs.forEach(function (ref, i) {
+        var q = 'Q' + (i + 1), was = last[ref];
+        last[ref] = { ref: ref, n: n, i: i, result: a.res[i], given: (a.answers || {})[q] || null, how: (a.how || {})[q] || null,
+                      note: (a.notes || {})[q] || (was && was.note) || '' };
+      });
+    });
+    return Object.keys(last).map(function (r) { return last[r]; })
+      .filter(function (m) { return m.result !== 'c' || m.how; })
+      .sort(function (x, y) { return x.n - y.n || x.i - y.i; });
+  }
+
+  // numbers from a file or a gist end up in the page, so make sure they really are numbers
+  function clean(a) {
+    ['correct', 'wrong', 'skipped', 'total', 'marks', 'maxMarks', 'timeTakenSec'].forEach(function (k) { if (a[k] != null) a[k] = +a[k] || 0; });
+    a.id = String(a.id);
+    return a;
+  }
 
   // ---- merge two progress objects (used by import and repo-load) ----
   function merge(base, incoming) {
@@ -71,13 +116,18 @@ var Progress = (function () {
     Object.keys(incoming.tests).forEach(function (slug) {
       var into = base.tests[slug] = base.tests[slug] || { attempts: [] };
       var have = {}; into.attempts.forEach(function (a) { have[a.id] = true; });
-      (incoming.tests[slug].attempts || []).forEach(function (a) { if (!have[a.id]) { into.attempts.push(a); have[a.id] = true; } });
+      (incoming.tests[slug].attempts || []).forEach(function (a) { if (!have[a.id]) { into.attempts.push(clean(a)); have[a.id] = true; } });
       into.attempts.sort(function (x, y) { return String(x.date || '').localeCompare(String(y.date || '')); });
     });
     // unfinished tests: keep whichever copy was saved most recently
     Object.keys(incoming.inProgress || {}).forEach(function (slug) {
       var a = base.inProgress[slug], b = incoming.inProgress[slug];
       if (!a || String(b.savedAt) > String(a.savedAt)) base.inProgress[slug] = b;
+    });
+    // ... but not one that was already submitted on another device
+    Object.keys(base.inProgress).forEach(function (slug) {
+      var at = (base.tests[slug] || { attempts: [] }).attempts, saved = String(base.inProgress[slug].savedAt || '');
+      if (at.some(function (a) { return String(a.date || '') > saved; })) delete base.inProgress[slug];
     });
     return base;
   }
@@ -181,9 +231,10 @@ var Progress = (function () {
     return p.then(function (bytes) { var data = merge(load(), JSON.parse(new TextDecoder().decode(bytes))); save(data); return data; });
   }
 
-  function reset() { localStorage.removeItem(KEY); }
+  function reset() { localStorage.removeItem(key()); }
 
-  return { load: load, attempts: attempts, addAttempt: addAttempt, getInProgress: getInProgress,
+  return { USERS: USERS, user: user, setUser: setUser, save: save, merge: merge, mistakes: mistakes, upgradeAttempts: upgradeAttempts,
+           load: load, attempts: attempts, addAttempt: addAttempt, getInProgress: getInProgress,
            setInProgress: setInProgress, clearInProgress: clearInProgress,
            exportFile: exportFile, importFile: importFile, importReport: importReport, exportCode: exportCode, importCode: importCode, readReport: readReport, loadFromRepo: loadFromRepo, reset: reset };
 })();
