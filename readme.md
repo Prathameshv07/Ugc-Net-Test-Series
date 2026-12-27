@@ -29,7 +29,7 @@ tools/
 
 Each question is stored once. The daily sets (10 Paper 1 + 20 Paper 2, 36 min, in the paper's own order), Paper 1, Paper 2 and the full mock are all read from the same two files.
 
-To add a paper: run `python3 tools/restore_paper.py <paper>`, fix what it lists, then add one line to `PYQ_PAPERS` in `assets/tests-manifest.js`.
+To add a paper: run `python3 tools/restore_paper.py <paper>`, fix what it lists, then add one line to `PYQ_PAPERS` in `assets/tests-manifest.js`. Add `sets: false` to that line to show only Paper 1, Paper 2 and the full mock, without daily sets.
 
 Each paper file is Markdown: `## Qn` (question), `## Qn - Options`, then `## Qn - Hint` holding `**Answer:**` (or `A, C` when several are accepted), `**Topic:**`, `**Source:**` and our own explanation. Orange "⚠ Note" boxes mark questions where the key or the question itself looks wrong.
 

@@ -1,0 +1,152 @@
+{
+ "name": "UGC NET Jun 2023 (17 Jun, Shift 1)",
+ "p1": {},
+ "p2": {
+  "Q51": {
+   "note": "The input symbols on the arrows are not given in the source. The answer needs matching arrows to carry the same symbols."
+  },
+  "Q52": {
+   "note": "No option is right. The grammar gives only one string, “abe”, of length 3. The paper prints the grammar exactly like this, so nothing explains the key's 5. Don't learn a rule from this one."
+  },
+  "Q57": {
+   "note": "Statement D is also true, so all four statements are true, and that is not an option. The key accepts only A, B and C."
+  },
+  "Q68": {
+   "note": "The question says 512 **bytes**, which would take 409.6 μs. The key's 51.2 μs is for 512 **bits**, the smallest Ethernet frame."
+  },
+  "Q81": {
+   "note": "As printed, with + (OR) in the middle, F = P + Q′, which is not an option. The key fits only if the middle + is ⊕."
+  },
+  "Q89": {
+   "note": "In Statement II, the time should be O(2^(n^k)). As printed, 2^k with a constant k is just a constant. The key treats it as correct."
+  },
+  "Q84": {
+   "sub": [
+    [
+     "\n\nThe first byte (45) splits into a version of 4 and an IHL of 5, giving a header length of 5 x 4 = 20 bytes. The next two bytes (00 54) give the total datagram length as 0x0054 = 84 bytes. The flags and fragment offset bytes (00 00) show no fragmentation. The Time to Live byte (20) equals 0x20 = 32. The protocol byte (06) equals 6, which identifies TCP.",
+     ""
+    ]
+   ]
+  },
+  "Q85": {
+   "sub": [
+    [
+     "\n\nThe first byte (45) splits into a version of 4 and an IHL of 5, giving a header length of 5 x 4 = 20 bytes. The next two bytes (00 54) give the total datagram length as 0x0054 = 84 bytes. The flags and fragment offset bytes (00 00) show no fragmentation. The Time to Live byte (20) equals 0x20 = 32. The protocol byte (06) equals 6, which identifies TCP.",
+     ""
+    ]
+   ]
+  },
+  "Q86": {
+   "sub": [
+    [
+     "\n\nThe first byte (45) splits into a version of 4 and an IHL of 5, giving a header length of 5 x 4 = 20 bytes. The next two bytes (00 54) give the total datagram length as 0x0054 = 84 bytes. The flags and fragment offset bytes (00 00) show no fragmentation. The Time to Live byte (20) equals 0x20 = 32. The protocol byte (06) equals 6, which identifies TCP.",
+     ""
+    ]
+   ]
+  },
+  "Q87": {
+   "sub": [
+    [
+     "\n\nThe first byte (45) splits into a version of 4 and an IHL of 5, giving a header length of 5 x 4 = 20 bytes. The next two bytes (00 54) give the total datagram length as 0x0054 = 84 bytes. The flags and fragment offset bytes (00 00) show no fragmentation. The Time to Live byte (20) equals 0x20 = 32. The protocol byte (06) equals 6, which identifies TCP.",
+     ""
+    ]
+   ]
+  },
+  "Q91": {
+   "sub": [
+    [
+     "\n\nThe first byte (45) splits into a version of 4 and an IHL of 5, giving a header length of 5 x 4 = 20 bytes. The next two bytes (00 54) give the total datagram length as 0x0054 = 84 bytes. The flags and fragment offset bytes (00 00) show no fragmentation. The Time to Live byte (20) equals 0x20 = 32. The protocol byte (06) equals 6, which identifies TCP.",
+     ""
+    ]
+   ]
+  },
+  "Q2": {
+   "sub": [
+    [
+     "\n\nList I to List II matching for FFT and polynomial algorithm running times",
+     ""
+    ]
+   ]
+  },
+  "Q11": {
+   "sub": [
+    [
+     "\n\nList I to List II matching for Fibonacci computation and bitonic tour running times",
+     ""
+    ]
+   ]
+  },
+  "Q35": {
+   "sub": [
+    [
+     "\n\nAI concepts to match with their associated terms",
+     ""
+    ]
+   ]
+  },
+  "Q40": {
+   "sub": [
+    [
+     "\n\nSet expressions to match with their equivalent forms",
+     ""
+    ]
+   ]
+  },
+  "Q46": {
+   "sub": [
+    [
+     "\n\nRAID levels to match with their parity technique",
+     ""
+    ]
+   ]
+  },
+  "Q58": {
+   "sub": [
+    [
+     "\n\nList I / List II: computer graphics representation techniques",
+     ""
+    ]
+   ]
+  },
+  "Q69": {
+   "sub": [
+    [
+     "\n\nList I / List II: operating system synchronization and memory concepts",
+     ""
+    ]
+   ]
+  },
+  "Q70": {
+   "sub": [
+    [
+     "\n\nList I / List II: OSI layer functions",
+     ""
+    ]
+   ]
+  },
+  "Q72": {
+   "sub": [
+    [
+     "\n\nList I / List II: PERT and CPM project management concepts",
+     ""
+    ]
+   ]
+  },
+  "Q83": {
+   "sub": [
+    [
+     "\n\nWireless and mobile technologies with their defining descriptions",
+     ""
+    ]
+   ]
+  },
+  "Q100": {
+   "sub": [
+    [
+     "\n\nSoftware testing types with their definitions",
+     ""
+    ]
+   ]
+  }
+ }
+}
