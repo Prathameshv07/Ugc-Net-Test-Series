@@ -1,8 +1,8 @@
 /* ==========================================================================
    Universal test player. One page (player.html) + this engine handles every
    test. Reads ?test=<slug> from the URL, looks up that slug in
-   TESTS_MANIFEST (assets/tests-manifest.js), fetches the test's ONE
-   Markdown file (question + options + hint + answer + explanation, all
+   TESTS_MANIFEST (assets/tests-manifest.js), fetches the test's Markdown
+   file, or question ranges from several files (question + options + hint + answer + explanation, all
    together per question), and renders everything: start screen, timed
    attempt, and untimed revise mode.
 
@@ -136,10 +136,17 @@
   let qtime = {};
   let endsAt = null, timerHandle = null, submitted = false;
 
-  fetch(cfg.file)
-    .then(r => { if (!r.ok) throw new Error('fetch failed'); return r.text(); })
-    .then(text => {
-      questions = parseTestMd(text);
+  // A test is either one whole file (cfg.file) or question ranges from several files (cfg.parts).
+  // Ranges are renumbered Q1, Q2, ... in order; each question's Source line keeps its paper number.
+  const parts = cfg.parts || [{ file: cfg.file, from: 1, to: Infinity }];
+  Promise.all(parts.map(p => fetch(p.file).then(r => { if (!r.ok) throw new Error('fetch failed'); return r.text(); })))
+    .then(texts => {
+      let n = 0;
+      texts.forEach((text, i) => {
+        const all = parseTestMd(text), p = parts[i];
+        Object.keys(all).filter(q => qidNum(q) >= p.from && qidNum(q) <= p.to).sort((a, b) => qidNum(a) - qidNum(b))
+          .forEach(q => { n++; questions[cfg.parts ? 'Q' + n : q] = all[q]; });
+      });
       qids = Object.keys(questions).sort((a, b) => qidNum(a) - qidNum(b));
       statusEl.textContent = `${qids.length} questions loaded.`;
       receiveHandoff(location.hash);
@@ -147,7 +154,7 @@
     })
     .catch(err => {
       statusEl.textContent = '';
-      root.innerHTML = `<div class="notice">Couldn't load ${escapeHtml(cfg.file)}. If you're testing locally by
+      root.innerHTML = `<div class="notice">Couldn't load ${escapeHtml(parts.map(p => p.file).join(', '))}. If you're testing locally by
         double-clicking this file, that won't work — run a local server
         (<code>python3 -m http.server</code>) or use GitHub Pages.</div>`;
     });

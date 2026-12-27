@@ -1,6 +1,6 @@
-# UGC NET · Combo Test Series
+# UGC NET CS · Previous Year Papers
 
-A personal, static mock-test site for the 10 coaching-class combo tests (Paper 1 + Paper 2). No backend and no build step: it runs on GitHub Pages.
+A personal, static mock-test site for UGC NET Computer Science previous year papers: 30 questions a day, plus Paper 1, Paper 2 and full mocks. No backend and no build step: it runs on GitHub Pages.
 
 ## Folder structure
 
@@ -10,18 +10,27 @@ player.html             — the test player (?test=<slug>)
 assets/
   quiz-style.css        — styles
   player-engine.js      — loads a test's Markdown file, runs timer, scoring, revise mode
-  tests-manifest.js     — list of the 30 tests (10 × Paper 1 / Paper 2 / Full)
+  tests-manifest.js     — list of papers; builds the 8 tests of each paper from one line
   progress.js           — saving, history, export / import of progress.json, report import
-  report-map.js         — coaching question numbers → this site's numbers, key and topics
+  report-map.js         — only for the old combo tests' report import
 progress/               — optional place to upload your progress.json
-tests/
-  combo-NN-p1.md        — Paper 1 of combo test NN
-  combo-NN-p2.md        — Paper 2
-  combo-NN-full.md      — both papers together (3-hour mock)
-  img/tN/               — figures used by test N
+pyq-papers/
+  <paper>-p1.md         — Paper 1 (50 questions)
+  <paper>-p2.md         — Paper 2 (100 questions)
+  img/<paper>/          — figures, redrawn
+tools/
+  restore_paper.py      — brings a paper back from this repo's Git history and checks it
+  fixes/<paper>.json    — hand-checked corrections and notes for that paper
+  fixes/<paper>-why.md  — our own explanations, one per question
 ```
 
-Each test is one Markdown file: `## Qn` (question), `## Qn - Options`, then `## Qn - Hint` holding `**Answer:**`, `**Topic:**` and the explanation. Orange "⚠ Note" boxes mark questions where the coaching key or the question itself looks wrong.
+## Papers and tests
+
+Each question is stored once. The daily sets (10 Paper 1 + 20 Paper 2, 36 min, in the paper's own order), Paper 1, Paper 2 and the full mock are all read from the same two files.
+
+To add a paper: run `python3 tools/restore_paper.py <paper>`, fix what it lists, then add one line to `PYQ_PAPERS` in `assets/tests-manifest.js`.
+
+Each paper file is Markdown: `## Qn` (question), `## Qn - Options`, then `## Qn - Hint` holding `**Answer:**` (or `A, C` when several are accepted), `**Topic:**`, `**Source:**`, our own explanation and a small link to the source site. Orange "⚠ Note" boxes mark questions where the key or the question itself looks wrong.
 
 ## During a test
 
@@ -46,7 +55,7 @@ Every question's visits are logged with start and end time (time away from the t
 - **One file for everything:** **⬇ Export file** downloads `progress.json` with all tests' attempts and any unfinished test. **⬆ Import file** merges a file back in, on any device. Merging never duplicates or deletes attempts, so phone and laptop files can be combined.
 - **Repo copy (optional):** upload your exported `progress.json` into the `progress/` folder of this repo (GitHub website or app). On another device, press **↻ Load repo copy** to merge it. GitHub Pages can read files from the repo but can't write to them, so uploading the file is a manual step.
 
-- **Coaching report import:** save a test's report page from the coaching site (Ctrl+S → "Webpage, HTML only"), pick the combo test number on the home page and press **⬆ Import report page**. It reads the answer key and your marked answers and adds the attempt to Paper 1, Paper 2 and the full mock of that test. Importing the same page twice adds nothing. Each saved attempt has a **Review** button on the test's start screen that shows your answers against the correct ones with explanations.
+- **Coaching report import (hidden unless combo tests are in the manifest):** save a test's report page from the coaching site (Ctrl+S → "Webpage, HTML only"), pick the combo test number on the home page and press **⬆ Import report page**. It reads the answer key and your marked answers and adds the attempt to Paper 1, Paper 2 and the full mock of that test. Importing the same page twice adds nothing. Each saved attempt has a **Review** button on the test's start screen that shows your answers against the correct ones with explanations.
 
 Everything is stored under one browser key (`combo_progress_v1`) and handled by `assets/progress.js`.
 

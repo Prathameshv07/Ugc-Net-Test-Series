@@ -1,0 +1,93 @@
+{
+ "name": "UGC NET Dec 2018 (20 Dec, Shift 1)",
+ "explain": {
+  "p1": "https://thewholetest.com/ugc-net/pyq/computer-science/2018/december#paper-1-20-1",
+  "p2": "https://thewholetest.com/ugc-net/pyq/computer-science/2018/december#paper-2-20-1"
+ },
+ "p1": {
+  "Q41": {
+   "note": "No option is right. −23 in 9 bits is 111101001. Option B, the key, is −47 in 9 bits, so it is probably a misprint."
+  }
+ },
+ "p2": {
+  "Q7": {
+   "sub": [
+    [
+     "Java function if that",
+     "Java function f that"
+    ]
+   ]
+  },
+  "Q10": {
+   "stem": "Use Kruskal’s algorithm to find the minimum spanning tree of the following graph.\n\n![Weighted graph with a centre vertex joined to eight outer vertices](pyq-papers/img/2018-dec-20-s1/q10.svg)\n\nThe weight of this minimum spanning tree is"
+  },
+  "Q15": {
+   "stem": "Find the boolean expression for the logic circuit shown below.\n\n(1-NAND gate, 2-NOR gate, 3-NOR gate)\n\n![Circuit: gate 1 takes A and B; gate 2 takes NOT A and an unlabelled input; gate 3 takes both outputs and gives Y](pyq-papers/img/2018-dec-20-s1/q15.svg)",
+   "note": "One input of gate 2 has no label in the source figure. Only B gives an answer that is in the options."
+  },
+  "Q29": {
+   "note": "No option is fully right. T2 had not committed, so record (vi) must be **undone** (A back to 15,000), not redone. The key is A."
+  },
+  "Q32": {
+   "sub": [
+    [
+     "a(a + b)*, s = aa*b",
+     "a(a + b)\\*, s = aa\\*b"
+    ]
+   ]
+  },
+  "Q43": {
+   "note": "The question should say that G is 2-colourable (K = 2). For a general K, the options don't follow."
+  },
+  "Q46": {
+   "note": "Debatable. In Q, “clean room” is a legal method against copying, which is different from Cleanroom software engineering. The key treats Q as true."
+  },
+  "Q49": {
+   "note": "The grammar is also left recursive (S → SS), which alone rules out predictive parsing. So C is true as well, but the key accepts only B."
+  },
+  "Q52": {
+   "sub": [
+    [
+     "(iv) to the dynamic",
+     "(iv) Relates to the dynamic"
+    ]
+   ]
+  },
+  "Q54": {
+   "stem": "Which homogeneous 2D matrix transforms figure (a) to figure (b)?\n\n![Figure (a): a house shape standing upright. Figure (b): the same shape turned on its side and stretched](pyq-papers/img/2018-dec-20-s1/q54.svg)"
+  },
+  "Q60": {
+   "note": "This treats 0 as part of L. Since k > 0, a strict automaton must also check that a 1 has been read, which needs one more state."
+  },
+  "Q70": {
+   "note": "By the textbook, the right match is (iv) (i) (iii) (ii), which is not in the options. The key, B, has (a) and (b) swapped."
+  },
+  "Q80": {
+   "note": "Option B is also correct: L1 ∪ L2 is context-free, and removing a regular language keeps it context-free. The key accepts only A."
+  },
+  "Q84": {
+   "stem": "The relations ≤ and &lt; on a boolean algebra are defined as:\n\n- x ≤ y if and only if x ∨ y = y\n- x &lt; y means x ≤ y but x ≠ y\n- x ≥ y means y ≤ x\n- x &gt; y means y &lt; x\n\nConsidering the above definitions, which of the following is not true in the boolean algebra?\n\n(i) If x ≤ y and y ≤ z, then x ≤ z<br>\n(ii) If x ≤ y and y ≤ x, then x = y<br>\n(iii) If x &lt; y and y &lt; z, then x ≤ y<br>\n(iv) If x &lt; y and y &lt; z, then x &lt; y\n\nChoose the correct answer from the code given below:",
+   "note": "As printed, all four statements are true: x < y already gives both (iii) and (iv). The question is probably misprinted, so don't lose time on it."
+  },
+  "Q87": {
+   "note": "Options B and D are identical in the source. The answer, A, is not affected."
+  },
+  "Q89": {
+   "stem": "Use Dual Simplex Method to solve the following problem:\n\nMaximize z = –2x1 – 3x2\n\nsubject to:<br>\nx1 + x2 ≥ 2<br>\n2x1 + x2 ≤ 10<br>\nx1 + x2 ≤ 8<br>\nx1, x2 ≥ 0"
+  },
+  "Q92": {
+   "note": "The formula should use the modules in the **current** release: 940 + 40 − 12 = 968, which gives 0.853. That is not an option, and 0.849 is the nearest."
+  },
+  "Q95": {
+   "sub": [
+    [
+     "men the waiting time",
+     "Then the waiting time"
+    ]
+   ]
+  },
+  "Q88": {
+   "stem": "Consider the following minimax game tree search.\n\n![Game tree with levels MAX, MIN, MAX and sixteen leaves](pyq-papers/img/2018-dec-20-s1/q88.svg)\n\nWhat will be the value propagated at the root?"
+  }
+ }
+}

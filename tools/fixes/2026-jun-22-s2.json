@@ -1,0 +1,48 @@
+{
+ "name": "UGC NET Jun 2026 (22 Jun, Shift 2)",
+ "explain": {
+  "p1": "https://thewholetest.com/ugc-net/pyq/computer-science/2026/june#paper-1-22-2",
+  "p2": "https://thewholetest.com/ugc-net/pyq/computer-science/2026/june#paper-2-22-2"
+ },
+ "p1": {
+  "Q9": {
+   "note": "TheWholeTest says no printed option had the right order, so it rewrote option D. In the real paper, option D may read differently."
+  },
+  "Q16": {
+   "note": "TheWholeTest says “A, C & E” was not among the printed options, so it rewrote option D. In the real paper, option D may read differently."
+  }
+ },
+ "p2": {
+  "Q13": {
+   "note": "Statement D is also false: H₁ − H₂ never contains the identity, so it can't be a subgroup. The key accepts only A."
+  },
+  "Q33": {
+   "note": "Statement D is also incorrect: deterministic context-free languages are not closed under intersection. The key accepts only B."
+  },
+  "Q40": {
+   "note": "No option is strictly right. L₃ is context-sensitive and L₄ is context-free. B is the key's answer."
+  },
+  "Q76": {
+   "note": "Debatable: System V UNIX counts semaphores as an IPC facility too. The key picks D because a semaphore synchronises processes but carries no data."
+  },
+  "Q85": {
+   "note": "Options A and C are identical in the source, so one of them may be misprinted. The answer, B, is not affected."
+  },
+  "Q52": {
+   "stem": "The combination of selection lines for sending input I₁₄ to the output in the following multiplexer is:\n\n![64 × 1 multiplexer: inputs I0 to I63, selection lines S5 to S0, one output](pyq-papers/img/2026-jun-22-s2/q52.svg)"
+  },
+  "Q54": {
+   "stem": "Consider the following neural network.\n\n![Neural network: inputs 0.5, 0.6 and 0.8 with weights 0.5, −0.8 and 1; bias 0.5](pyq-papers/img/2026-jun-22-s2/q54.svg)\n\nWhat will be the net input yᵢₙ and the final output y, if the activation function is a threshold function defined as follows?\n\nf(x) = 1 if x ≥ 1<br>\nf(x) = 0 if x &lt; 1"
+  },
+  "Q70": {
+   "stem": "Which option is the minimum-state DFA of the following?\n\n![DFA with states q0 to q4, and four candidate DFAs](pyq-papers/img/2026-jun-22-s2/q70.svg)"
+  },
+  "Q74": {
+   "stem": "How will the following min-heap appear on inserting the key 32?\n\n![Min-heap, and four candidate heaps](pyq-papers/img/2026-jun-22-s2/q74.svg)",
+   "note": "Heaps (1) and (2) are identical in the original paper too. The answer, C, is not affected."
+  },
+  "Q83": {
+   "stem": "![A triangle on the left of the y axis and its reflected position on the right](pyq-papers/img/2026-jun-22-s2/q83.svg)\n\nThe above figure shows:\n\nA. Reflection of object about x axis.<br>\nB. Reflection of object about y axis.<br>\nC. Reflection of object about x = 0.<br>\nD. Reflection of object about y = 0."
+  }
+ }
+}
