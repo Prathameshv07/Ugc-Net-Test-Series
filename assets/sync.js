@@ -4,7 +4,9 @@
    to api.github.com. It is never written to the repo, the gist, an export
    file or a sync code.
 
-   run(): read the gist -> merge it into this device -> write the result back.
+   Photos of your working go to separate secret gists, one per paper (assets/photos.js).
+
+   run(): send new photos -> read the gist -> merge it into this device -> write the result back.
    Both sides are always merged (Progress.merge), so no attempt is overwritten.
    ========================================================================== */
 var Sync = (function () {
@@ -51,7 +53,10 @@ var Sync = (function () {
     var user = Progress.user(), c = conf(), name = user && fileName(user);
     if (!user || !c.token) return Promise.reject(new Error('Sync is not set up.'));
     function same() { if (Progress.user() !== user) throw new Error('The name was changed during the sync.'); }
-    running = (c.gist ? Promise.resolve(c.gist) : find(c.token, name, 1)).then(function (id) {
+    var photoError = null;
+    running = (window.Photos ? Photos.push(function (m, p, b) { return call(c.token, m, p, b); }, user).catch(function (e) { photoError = e; }) : Promise.resolve()).then(function () {
+      return c.gist || find(c.token, name, 1);
+    }).then(function (id) {
       if (!id) {
         same();
         return call(c.token, 'POST', '/gists', { description: 'UGC NET practice progress (' + user + ')', public: false,
@@ -64,12 +69,13 @@ var Sync = (function () {
         same();
         var data = Progress.load();
         if (remote) { data = Progress.merge(data, remote); Progress.save(data); }
-        if (remote && JSON.stringify([remote.tests, remote.inProgress]) === JSON.stringify([data.tests, data.inProgress])) return id;
+        if (remote && JSON.stringify([remote.tests, remote.inProgress, remote.photos || {}]) === JSON.stringify([data.tests, data.inProgress, data.photos])) return id;
         return call(c.token, 'PATCH', '/gists/' + id, { files: (function (f) { f[name] = { content: JSON.stringify(data) }; return f; })({}) }).then(function () { return id; });
       });
     }).then(function (id) {
       var now = conf();
       if (Progress.user() === user && now.token) { now.gist = id; now.last = new Date().toISOString(); setConf(now); }
+      if (photoError && photoError.status !== 401 && photoError.status !== 403) throw new Error('Scores and notes are synced, but the photos are not: ' + photoError.message);
       return id;
     }).catch(function (e) {
       if (e.status === 404 && c.gist && Progress.user() === user) { var n = conf(); delete n.gist; setConf(n); e.message = 'The saved copy was not found on GitHub. Press Sync now to look again.'; }
@@ -83,5 +89,7 @@ var Sync = (function () {
   function start(token) { setConf({ token: token.trim() }); return run().catch(function (e) { if (e.status === 401 || e.status === 403) stop(); throw e; }); }
   function stop() { localStorage.removeItem(k()); }
 
-  return { on: on, run: run, start: start, stop: stop, last: function () { return conf().last || null; } };
+  function gist(id) { return call(conf().token, 'GET', '/gists/' + encodeURIComponent(id)); }
+
+  return { on: on, run: run, gist: gist, start: start, stop: stop, last: function () { return conf().last || null; } };
 })();

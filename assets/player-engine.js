@@ -203,7 +203,7 @@
         const q = d.q, src = (q.explanation.match(/\*\*Source:\*\*\s*(.+)/) || [, ''])[1];
         const how = d.how === 'guess' ? ' (guessed)' : d.how === 'noidea' ? ' (no idea)' : '';
         return `${i + 1}. ${src}${q.topic ? ' — ' + q.topic : ''}\n${plain(q.stem)}\n` + q.options.map(o => `(${o.letter}) ${plain(o.text)}`).join('\n') +
-          `\nMy answer: ${d.given || 'left blank'}${how}\nCorrect answer: ${q.correctAll.join(' or ')}` + (d.note ? `\nMy note: ${d.note}` : '');
+          `\nMy answer: ${d.given || 'left blank'}${how}\nCorrect answer: ${q.correctAll.join(' or ')}` + (d.note ? `\nMy note: ${d.note}` : '') + (d.photos ? `\nMy written working: I will attach ${d.photos === 1 ? 'a photo' : d.photos + ' photos'}.` : '');
       }).join('\n\n');
   }
   function claudeButton(items) {
@@ -382,7 +382,7 @@
       info.className = 'sub';
       info.textContent = `${all.length} question${all.length === 1 ? '' : 's'} to redo: wrong, skipped, guessed or no idea. A question leaves the list when you get it right without guessing.` + (all.length > 30 ? ' You get 30 at a time.' : '');
       card.appendChild(info);
-      btnRow.append(claudeButton(all.filter(m => bank[m.ref]).map(m => ({ q: bank[m.ref], given: m.given, how: m.how, note: m.note }))));
+      btnRow.append(claudeButton(all.filter(m => bank[m.ref]).map(m => ({ q: bank[m.ref], given: m.given, how: m.how, note: m.note, photos: Photos.list(cfg.paper, m.ref).length }))));
     } else btnRow.append(reviseBtn);
     if (handoffNote) {
       const note = document.createElement('div');
@@ -450,13 +450,15 @@
     let alerted = [];
     // time of your last action, not of the autosave: a test left open on one device must not look newer
     let touched = new Date().toISOString();
+    // pictures from an earlier attempt stay hidden until the review, they can show the answer
+    const startedAt = (resume && resume.startedAt) || touched;
     const touch = () => { touched = new Date().toISOString(); };
     function saveState() {
       if (submitted || !endsAt) return;
       // include the still-running visit in the saved copy without splitting it
       const snap = JSON.parse(JSON.stringify(qtime));
       if (segQid && Date.now() - segStart >= 1000) (snap[segQid] = snap[segQid] || []).push([Math.round(segStart / 1000), Math.round(Date.now() / 1000)]);
-      Progress.setInProgress(slug, { answers: userAnswers, visited, marked: flagged, notes, how, refs: redoPaper ? refs : undefined, savedAt: touched, qtime: snap, current, remainingMs: Math.max(0, endsAt - Date.now()) });
+      Progress.setInProgress(slug, { answers: userAnswers, visited, marked: flagged, notes, how, refs: redoPaper ? refs : undefined, savedAt: touched, startedAt, qtime: snap, current, remainingMs: Math.max(0, endsAt - Date.now()) });
     }
     window.onpagehide = saveState;
     document.onvisibilitychange = () => {
@@ -527,6 +529,7 @@
           <button class="btn btn-small how-btn" type="button" data-how="noidea" title="Shortcut: N">🤷 No idea</button>
         </div>
         <textarea class="note-box" rows="2" maxlength="600" aria-label="Your note for this question"></textarea>
+        <div class="photo-slot"></div>
         ${q.hint ? `<button class="hint-toggle" type="button">💡 Hint</button><div class="hint-content" hidden>${renderMd(q.hint)}</div>` : ''}`;
       const optsWrap = qCard.querySelector('.options');
       q.options.forEach(opt => {
@@ -550,11 +553,22 @@
       noteBox.value = notes[qid] || '';
       noteBox.oninput = () => { touch(); if (noteBox.value.trim()) notes[qid] = noteBox.value; else delete notes[qid]; };
       noteBox.onchange = saveState;
+      let pics = null;
+      const drawPics = () => {
+        if (!refs) return;
+        pics = Photos.row({ paper: cfg.paper, ref: refs[current], since: startedAt, canAdd: how[qid] !== 'noidea', onChange: () => { touch(); saveState(); } });
+        qCard.querySelector('.photo-slot').replaceChildren(pics);
+      };
+      noteBox.onpaste = e => {
+        const f = [...((e.clipboardData && e.clipboardData.files) || [])].find(x => x.type.startsWith('image/'));
+        if (f && pics) { e.preventDefault(); pics.take(f); }
+      };
       const drawHow = () => {
         qCard.querySelectorAll('.how-btn').forEach(b => { const on = how[qid] === b.dataset.how; b.classList.toggle('on', on); b.setAttribute('aria-pressed', on); });
         noteBox.disabled = how[qid] === 'noidea';
         noteBox.placeholder = how[qid] === 'noidea' ? 'Note is off for "No idea"'
           : how[qid] === 'guess' ? 'Which two options were you guessing between, and why?' : 'Note (optional): why this option, or which two confuse you';
+        drawPics();
       };
       qCard.querySelectorAll('.how-btn').forEach(b => { b.onclick = () => {
         if (how[qid] === b.dataset.how) delete how[qid]; else how[qid] = b.dataset.how;
@@ -832,7 +846,7 @@
     if (toFix.length) {
       const act = document.createElement('div');
       act.className = 'review-filter';
-      act.appendChild(claudeButton(toFix.map(d => ({ q: questions[d.qid], given: d.given, how: d.how, note: d.note }))));
+      act.appendChild(claudeButton(toFix.map(d => ({ q: questions[d.qid], given: d.given, how: d.how, note: d.note, photos: refs ? Photos.list(cfg.paper, refs[qids.indexOf(d.qid)]).length : 0 }))));
       if (refs) {
         const left = Progress.mistakes(cfg.paper).length;
         if (left) {
@@ -852,7 +866,7 @@
 
     function draw() {
       filterRow.innerHTML = '';
-      [['all', 'All'], ['wrong', 'Wrong only'], ['skipped', 'Skipped only'], ['marked', 'Marked'], ['how', 'Guessed / No idea'], ['noted', 'With notes'], ['slow', 'Slowest first']].forEach(([key, label]) => {
+      [['all', 'All'], ['wrong', 'Wrong only'], ['skipped', 'Skipped only'], ['marked', 'Marked'], ['how', 'Guessed / No idea'], ['noted', 'With notes or photos'], ['slow', 'Slowest first']].forEach(([key, label]) => {
         const b = document.createElement('button');
         b.className = 'btn' + (filter === key ? ' btn-primary' : '');
         b.textContent = label;
@@ -861,7 +875,7 @@
       });
       listWrap.innerHTML = '';
       const shown = filter === 'slow' ? detail.slice().sort((a, b) => secOf(b.visits) - secOf(a.visits))
-        : detail.filter(d => filter === 'all' || (filter === 'marked' ? d.marked : filter === 'how' ? d.how : filter === 'noted' ? d.note : d.outcome === filter));
+        : detail.filter(d => filter === 'all' || (filter === 'marked' ? d.marked : filter === 'how' ? d.how : filter === 'noted' ? d.note || (refs && Photos.list(cfg.paper, refs[qids.indexOf(d.qid)]).length) : d.outcome === filter));
       shown.forEach(d => {
         const q = questions[d.qid];
         const item = document.createElement('div');
@@ -893,6 +907,10 @@
           const nt = document.createElement('div'); nt.className = 'my-note';
           nt.textContent = 'Your note: ' + d.note;
           item.appendChild(nt);
+        }
+        if (refs) {
+          const lab = document.createElement('div'); lab.className = 'photo-label meta'; lab.textContent = 'Your working on paper';
+          item.append(lab, Photos.row({ paper: cfg.paper, ref: refs[qids.indexOf(d.qid)], onChange: () => { if (window.Sync && Sync.on()) Sync.run().catch(() => {}); } }));
         }
         if (d.explanation) {
           const ex = document.createElement('div'); ex.className = 'explain';

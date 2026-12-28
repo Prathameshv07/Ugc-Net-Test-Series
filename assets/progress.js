@@ -12,7 +12,8 @@
      },
      inProgress: {
        "<slug>": { answers, visited, current, remainingMs, savedAt }
-     }
+     },
+     photos: { "<id>": { p: paper, r: "p2:41", d: date, g: gist, x: deleted } }   // the pictures are in assets/photos.js
    }
 
    It is kept in the browser (localStorage) automatically, and can be
@@ -37,12 +38,12 @@ var Progress = (function () {
     if (old && !mine) { localStorage.setItem(KEY + ':' + u, old); localStorage.removeItem(KEY); }   // keep what was done before names
   }
 
-  function empty() { return { app: 'ugc-net-combo', version: 1, updated: null, tests: {}, inProgress: {} }; }
+  function empty() { return { app: 'ugc-net-combo', version: 1, updated: null, tests: {}, inProgress: {}, photos: {} }; }
 
   function load() {
     var data;
     try { data = JSON.parse(localStorage.getItem(key())) || empty(); } catch (e) { data = empty(); }
-    data.tests = data.tests || {}; data.inProgress = data.inProgress || {};
+    data.tests = data.tests || {}; data.inProgress = data.inProgress || {}; data.photos = data.photos || {};
     // one-time migration of the old "last score only" record
     try {
       var old = JSON.parse(localStorage.getItem('combo_last') || 'null');
@@ -61,8 +62,12 @@ var Progress = (function () {
 
   function save(data) {
     data.updated = new Date().toISOString();
-    try { localStorage.setItem(key(), JSON.stringify(data)); } catch (e) { console.warn('could not save progress', e); }
+    try { localStorage.setItem(key(), JSON.stringify(data)); return true; } catch (e) { console.warn('could not save progress', e); return false; }
   }
+
+  // photo records only; read again only when something was saved (a review asks for them 150 times)
+  var seen = null, seenPhotos = {};
+  function photos() { var raw = localStorage.getItem(key()); if (raw !== seen || raw === null) { seenPhotos = load().photos; seen = raw; } return seenPhotos; }
 
   function attempts(slug) { var t = load().tests[slug]; return t ? t.attempts : []; }
 
@@ -87,9 +92,8 @@ var Progress = (function () {
     if (changed) save(d);
   }
 
-  // Every question of a paper whose LATEST result is wrong, skipped, guessed or no idea.
-  // Longest-ago first, so repeated redo sets work through all of them.
-  function mistakes(paper) {
+  // the latest result of every question of a paper that you have had in any test
+  function latest(paper) {
     var d = load(), all = [], last = {};
     Object.keys(d.tests).forEach(function (slug) { d.tests[slug].attempts.forEach(function (a) { if (a.paper === paper && a.refs && a.res) all.push(a); }); });
     all.sort(function (x, y) { return String(x.date || '').localeCompare(String(y.date || '')); });
@@ -100,8 +104,13 @@ var Progress = (function () {
                       note: (a.notes || {})[q] || (was && was.note) || '' };
       });
     });
-    return Object.keys(last).map(function (r) { return last[r]; })
-      .filter(function (m) { return m.result !== 'c' || m.how; })
+    return Object.keys(last).map(function (r) { return last[r]; });
+  }
+
+  // Every question of a paper whose LATEST result is wrong, skipped, guessed or no idea.
+  // Longest-ago first, so repeated redo sets work through all of them.
+  function mistakes(paper) {
+    return latest(paper).filter(function (m) { return m.result !== 'c' || m.how; })
       .sort(function (x, y) { return x.n - y.n || x.i - y.i; });
   }
 
@@ -121,6 +130,16 @@ var Progress = (function () {
       (incoming.tests[slug].attempts || []).forEach(function (a) { if (!have[a.id]) { into.attempts.push(clean(a)); have[a.id] = true; } });
       into.attempts.sort(function (x, y) { return String(x.date || '').localeCompare(String(y.date || '')); });
     });
+    // photo records: join both sides; once deleted, a photo stays deleted
+    var ph = {}, mine = base.photos || {}, theirs = incoming.photos || {};
+    Object.keys(mine).concat(Object.keys(theirs)).sort().forEach(function (id) {
+      if (ph[id] || !/^[a-z0-9]{6,40}$/.test(id)) return;
+      var a = mine[id] || {}, b = theirs[id] || {}, m = { p: String(a.p || b.p || ''), r: String(a.r || b.r || ''), d: String(a.d || b.d || '') };
+      var g = [a.g, b.g].filter(function (x) { return /^[0-9a-f]+$/i.test(x || ''); }).sort()[0], x = Math.max(+a.x || 0, +b.x || 0);
+      if (g) m.g = g; if (x) m.x = x;
+      ph[id] = m;
+    });
+    base.photos = ph;
     // unfinished tests: keep whichever copy was saved most recently
     Object.keys(incoming.inProgress || {}).forEach(function (slug) {
       var a = base.inProgress[slug], b = incoming.inProgress[slug];
@@ -135,20 +154,23 @@ var Progress = (function () {
   }
 
   function exportFile() {
+    return (window.Photos ? Photos.dump() : Promise.resolve({})).then(function (pics) {
     var data = load();
+    if (Object.keys(pics).length) data.photoData = pics;
     var blob = new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' });
     var a = document.createElement('a');
     a.href = URL.createObjectURL(blob);
     a.download = 'progress.json';
     document.body.appendChild(a); a.click(); a.remove();
     setTimeout(function () { URL.revokeObjectURL(a.href); }, 1000);
+    });
   }
 
   function importFile(file) {
     return file.text().then(function (txt) {
-      var data = merge(load(), JSON.parse(txt));
+      var file = JSON.parse(txt), data = merge(load(), file);
       save(data);
-      return data;
+      return window.Photos && file.photoData ? Photos.restore(file.photoData).then(function () { return data; }) : data;
     });
   }
 
@@ -235,7 +257,7 @@ var Progress = (function () {
 
   function reset() { localStorage.removeItem(key()); }
 
-  return { USERS: USERS, label: label, user: user, setUser: setUser, save: save, merge: merge, mistakes: mistakes, upgradeAttempts: upgradeAttempts,
+  return { USERS: USERS, label: label, user: user, setUser: setUser, save: save, merge: merge, photos: photos, latest: latest, mistakes: mistakes, upgradeAttempts: upgradeAttempts,
            load: load, attempts: attempts, addAttempt: addAttempt, getInProgress: getInProgress,
            setInProgress: setInProgress, clearInProgress: clearInProgress,
            exportFile: exportFile, importFile: importFile, importReport: importReport, exportCode: exportCode, importCode: importCode, readReport: readReport, loadFromRepo: loadFromRepo, reset: reset };

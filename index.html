@@ -55,20 +55,24 @@
           <input class="handoff-link" id="syncToken" type="password" autocomplete="off" placeholder="github_pat_…" aria-label="Your GitHub token">
           <button class="btn btn-primary">Turn on sync</button>
         </form>
-        <p class="meta">The token stays in this browser and is sent only to GitHub. Never share it, and don't use sync on a shared computer. Progress and notes go to a secret gist in your account: it isn't listed, but anyone who has its link can read it.</p>
+        <p class="meta">The token stays in this browser and is sent only to GitHub. Never share it, and don't use sync on a shared computer. Progress, notes and photos go to secret gists in your account: they aren't listed, but anyone who has a link can open it. Keep personal details out of your photos.</p>
       </div>
       <div id="syncOn" hidden>
-        <p>Progress and notes sync when you open the site, during a test and when you submit.</p>
+        <p>Progress, notes and photos sync when you open the site, during a test and when you submit.</p>
         <div class="progress-actions"><button class="btn" id="syncNow">↻ Sync now</button><button class="btn" id="syncStop">Turn off on this device</button></div>
       </div>
     </details>
   </div>
 
   <div id="grid" class="test-grid"></div>
+
+  <section id="weak" class="progress-bar weak" aria-label="Weak topics" hidden></section>
 </main>
 <script src="assets/tests-manifest.js"></script>
 <script src="assets/progress.js"></script>
+<script src="assets/photos.js"></script>
 <script src="assets/sync.js"></script>
+<script src="assets/weak.js"></script>
 <script src="assets/report-map.js"></script>
 <script>
   const msg = t => { document.getElementById('progMsg').textContent = t; };
@@ -114,6 +118,7 @@
       }
       grid.appendChild(card);
     });
+    Weak.draw(document.getElementById('weak'));
   }
 
   // ---- names and sync ----
@@ -146,7 +151,7 @@
   document.getElementById('syncNow').onclick = () => sync(Sync.run(), 'Synced.');
   document.getElementById('syncStop').onclick = () => { Sync.stop(); drawWho(); msg('Sync is off on this device. Your progress is still here.'); };
 
-  document.getElementById('exportBtn').onclick = () => { Progress.exportFile(); msg('Saved progress.json — keep it in Drive or upload it to the repo’s progress/ folder.'); };
+  document.getElementById('exportBtn').onclick = () => { Progress.exportFile().then(() => msg('Saved progress.json with your scores, notes and photos. Keep it somewhere private, such as your Drive. The repo is public.')); };
   document.getElementById('importInput').onchange = e => {
     const f = e.target.files[0]; if (!f) return;
     Progress.importFile(f).then(() => { render(); msg('Imported and merged ' + f.name + '.'); })
