@@ -88,7 +88,7 @@
     if (window.renderMathInElement) {
       renderMathInElement(el, {
         delimiters: [{ left: '$$', right: '$$', display: false }, { left: '$', right: '$', display: false }],
-        throwOnError: false
+        ignoredClasses: ['my-note'], throwOnError: false
       });
     }
   }
@@ -916,10 +916,10 @@
           const ex = document.createElement('div'); ex.className = 'explain';
           ex.innerHTML = renderMd(d.explanation);
           item.appendChild(ex);
-          renderExtras(ex);
         }
         listWrap.appendChild(item);
       });
+      renderExtras(listWrap);   // questions, options and explanations together
     }
     draw();
 
@@ -985,10 +985,10 @@
       if (q.explanation) {
         const ex = document.createElement('div'); ex.className = 'explain'; ex.innerHTML = renderMd(q.explanation);
         item.appendChild(ex);
-        renderExtras(ex);
       }
       root.appendChild(item);
     });
+    renderExtras(root);
     const backBtn = document.createElement('button');
     backBtn.className = 'btn'; backBtn.style.marginTop = '16px';
     backBtn.textContent = '← Back to start screen';

@@ -3,6 +3,7 @@
    paper's own order), Paper 1, Paper 2 and the full mock. No question is stored twice. */
 var PYQ_PAPERS = [   // this week's paper goes on top
   { id: '2018-dec-20-s1', name: 'December 2018', session: '20 December 2018, Shift 1' },
+  { id: '2019-jun-24-s1', name: 'June 2019', session: '24 June 2019, Shift 1' },
   { id: '2023-jun-17-s1', name: 'June 2023', session: '17 June 2023, Shift 1', sets: false }   // Sunday mock, 10 January
 ];
 

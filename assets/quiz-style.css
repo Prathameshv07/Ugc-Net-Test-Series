@@ -163,7 +163,7 @@ h2{ font-family:'Lora', serif; font-weight:600; font-size:20px; margin:0 0 4px; 
 .explain h3:first-child{ margin-top:0; }
 .explain hr{ border:none; border-top:1px dashed var(--line); margin:16px 0; }
 .explain table{ margin:12px 0; }
-.explain .mermaid{
+.q-text .mermaid, .stem .mermaid, .explain .mermaid{
   background:var(--surface); border:1px solid var(--line); border-radius:8px;
   padding:14px; margin:14px 0; overflow-x:auto; display:flex; justify-content:center;
 }

@@ -1,0 +1,17 @@
+{
+ "name": "UGC NET Jun 2019 (24 Jun, Shift 1)",
+ "p1": {
+  "Q13": {"note": "“Case” in option C looks like a misprint for “ease”."},
+  "Q17": {"note": "Read this as “which *must* be true”. (1) could also be true, but it doesn't have to be."},
+  "Q38": {"note": "No option is right. Only (iii) is wrongly matched, so option C was probably meant to say “Only (iii)”. The key is C."},
+  "Q42": {"sub": [["malware intentionally into", "malware intentionally inserted into"]]}
+ },
+ "p2": {
+  "Q2": {"sub": [["(i*j)", "(i\\*j)"], ["(a*b + c)", "(a\\*b + c)"]]},
+  "Q17": {"note": "x₁ and x₃ both have the largest coefficient (2), so either can enter first. The key lets x₃ enter. With x₁ first you get x₁ = 5, Z = 10, which isn't in the options."},
+  "Q41": {"note": "Debatable. Implied and register modes also need no memory reference for the operand. The key is Immediate."},
+  "Q54": {"note": "Doubtful. (c) is also decidable, because a machine limited to a fixed number of cells has only finitely many configurations. (b) is not clearly worded. No option has (a) and (c), and the key is (a) only."},
+  "Q62": {"sub": [["∑ᵤ ∈ V f(u, v) = 0", "∑ᵥ ∈ V f(u, v) = 0"]]},
+  "Q74": {"stem": "Match List-I with List-II:\n\n| List-I (Software Process Models) | List-II (Software Systems) |\n|---|---|\n| (a) Waterfall model | (i) e-business software that starts with only the basic functionalities and then moves on to more advanced features |\n| (b) Incremental development | (ii) An inventory control system for a super-market to be developed within three months |\n| (c) Prototyping | (iii) A virtual reality system for simulating vehicle navigation in a highway |\n| (d) RAD | (iv) Automate the manual system for student record maintenance in a school |"}
+ }
+}
