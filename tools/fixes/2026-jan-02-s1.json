@@ -1,0 +1,47 @@
+{
+ "name": "UGC NET Jan 2026 (2 Jan, Shift 1)",
+ "p1": {
+  "Q27": {
+   "note": "This changes with time. Check the latest figures before the exam. Nuclear is also in the options but is not a renewable source."
+  }
+ },
+ "p2": {
+  "Q1": {
+   "note": "B is marked false because older Oracle textbooks say so. In real Oracle, UNION does work inside a subquery."
+  },
+  "Q4": {
+   "note": "Most books start the symbol table in **lexical** analysis. It is not an option, so syntax analysis is the best one."
+  },
+  "Q36": {
+   "note": "The List II words are loose. Learn it as given, but don't treat it as a rule about UML."
+  },
+  "Q75": {
+   "stem": "A normalized matrix maps a 3D window specified by coordinates (1, 1, 1) and (4, 5, 6) onto a viewport specified by coordinates (2, 4, 2) and (8, 10, 8). Which of the following matrices correctly represents this transformation?\n\n**Matrix 1**\n\n```text\n  2    0    0    0\n  0  3/2    0  5/2\n  0    0  6/5  4/5\n  0    0    0    1\n```\n\n**Matrix 2**\n\n```text\n  2    0    0    0\n  0    3    0    5\n  0    0    6    4\n  0    0    0    1\n```\n\n**Matrix 3**\n\n```text\n  2    1    0    1\n  1    3    4    5\n  0    0    2    4\n  0    1    0    0\n```\n\n**Matrix 4**\n\n```text\n  1    0    0    1\n  2    3    0    5\n  1    0    4    5\n  0    0    0    1\n```",
+   "options": [
+    "Matrix 1",
+    "Matrix 2",
+    "Matrix 3",
+    "Matrix 4"
+   ]
+  },
+  "Q86": {
+   "note": "B is not right in most books: in **beta** testing the developer is generally not present. But every option has B, and only D is clearly false, so A is the closest."
+  },
+  "Q92": {
+   "note": "The key leaves out the 10% margin here. With it, 2.5 × √198 = 35.2 months.",
+   "plain_dollar": true
+  },
+  "Q91": {
+   "plain_dollar": true
+  },
+  "Q93": {
+   "plain_dollar": true
+  },
+  "Q94": {
+   "plain_dollar": true
+  },
+  "Q95": {
+   "plain_dollar": true
+  }
+ }
+}

@@ -17,6 +17,7 @@ var PYQ_PAPERS = [   // this week's paper goes on top
   { id: '2024-aug-23-s1', name: 'August 2024', session: '23 August 2024, Shift 1', sets: false },   // Sunday mock, 7 February
   { id: '2025-jan-06-s1', name: 'January 2025', session: '6 January 2025, Shift 1', sets: false, missing: [91] },   // practice only, after 25 April; 91 dropped by NTA
   { id: '2025-jun-26-s1', name: 'June 2025', session: '26 June 2025, Shift 1', sets: false },   // Sunday mock, 21 February
+  { id: '2026-jan-02-s1', name: 'January 2026', session: '2 January 2026, Shift 1', sets: false },   // Sunday mock, 2 May
 ];
 
 var TESTS_MANIFEST = [];
