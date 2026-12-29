@@ -27,7 +27,7 @@
    "note": "Debatable. “Write self-documenting code” is itself good advice in Pressman's book. The key marks D as the one that is not a coding principle."
   },
   "Q25": {
-   "note": "The question should say “differ in height by **not** more than one”. That is the definition of a height balanced tree."
+   "note": "NTA dropped this question in the final key (marks to all). The question should say “differ in height by **not** more than one”. That is the definition of a height balanced tree."
   },
   "Q45": {
    "note": "Debatable. Less repeated code (C) is also a well-known benefit of inheritance. No option has all four."
@@ -40,7 +40,7 @@
    "note": "Doubtful. Execution paths (D) *are* checked in unit testing. By that rule only A and B would be right, but no option has just those."
   },
   "Q55": {
-   "note": "Doubtful. All four descriptions are the standard ones, but no option has all four. The key is A and B only."
+   "note": "NTA dropped this question in the final key (marks to all). Doubtful. All four descriptions are the standard ones, but no option has all four. The key is A and B only."
   },
   "Q70": {
    "note": "The key looks wrong. The normal match is A-III, B-I, C-IV, D-II, which is option B. The key is D."

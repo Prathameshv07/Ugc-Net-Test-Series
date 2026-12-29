@@ -1,0 +1,406 @@
+{
+ "name": "UGC NET Dec 2023 (7 Dec, Shift 2)",
+ "missing": {
+  "p2": [
+   4,
+   18,
+   58,
+   66,
+   67,
+   74,
+   92,
+   93,
+   94,
+   96,
+   97,
+   98,
+   99,
+   100
+  ]
+ },
+ "p1": {
+  "Q22": {
+   "note": "This can't be checked. The key, A, has 10 letters for 9 blanks, so something is misprinted. Don't spend time on it."
+  },
+  "Q47": {
+   "note": "The passage says 32,000 km. The real cruise was about 3,200 km."
+  }
+ },
+ "p2": {
+  "Q2": {
+   "stem": "Which of the following is not a palindromic subsequence of the string \"ababcdabba\"?"
+  },
+  "Q3": {
+   "options": [
+    "The cost of searching an AVL tree is θ(log n) but that of a binary search tree is O(n)",
+    "The cost of searching an AVL tree is θ(log n) but that of a complete binary tree is θ(n log n)",
+    "The cost of searching a binary search tree is O(log n) but that of an AVL tree is θ(n)",
+    "The cost of searching an AVL tree is θ(n log n) but that of a binary search tree is O(n)"
+   ]
+  },
+  "Q7": {
+   "note": "The key looks wrong. Dividing a *signed* number by 2 needs an **arithmetic shift right** (C), which keeps the sign bit. The key is B."
+  },
+  "Q9": {
+   "options": [
+    "P(−20, −12), Q(−20, −4) and R(10, 4)",
+    "P(−30, −12), Q(−22, −4) and R(10, 4)",
+    "P(−25, −10), Q(22, −4) and R(10, 4)",
+    "P(30, −12), Q(−22, 4) and R(10, 4)"
+   ]
+  },
+  "Q11": {
+   "stem": "What is the output of the following program?\n\n```\n#include <stdio.h>\nint main() {\n  int i = 3;\n  while (i--) {\n    int i = 10;\n    i--;\n    printf(\"%d\", i);\n  }\n  printf(\"%d\", i);\n}\n```"
+  },
+  "Q13": {
+   "stem": "\"CREATE TABLE T\" in SQL is an example of:"
+  },
+  "Q16": {
+   "stem": "What is the output of the following program?\n\n```\n#include <stdio.h>\n#define SQR(x) (x*x)\nint main() {\n  int a, b = 3;\n  a = SQR(b+2);\n  printf(\"%d\", a);\n  return 0;\n}\n```"
+  },
+  "Q20": {
+   "sub": [
+    [
+     "Has functions",
+     "Hash functions"
+    ]
+   ]
+  },
+  "Q22": {
+   "stem": "Let A = {a, b} and L = A\\*. Let X = {aⁿbⁿ, n > 0}. The languages L ∪ X and X are respectively:"
+  },
+  "Q23": {
+   "options": [
+    "Linear list",
+    "Search tree",
+    "Hash table",
+    "Self organisation list"
+   ]
+  },
+  "Q24": {
+   "stem": "Consider the grammar E → E + n | E × n | n. For the sentence n + n × n, the handles in the right-sentential form of the reduction are:",
+   "options": [
+    "n, E + n and E + n × n",
+    "n, E + n and E + E × n",
+    "n, n + n and n + n × n",
+    "n, E + n and E × n"
+   ]
+  },
+  "Q27": {
+   "stem": "Consider the following functions:\n\nf(n) = 3n^√n\n\ng(n) = 2^(√n log₂ n)\n\nh(n) = n!\n\nWhich of the following is true?",
+   "options": [
+    "h(n) is O(f(n))",
+    "h(n) is O(g(n))",
+    "g(n) is not O(f(n))",
+    "f(n) is O(g(n))"
+   ],
+   "note": "The formulas were unreadable in our source. They are restored from GATE 2000, which has this same question."
+  },
+  "Q31": {
+   "stem": "The sum of minimum and maximum number of final states for a Deterministic Finite Automata (DFA) having 'P' states is equal to:",
+   "options": [
+    "P",
+    "P − 1",
+    "P + 1",
+    "P + 2"
+   ],
+   "note": "This takes the minimum as 1. A DFA for the empty language has 0 final states, which would give P (option A). The key is C."
+  },
+  "Q33": {
+   "stem": "A multiplexer combines four 100 Kbps channels using a time slot of 2 bits. What is the bit rate?",
+   "options": [
+    "100 Kbps",
+    "200 Kbps",
+    "400 Kbps",
+    "1000 Kbps"
+   ],
+   "note": "Our scan showed 40 Kbps for option C. It is corrected to 400 Kbps."
+  },
+  "Q35": {
+   "stem": "In \"bit stuffing\", each frame begins and ends with which bit pattern in hexadecimal?",
+   "options": [
+    "0x8C",
+    "0x6F",
+    "0xFF",
+    "0x7E"
+   ]
+  },
+  "Q38": {
+   "stem": "A \\_\\_\\_\\_\\_\\_ point of a fuzzy set A is a point x ∈ X at which μ_A(x) = 0.5.",
+   "options": [
+    "Core",
+    "Support",
+    "Crossover",
+    "α-cut"
+   ]
+  },
+  "Q39": {
+   "stem": "In a genetic algorithm optimization problem the fitness function is defined as f(x) = x² − 4x + 4. Given a population of four individuals with values of x: {1.5, 2.0, 3.0, 4.5}, what is the fitness value of the individual that will be selected as the parent for reproduction in one generation?",
+   "options": [
+    "0.25",
+    "0.0",
+    "1.0",
+    "6.25"
+   ],
+   "note": "The option values were damaged in our scan. They are the four fitness values, with the key D = 6.25."
+  },
+  "Q40": {
+   "stem": "Consider a feed forward neural network with the following specifications: the input layer has 4 neurons, the hidden layer has 3 neurons and the output layer has 2 neurons, using the sigmoid activation function.\n\nInput values: [0.5, 0.8, 0.2, 0.6]\n\nInput layer to hidden layer weights:\n\n- W1: [0.1, 0.3, 0.5, 0.2]\n- W2: [0.2, 0.4, 0.6, 0.2]\n- W3: [0.3, 0.5, 0.7, 0.2]\n\nHidden layer to output layer weights:\n\n- W4: [0.4, 0.1, 0.3]\n- W5: [0.5, 0.2, 0.4]\n\nWhat is the output of the output layer? Round the answer to two decimal places."
+  },
+  "Q41": {
+   "stem": "If the universe of discourse is all real numbers, then which of the following are true?\n\nA. ∃x ∀y (x + y = y)\n\nB. ∀x ∀y (((x ≥ 0) ∧ (y < 0)) → (x − y > 0))\n\nC. ∃x ∃y (((x ≤ 0) ∧ (y ≤ 0)) ∧ (x − y > 0))\n\nD. ∀x ∀y ((x ≠ 0) ∧ (y ≠ 0) ↔ (xy ≠ 0))\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B only",
+    "A, C and D only",
+    "A, B and D only",
+    "A, B, C and D"
+   ],
+   "note": "The scan of this paper is poor. This question is restored from the readable parts, the answer key and the standard textbook version."
+  },
+  "Q42": {
+   "stem": "If the universe of discourse is the set of integers, then which of the following are TRUE?\n\nA. ∀n ∃m (n² < m)\n\nB. ∃n ∀m (n < m²)\n\nC. ∃n ∀m (nm = m)\n\nD. ∃n ∃m (n² + m² = 6)\n\nE. ∃n ∃m (n + m = 4 ∧ n − m = 1)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C only",
+    "B and C only",
+    "C, D and E only",
+    "C and E only"
+   ],
+   "note": "The key looks wrong. A is also true (take m = n² + 1), so the answer should be A, B and C, option A. The key is B. The symbols are restored from a poor scan."
+  },
+  "Q43": {
+   "stem": "If N² = N × N, N is the set of natural numbers and R is a relation on N² such that ⟨x, y⟩ R ⟨u, v⟩ if and only if xv = yu, then which of the following are TRUE?\n\nA. Reflexive\n\nB. Symmetric\n\nC. Transitive\n\nD. Asymmetric\n\nChoose the correct answer from the options given below:"
+  },
+  "Q46": {
+   "stem": "Which of the following are tautologies?\n\nA. (P → (P ∧ Q)) → (P → Q)\n\nB. ((P → Q) → Q) → (P ∨ Q)\n\nC. ((P ∨ ¬P) → Q) → ((P ∨ ¬P) → R)\n\nD. (Q → (P ∧ ¬P)) → (R → (P ∧ ¬P))\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A only",
+    "B only",
+    "A and B only",
+    "C and D only"
+   ],
+   "note": "The scan of this paper is poor. This question is restored from the readable parts, the answer key and the standard textbook version."
+  },
+  "Q47": {
+   "stem": "Consider the three points P1(1, 2, 0), P2(3, 6, 20) and P3(2, 4, 6) and a view point C(0, 0, −10). Choose the correct options.\n\nA. P1 obscures P2, if viewed from C.\n\nB. P2 obscures P1, if viewed from C.\n\nC. P3 does not obscure P1, if viewed from C.\n\nD. P2 does not obscure P3, if viewed from C.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C only",
+    "A, C and D only",
+    "B, C and D only",
+    "A, B and D only"
+   ]
+  },
+  "Q49": {
+   "options": [
+    "A and C only",
+    "A, B and C only",
+    "A, B and D only",
+    "B and C only"
+   ],
+   "note": "The key looks wrong. B is false, because conflicting operations must belong to *different* transactions. By the definitions only A and C are correct, which is option A. The key is B."
+  },
+  "Q50": {
+   "sub": [
+    [
+     "harder in the B\\* tree than B— tree",
+     "harder in the B⁺ tree than the B-tree"
+    ],
+    [
+     "just an array of 24—,",
+     "just an array of 2^(d − 1),"
+    ],
+    [
+     "as actor record",
+     "as actor record (as printed)"
+    ]
+   ],
+   "options": [
+    "A, B and C only",
+    "A, C and D only",
+    "A, B and D only",
+    "A, B, C and D"
+   ]
+  },
+  "Q51": {
+   "stem": "Which of the following statements is/are NOT CORRECT about NUMA?\n\nA. LOAD and STORE instructions are used to access remote memory.\n\nB. There is a single address space visible to all CPUs.\n\nC. Access to local memory is slower than access to remote memory.\n\nD. When the access time to remote memory is hidden, the system is called NC-NUMA.\n\nE. In CC-NUMA, coherent caches are present.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and C only",
+    "B and D only",
+    "A and E only",
+    "C and D only"
+   ]
+  },
+  "Q53": {
+   "options": [
+    "A and B only",
+    "B and C only",
+    "B and D only",
+    "B and E only"
+   ],
+   "note": "The key looks wrong. By the standard definitions B and C are the correct pair, option B. The key is C. (Our scan of the option letters is also poor.)"
+  },
+  "Q56": {
+   "stem": "Consider the statement P(x): \"x = x²\". If the universe of discourse consists of integers, which of the following have the truth value TRUE?\n\nA. P(0)\n\nB. P(1)\n\nC. P(2)\n\nD. ∃x P(x)\n\nE. ∀x P(x)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and E only",
+    "A, B and C only",
+    "A, B and D only",
+    "B, C and D only"
+   ],
+   "note": "The scan of this paper is poor. This question is restored from the readable parts, the answer key and the standard textbook version."
+  },
+  "Q57": {
+   "stem": "Which of the following statements are true if the universe of discourse is the set of integers?\n\nA. ∀n (n² ≥ 0)\n\nB. ∃n (n² = 2)\n\nC. ∀n (n² ≥ n)\n\nD. ∃n (n² < 0)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and B only",
+    "B and C only",
+    "C and D only",
+    "A and C only"
+   ],
+   "note": "The scan of this paper is poor. This question is restored from the readable parts, the answer key and the standard textbook version."
+  },
+  "Q60": {
+   "stem": "The selection of the Spiral Model is based on which of these characteristics of requirements?\n\nA. Are requirements easily understandable and defined?\n\nB. Do we change requirements quite often?\n\nC. Can we define requirements early in the cycle?\n\nD. Requirements are indicating a complex system to be built\n\nChoose the correct answer from the options given below:"
+  },
+  "Q61": {
+   "stem": "The work done by UDP is/are:\n\nA. Congestion control\n\nB. Flow control\n\nC. Retransmission\n\nD. Segments transmission\n\nChoose the correct answer from the options given below:"
+  },
+  "Q62": {
+   "sub": [
+    [
+     "\\_ RIP",
+     "RIP"
+    ]
+   ],
+   "options": [
+    "A, D and E only",
+    "A and B only",
+    "B and C only",
+    "C, D and E only"
+   ]
+  },
+  "Q63": {
+   "options": [
+    "A, B and C only",
+    "A, C, D and E only",
+    "B, C and D only",
+    "A, B, C and E only"
+   ]
+  },
+  "Q64": {
+   "sub": [
+    [
+     "\\_ Statistical",
+     "Statistical"
+    ]
+   ],
+   "options": [
+    "A, C, D and E only",
+    "B, C, D and E only",
+    "A, B, C and E only",
+    "A and B only"
+   ]
+  },
+  "Q65": {
+   "options": [
+    "A, C and D only",
+    "B, C and D only",
+    "A, B and D only",
+    "C and D only"
+   ]
+  },
+  "Q68": {
+   "stem": "In the most general case, the computer needs to process each instruction with the following sequence of steps:\n\nA. Calculate the effective address\n\nB. Execute the instruction\n\nC. Fetch the instruction from memory\n\nD. Fetch the operand from memory\n\nE. Decode the instruction\n\nChoose the correct answer from the options given below:"
+  },
+  "Q69": {
+   "stem": "Consider the following code segment:\n\n```\nint arr[] = {0, 1, 2, 3, 4};\nint i = 1, *ptr;\nptr = arr + 2;\n```\n\nArrange the following printf statements in the increasing order of their output.\n\nA. `printf(\"%d\", ptr[i]);`\n\nB. `printf(\"%d\", ptr[i+1]);`\n\nC. `printf(\"%d\", ptr[-i]);`\n\nD. `printf(\"%d\", ptr[-i+1]);`\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C, A, B, D",
+    "C, D, A, B",
+    "D, A, B, C",
+    "A, B, D, C"
+   ]
+  },
+  "Q71": {
+   "stem": "Arrange the following levels of interrupt protection within the Linux Kernel, in the order of increasing priority.\n\nA. user mode programs\n\nB. bottom half interrupt handlers\n\nC. kernel system service routines\n\nD. top half interrupt handlers\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "(not readable in our scan)",
+    "A, C, B, D",
+    "A, C, D, B",
+    "D, A, C, B"
+   ]
+  },
+  "Q72": {
+   "options": [
+    "B, E, D, A, C",
+    "E, D, B, A, C",
+    "E, B, D, C, A",
+    "B, D, E, A, C"
+   ],
+   "note": "Some letters in the wrong options were damaged in our scan. The key, C, was readable."
+  },
+  "Q75": {
+   "options": [
+    "A, B, C, D",
+    "C, D, B, A",
+    "C, B, A, D",
+    "C, A, B, D"
+   ]
+  },
+  "Q76": {
+   "stem": "Arrange the following steps in the correct sequence for applying an unsupervised learning technique such as K-means clustering to a data set:\n\nA. Randomly initialize cluster centroids\n\nB. Assign each data point to nearest cluster centroid\n\nC. Update the cluster centroids based on the mean of data points assigned to each cluster\n\nD. Specify the number of clusters (K) to partition the data into\n\nE. Repeat steps B and C until convergence criteria are met\n\nChoose the correct answer from the options given below:"
+  },
+  "Q77": {
+   "sub": [
+    [
+     "and abeH V a, beH, then",
+     "and ab ∈ H for all a, b ∈ H, then"
+    ]
+   ]
+  },
+  "Q82": {
+   "stem": "The cost function of the total food is:\n\n**Food problem.** Food X contains 6 units of Vitamin D per gram and 7 units of Vitamin E per gram and costs Rs. 12 per gram. Food Y contains 8 units of Vitamin D per gram and 12 units of Vitamin E per gram and costs Rs. 20 per gram. The daily minimum requirements of vitamin D and vitamin E are 100 units and 120 units respectively. Let x and y be the quantities in grams of Food X and Food Y."
+  },
+  "Q83": {
+   "stem": "Which of the following are the constraints when formulating the LPP?\n\n**Food problem.** Food X contains 6 units of Vitamin D per gram and 7 units of Vitamin E per gram and costs Rs. 12 per gram. Food Y contains 8 units of Vitamin D per gram and 12 units of Vitamin E per gram and costs Rs. 20 per gram. The daily minimum requirements of vitamin D and vitamin E are 100 units and 120 units respectively. Let x and y be the quantities in grams of Food X and Food Y.",
+   "options": [
+    "6x + 7y ≤ 100, 8x + 12y ≤ 120, x, y ≥ 0",
+    "6x + 8y ≤ 100, 7x + 12y ≤ 120, x, y ≥ 0",
+    "6x + 7y ≥ 100, 8x + 12y ≥ 120, x, y ≥ 0",
+    "6x + 8y ≥ 100, 7x + 12y ≥ 120, x, y ≥ 0"
+   ]
+  },
+  "Q84": {
+   "stem": "Which of the following are the quantities (in grams) of food X and Y respectively when the cost of food is minimum?\n\n**Food problem.** Food X contains 6 units of Vitamin D per gram and 7 units of Vitamin E per gram and costs Rs. 12 per gram. Food Y contains 8 units of Vitamin D per gram and 12 units of Vitamin E per gram and costs Rs. 20 per gram. The daily minimum requirements of vitamin D and vitamin E are 100 units and 120 units respectively. Let x and y be the quantities in grams of Food X and Food Y.",
+   "options": [
+    "0 and 25/2",
+    "15 and 5/4",
+    "120/7 and 0",
+    "0 and 10"
+   ],
+   "note": "The fractions were damaged in our scan. They are restored by working out the corner points."
+  },
+  "Q85": {
+   "stem": "The dual of the formulated LPP is:\n\n**Food problem.** Food X contains 6 units of Vitamin D per gram and 7 units of Vitamin E per gram and costs Rs. 12 per gram. Food Y contains 8 units of Vitamin D per gram and 12 units of Vitamin E per gram and costs Rs. 20 per gram. The daily minimum requirements of vitamin D and vitamin E are 100 units and 120 units respectively. Let x and y be the quantities in grams of Food X and Food Y."
+  },
+  "Q86": {
+   "stem": "The minimum cost of food (in Rs.) is:\n\n**Food problem.** Food X contains 6 units of Vitamin D per gram and 7 units of Vitamin E per gram and costs Rs. 12 per gram. Food Y contains 8 units of Vitamin D per gram and 12 units of Vitamin E per gram and costs Rs. 20 per gram. The daily minimum requirements of vitamin D and vitamin E are 100 units and 120 units respectively. Let x and y be the quantities in grams of Food X and Food Y."
+  },
+  "Q87": {
+   "stem": "Consider the relations X(S, Si, C) and Y(S, P, D). Find the number of tuples by applying the left outer join X ⟕ Y on X.S = Y.S.\n\n| X: S | Si | C |\n|---|---|---|\n| J | 1 | M |\n| B | 2 | N |\n| R | 3 | H |\n| T | 4 | G |\n\n| Y: S | P | D |\n|---|---|---|\n| J | S₁ | CA |\n| B | P₁ | AB |\n| R | D₁ | DC |\n| A | H₁ | MD |",
+   "note": "The join symbol was unreadable in our scan. A left or a right outer join both give the key, 4."
+  },
+  "Q88": {
+   "stem": "Consider the relations X(S, Si, C) and Y(S, P, D). The result of the right outer join X ⟖ Y on X.S = Y.S is:\n\n| X: S | Si | C |\n|---|---|---|\n| J | 1 | M |\n| B | 2 | N |\n| R | 3 | H |\n| T | 4 | G |\n\n| Y: S | P | D |\n|---|---|---|\n| J | S₁ | CA |\n| B | P₁ | AB |\n| R | D₁ | DC |\n| A | H₁ | MD |",
+   "note": "The join symbol was unreadable in our scan. The key, B, is the result of a right outer join."
+  },
+  "Q89": {
+   "stem": "Which of the following joins is used to get all the tuples of relations X and Y with Null values for the corresponding missing values?\n\n| X: S | Si | C |\n|---|---|---|\n| J | 1 | M |\n| B | 2 | N |\n| R | 3 | H |\n| T | 4 | G |\n\n| Y: S | P | D |\n|---|---|---|\n| J | S₁ | CA |\n| B | P₁ | AB |\n| R | D₁ | DC |\n| A | H₁ | MD |"
+  },
+  "Q90": {
+   "stem": "The number of tuples by applying the right outer join on relations X and Y is/are:\n\n| X: S | Si | C |\n|---|---|---|\n| J | 1 | M |\n| B | 2 | N |\n| R | 3 | H |\n| T | 4 | G |\n\n| Y: S | P | D |\n|---|---|---|\n| J | S₁ | CA |\n| B | P₁ | AB |\n| R | D₁ | DC |\n| A | H₁ | MD |"
+  },
+  "Q91": {
+   "stem": "The number of tuples obtained by applying the cartesian product over X and Y is:\n\n| X: S | Si | C |\n|---|---|---|\n| J | 1 | M |\n| B | 2 | N |\n| R | 3 | H |\n| T | 4 | G |\n\n| Y: S | P | D |\n|---|---|---|\n| J | S₁ | CA |\n| B | P₁ | AB |\n| R | D₁ | DC |\n| A | H₁ | MD |"
+  }
+ }
+}

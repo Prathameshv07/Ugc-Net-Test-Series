@@ -11,7 +11,9 @@ var PYQ_PAPERS = [   // this week's paper goes on top
   { id: '2022-oct-08-s1', name: 'October 2022', session: '8 October 2022, Shift 1' },
   { id: '2023-mar-11-s2', name: 'March 2023 (11 March)', session: '11 March 2023, Shift 2', missing: [82] },   // graph has no weights in our source
   { id: '2023-mar-15-s1', name: 'March 2023 (15 March)', session: '15 March 2023, Shift 1', missing: [81, 100] },   // 81: no figure, 100: no text
-  { id: '2023-jun-17-s1', name: 'June 2023', session: '17 June 2023, Shift 1', sets: false }   // Sunday mock, 10 January
+  { id: '2023-jun-17-s1', name: 'June 2023', session: '17 June 2023, Shift 1', sets: false },   // Sunday mock, 10 January
+  { id: '2023-dec-07-s2', name: 'December 2023', session: '7 December 2023, Shift 2', sets: false,   // Sunday mock, 24 January
+    missing: [4, 18, 58, 66, 67, 74, 92, 93, 94, 96, 97, 98, 99, 100] },   // 4, 18 dropped by NTA; the rest not readable
 ];
 
 var TESTS_MANIFEST = [];

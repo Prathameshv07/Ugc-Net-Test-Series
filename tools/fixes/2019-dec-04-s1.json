@@ -1,18 +1,61 @@
 {
  "name": "UGC NET Dec 2019 (4 Dec, Shift 1)",
  "p1": {
-  "Q21": {"sub": [["Sound is element", "Sound is eternal"]]},
-  "Q25": {"sub": [["Anumana (influence)", "Anumana (inference)"]]},
-  "Q33": {"sub": [["is a wireless technology", "\\_\\_\\_\\_\\_\\_ is a wireless technology"]]},
-  "Q39": {"note": "The key accepts both B and C. Car exhaust is the main outdoor source, and cigarette smoke is a main source for smokers."}
+  "Q21": {
+   "sub": [
+    [
+     "Sound is element",
+     "Sound is eternal"
+    ]
+   ]
+  },
+  "Q25": {
+   "sub": [
+    [
+     "Anumana (influence)",
+     "Anumana (inference)"
+    ]
+   ]
+  },
+  "Q33": {
+   "sub": [
+    [
+     "is a wireless technology",
+     "\\_\\_\\_\\_\\_\\_ is a wireless technology"
+    ]
+   ]
+  },
+  "Q39": {
+   "note": "The key accepts both B and C. Car exhaust is the main outdoor source, and cigarette smoke is a main source for smokers."
+  }
  },
  "p2": {
-  "Q58": {"note": "The key accepts both A and D. Strictly, linear regression predicts a number, not a class, so A is the better answer."},
-  "Q63": {"note": "Doubtful. The key takes “brother of” as transitive. Strictly it isn't: a is b's brother and b is a's brother, but a is not his own brother. By that logic all four are NO (A)."},
-  "Q68": {"note": "The key accepts both C and D. Going by the diagram, only C goes from the innermost object to the outermost."},
-  "Q73": {"note": "“Current Needs” means the drives each process already *holds*."},
-  "Q82": {"sub": [["9306", "93C6"]], "note": "Our source showed location 017 as 9306, which gives 8104 and matches no option. With 93C6 the answer is the key, 8184, so it is corrected here."},
-  "Q88": {"note": "Debatable. The count depends on which things you treat as objects. The key is 5."},
-  "Q97": {"note": "B is also true, because a 3NF table is always in 2NF. D is the key as it gives the highest form of each table."}
+  "Q58": {
+   "note": "NTA dropped this question in the final key (marks to all). The key accepts both A and D. Strictly, linear regression predicts a number, not a class, so A is the better answer."
+  },
+  "Q63": {
+   "note": "Doubtful. The key takes “brother of” as transitive. Strictly it isn't: a is b's brother and b is a's brother, but a is not his own brother. By that logic all four are NO (A)."
+  },
+  "Q68": {
+   "note": "NTA dropped this question in the final key (marks to all). The key accepts both C and D. Going by the diagram, only C goes from the innermost object to the outermost."
+  },
+  "Q73": {
+   "note": "“Current Needs” means the drives each process already *holds*."
+  },
+  "Q82": {
+   "sub": [
+    [
+     "9306",
+     "93C6"
+    ]
+   ],
+   "note": "Our source showed location 017 as 9306, which gives 8104 and matches no option. With 93C6 the answer is the key, 8184, so it is corrected here."
+  },
+  "Q88": {
+   "note": "Debatable. The count depends on which things you treat as objects. The key is 5."
+  },
+  "Q97": {
+   "note": "B is also true, because a 3NF table is always in 2NF. D is the key as it gives the highest form of each table."
+  }
  }
 }

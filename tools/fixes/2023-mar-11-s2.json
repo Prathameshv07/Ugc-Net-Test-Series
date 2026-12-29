@@ -8,7 +8,7 @@
  "p1": {},
  "p2": {
   "Q25": {
-   "note": "The key counts **rooted, labelled** trees. For ordinary labelled trees Cayley's formula gives nⁿ⁻², which isn't an option."
+   "note": "NTA dropped this question in the final key (marks to all). The key counts **rooted, labelled** trees. For ordinary labelled trees Cayley's formula gives nⁿ⁻², which isn't an option."
   },
   "Q55": {
    "note": "Debatable. The Open Source Definition does allow selling the software. The key still marks C as the false one."
@@ -60,7 +60,7 @@
      "(q3,X1,R)"
     ]
    ],
-   "note": "Doubtful. When q5 meets Y1 it must turn right and go to q3 for the next b, which is (q3,Y1,R), option B. With the key, (q5,Y1,L), the machine gets stuck."
+   "note": "NTA dropped this question in the final key (marks to all). Doubtful. When q5 meets Y1 it must turn right and go to q3 for the next b, which is (q3,Y1,R), option B. With the key, (q5,Y1,L), the machine gets stuck."
   },
   "Q100": {
    "sub": [
@@ -68,7 +68,14 @@
      "(q2,X1,R)",
      "(q3,X1,R)"
     ]
-   ]
+   ],
+   "note": "NTA dropped this question in the final key (marks to all)."
+  },
+  "Q47": {
+   "note": "NTA dropped this question in the final key (marks to all)."
+  },
+  "Q95": {
+   "note": "NTA dropped this question in the final key (marks to all)."
   }
  }
 }
