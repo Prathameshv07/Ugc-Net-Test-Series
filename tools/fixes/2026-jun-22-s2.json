@@ -1,48 +1,1371 @@
 {
  "name": "UGC NET Jun 2026 (22 Jun, Shift 2)",
- "explain": {
-  "p1": "https://thewholetest.com/ugc-net/pyq/computer-science/2026/june#paper-1-22-2",
-  "p2": "https://thewholetest.com/ugc-net/pyq/computer-science/2026/june#paper-2-22-2"
- },
  "p1": {
+  "Q1": {
+   "stem": "If the total number of applications received in Jan 2025 were double than the number of applications received in Feb 2025, then the applications received under area 'others' in Feb 2025 were how much percent of the applications received under the same area in Jan 2025?\n\nAnswer the questions from 01 to 05 on the basis of information given below:\n\nThere is a firm which provides consultancy related to various areas like, Education, Finance, Health, Social Media, Marriage and Others on the basis of applications received. The following table shows the percent of applications received for consultancy over time under different areas. The total number of applications received during Feb 2025 was larger than the number received in Apr 2025. The total number of applications received during Jan 2025 was larger than the number received in Mar 2025.\n\n| Area | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 |\n|---|---|---|---|---|\n| Education | 38 | 33 | 19 | 17 |\n| Finance | 25 | 30 | 37 | 45 |\n| Health | 11 | 18 | 5 | 18 |\n| Social Media | 5 | 3 | 10 | 6 |\n| Marriage | 3 | 7 | 10 | 11 |\n| Others | 18 | 9 | 19 | 3 |\n| Total Percentage | 100% | 100% | 100% | 100% |\n\n",
+   "options": [
+    "200%",
+    "100%",
+    "50%",
+    "25%"
+   ]
+  },
+  "Q2": {
+   "stem": "In which area was the percentage of applications continuously increasing over time but at a continuously decreasing rate?\n\nAnswer the questions from 01 to 05 on the basis of information given below:\n\nThere is a firm which provides consultancy related to various areas like, Education, Finance, Health, Social Media, Marriage and Others on the basis of applications received. The following table shows the percent of applications received for consultancy over time under different areas. The total number of applications received during Feb 2025 was larger than the number received in Apr 2025. The total number of applications received during Jan 2025 was larger than the number received in Mar 2025.\n\n| Area | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 |\n|---|---|---|---|---|\n| Education | 38 | 33 | 19 | 17 |\n| Finance | 25 | 30 | 37 | 45 |\n| Health | 11 | 18 | 5 | 18 |\n| Social Media | 5 | 3 | 10 | 6 |\n| Marriage | 3 | 7 | 10 | 11 |\n| Others | 18 | 9 | 19 | 3 |\n| Total Percentage | 100% | 100% | 100% | 100% |\n\n",
+   "options": [
+    "Finance",
+    "Health",
+    "Marriage",
+    "Others"
+   ]
+  },
+  "Q3": {
+   "stem": "If in the area of 'Social Media', the number of applications received in Jan 2025 was equal to the number of applications received in Mar 2025, then the total number of applications received under this area in Jan 2025 was __________ of the total number of applications received in Jan 2025.\n\nAnswer the questions from 01 to 05 on the basis of information given below:\n\nThere is a firm which provides consultancy related to various areas like, Education, Finance, Health, Social Media, Marriage and Others on the basis of applications received. The following table shows the percent of applications received for consultancy over time under different areas. The total number of applications received during Feb 2025 was larger than the number received in Apr 2025. The total number of applications received during Jan 2025 was larger than the number received in Mar 2025.\n\n| Area | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 |\n|---|---|---|---|---|\n| Education | 38 | 33 | 19 | 17 |\n| Finance | 25 | 30 | 37 | 45 |\n| Health | 11 | 18 | 5 | 18 |\n| Social Media | 5 | 3 | 10 | 6 |\n| Marriage | 3 | 7 | 10 | 11 |\n| Others | 18 | 9 | 19 | 3 |\n| Total Percentage | 100% | 100% | 100% | 100% |\n\n",
+   "options": [
+    "Exact Double",
+    "Exact Half",
+    "More than Half",
+    "Less than Half"
+   ]
+  },
+  "Q4": {
+   "stem": "In the area of health, the number of applications received in Feb 2025 as compared to Apr 2025 was:\n\nAnswer the questions from 01 to 05 on the basis of information given below:\n\nThere is a firm which provides consultancy related to various areas like, Education, Finance, Health, Social Media, Marriage and Others on the basis of applications received. The following table shows the percent of applications received for consultancy over time under different areas. The total number of applications received during Feb 2025 was larger than the number received in Apr 2025. The total number of applications received during Jan 2025 was larger than the number received in Mar 2025.\n\n| Area | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 |\n|---|---|---|---|---|\n| Education | 38 | 33 | 19 | 17 |\n| Finance | 25 | 30 | 37 | 45 |\n| Health | 11 | 18 | 5 | 18 |\n| Social Media | 5 | 3 | 10 | 6 |\n| Marriage | 3 | 7 | 10 | 11 |\n| Others | 18 | 9 | 19 | 3 |\n| Total Percentage | 100% | 100% | 100% | 100% |\n\n",
+   "options": [
+    "Equal",
+    "Larger",
+    "Smaller",
+    "Can not be determined"
+   ]
+  },
+  "Q5": {
+   "stem": "If the total number of applications received in Feb 2025 was less than number of applications received in Jan 2025 but more than that of in Mar 2025, then what will be the order of the months in terms of number of applications received?\n\nAnswer the questions from 01 to 05 on the basis of information given below:\n\nThere is a firm which provides consultancy related to various areas like, Education, Finance, Health, Social Media, Marriage and Others on the basis of applications received. The following table shows the percent of applications received for consultancy over time under different areas. The total number of applications received during Feb 2025 was larger than the number received in Apr 2025. The total number of applications received during Jan 2025 was larger than the number received in Mar 2025.\n\n| Area | Jan 2025 | Feb 2025 | Mar 2025 | Apr 2025 |\n|---|---|---|---|---|\n| Education | 38 | 33 | 19 | 17 |\n| Finance | 25 | 30 | 37 | 45 |\n| Health | 11 | 18 | 5 | 18 |\n| Social Media | 5 | 3 | 10 | 6 |\n| Marriage | 3 | 7 | 10 | 11 |\n| Others | 18 | 9 | 19 | 3 |\n| Total Percentage | 100% | 100% | 100% | 100% |\n\n",
+   "options": [
+    "Apr > Mar > Feb > Jan",
+    "Jan > Feb > Mar > Apr",
+    "Jan > Feb > Apr > Mar",
+    "can not be determined."
+   ]
+  },
+  "Q6": {
+   "stem": "The UGC has given a 10 point scale for grading. Arrange the following grades for highest to lowest performance.\n\nA. F\n\nB. P\n\nC. O\n\nD. A\n\nE. Ab\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, A, D, E, C",
+    "C, D, B, A, E",
+    "A, D, C, B, E",
+    "E, A, B, D, C"
+   ]
+  },
+  "Q7": {
+   "stem": "Which of the following, taken together, make a valid syllogism\n\nA. Apples are not sweets.\n\nB. Some apples are sweets.\n\nC. All sweets are tasty.\n\nD. Some apples are not tasty.\n\nE. No apple is tasty.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, D, C only",
+    "E, A, B only",
+    "C, E, A only",
+    "C, B, E only"
+   ]
+  },
+  "Q8": {
+   "stem": "Arrange the following in a meaningful order, from particular to general :\n\nA. Family\n\nB. Community\n\nC. Member\n\nD. Locality\n\nE. Country\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C, D, E",
+    "B, C, A, E, D",
+    "C, A, B, D, E",
+    "E, D, C, A, B"
+   ]
+  },
   "Q9": {
-   "note": "TheWholeTest says no printed option had the right order, so it rewrote option D. In the real paper, option D may read differently."
+   "stem": "Arrange the following computers in a chronological order:\n\nA. The Atanasoft Berry Computer (ABC)\n\nB. IBM- 701\n\nC. The Mark I Computer\n\nD. UNIVAC I\n\nE. IBM-650\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C, D, A, E, B",
+    "A, C, E, B, D",
+    "A, C, E, D, B",
+    "C, A, D, B, E"
+   ],
+   "note": "No option is right. The real order is A, C, D, B, E (ABC 1942, Mark I 1944, UNIVAC I 1951, IBM 701 1952, IBM 650 1954). D is the closest and is what our source marks."
+  },
+  "Q10": {
+   "stem": "Which of the following are used as Social Networking Sites?\n\nA. Twitter\n\nB. Instagram\n\nC. LinkedIn\n\nD. Blackbox\n\nE. Snapchat\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B only",
+    "A, B, C only",
+    "A, B, C, D only",
+    "A, B, C, E only"
+   ]
+  },
+  "Q11": {
+   "stem": "Select characteristics of Learner Centered Approach.\n\nA. It is centered on the needs of learner predecided by her parents\n\nB. It lays emphasis on skills\n\nC. It lays emphasis on indirect strategies.\n\nD. It is dependent on the training teacher has gone through\n\nE. It can be used in privately managed schools only\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A and E only",
+    "B and C only",
+    "D and E only",
+    "A, B, D and E only"
+   ]
+  },
+  "Q12": {
+   "stem": "Working of the circulatory system of the human body is shown by a teacher on screen. Such simulations have tremendous potential for instructional purpose. This aligns best with-",
+   "options": [
+    "Computer aided learning",
+    "Activity-based learning",
+    "Peer-tutoring",
+    "Heuristic-learning"
+   ]
+  },
+  "Q13": {
+   "stem": "The NPE 1986 envisaged setting up of residential schools with an aim of providing excellence coupled with equity and social justice. This led to the establishment of:",
+   "options": [
+    "Kendriya Vidyalayas",
+    "Navyug Schools",
+    "Navodaya Vidyalayas",
+    "Eklavya Residential Schools"
+   ]
+  },
+  "Q14": {
+   "stem": "A term drawn from theology, concerned with the theory and method of the interpretation of human action, is known as",
+   "options": [
+    "Theological reasoning",
+    "Philosophy",
+    "Grounded theory",
+    "Hermeneutics"
+   ]
+  },
+  "Q15": {
+   "stem": "Select correct number sequeces from the following:\n\nA. 5, 7, 13, 25, 45, 75\n\nB. 17, 40, 109, 224, 385\n\nC. 4, 11, 19, 41, 79, 169\n\nD. 3, 2, 0, -9, -52, -280\n\nE. 4, 13, 31, 67, 139, 280\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, C only",
+    "A, B only",
+    "A, C only",
+    "D, E only"
+   ]
   },
   "Q16": {
-   "note": "TheWholeTest says “A, C & E” was not among the printed options, so it rewrote option D. In the real paper, option D may read differently."
+   "stem": "Select the correct statements in context of communication models.\n\nA. Feedback is the transmission of receiver's reaction back to the sender\n\nB. Encoding is the task/process done at receiver's end\n\nC. Noise is anything that is added to the signal between its transmission and reception that is not intended by the source\n\nD. Decoding is the task/process done at sender's end\n\nE. Medium is the means through message is conveyed\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C, D & E only",
+    "B, D & E only",
+    "A, B & C only",
+    "A, B & E only"
+   ],
+   "note": "No option is right. The true statements are A, C and E. D is what our source marks, but B is false: encoding is done by the **sender**."
+  },
+  "Q17": {
+   "stem": "The ability to access, analyze, evaluate and communicate media messages is-",
+   "options": [
+    "Narrative Setting",
+    "Propaganda",
+    "Media literacy",
+    "Media hype"
+   ]
+  },
+  "Q18": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Q, N, K, H, E, ? | I. C |\n| B. O, B, L, ?, I, D, F, E, C | II. K |\n| C. Z, U, Q, N, L, ? | III. B |\n| D. A, C, ?, G, I | IV. E |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-III, B-I, C-IV, D-II",
+    "A-I, B-II, C-IV, D-III",
+    "A-III, B-I, C-II, D-IV"
+   ]
+  },
+  "Q19": {
+   "stem": "A computer costs 50,000 Rupees and printer costs 20,000 Rupees. In a sale, the price of computer is reduced by 17% and that of printer is reduced by x%. If a person purchased both the printer and the computer with a total cost of 50,000 rupees, then the value of x is-",
+   "options": [
+    "57.5",
+    "52.5",
+    "33",
+    "66"
+   ]
+  },
+  "Q20": {
+   "stem": "Arrange the following steps in the process of deduction:\n\nA. Theory\n\nB. Hypothesis\n\nC. Data collection\n\nD. Revision of theory\n\nE. Findings\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C, E, D",
+    "B, C, D, A, E",
+    "E, B, C, A, D",
+    "A, E, B, C, D"
+   ]
+  },
+  "Q21": {
+   "stem": "Select the CORRECT statements pertaining to NEP 2020:\n\nA. It promotes secular and minorities education vehemently\n\nB. It promotes multiple entry-multiple exit in higher education\n\nC. It recommends that the state must spend 10 percent of GDP on education\n\nD. It affirms that Sanskrit has more literature than Latin and Persian\n\nE. It promotes private philanthropic education\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B and C",
+    "C and D",
+    "B, D and E",
+    "A and E"
+   ]
+  },
+  "Q22": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Middle term undistributed in the premises. | I. Existential Fallacy |\n| B. Presence of two negative premises in an argument. | II. Fallacy of illicit major and minor term |\n| C. Particular conclusion with negative premises. | III. Exclusive premises |\n| D. Any term distributed in conclusion but undistributed in premises. | IV. Undistributed Middle |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-I, C-IV, D-III",
+    "A-IV, B-II, C-III, D-I",
+    "A-IV, B-III, C-I, D-II"
+   ]
+  },
+  "Q23": {
+   "stem": "SSD stands for",
+   "options": [
+    "Solid State Disk",
+    "Serial State Disk",
+    "Solid Stage Disk",
+    "Serial Stage Disk"
+   ]
+  },
+  "Q24": {
+   "stem": "Planning teaching involves making decisions. Which of the following decision reflects this dictum?",
+   "options": [
+    "Selection of the profession",
+    "Content selection and pedagogical methods",
+    "Selection of the course for admission",
+    "Planning to migrate abroad"
+   ]
+  },
+  "Q25": {
+   "stem": "Per and Polyfluorinated alkyl substances are called Forever Chemicals which are highly persistent. They can be found in\n\nA. Paper and Cardboard food packaging\n\nB. Textiles\n\nC. DDT\n\nD. Cosmetics\n\nE. Nuclear Industry waste\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C only",
+    "A, B, D only",
+    "B, C, D only",
+    "B, C, E only"
+   ]
+  },
+  "Q26": {
+   "stem": "Arrange the following chronologically\n\nA. University of Bombay, Calcutta and Madras\n\nB. University Grants Commission\n\nC. Panjab University, Lahore\n\nD. Banaras Hindu University\n\nE. University of Delhi\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, A, C, D, E",
+    "A, C, D, E, B",
+    "D, E, C, B, A",
+    "A, B, C, D, E"
+   ]
+  },
+  "Q27": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. All real values of x satisfying (4x+1) < 13 and (x+1) > 3 lie in the interval | I. (5, 6) |\n| B. All real values of x satisfying 1 ≤ (x²+1) < 5 lie in the interval | II. (3, 4) |\n| C. All real x satisfying (x+7) < (3x+1) < (x+9) lie in interval | III. (2, 3) |\n| D. All real x satisfying 5 < (4x-15) < 9 lie in interval | IV. (-2, 2) |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-I, C-III, D-IV",
+    "A-IV, B-III, C-I, D-II"
+   ]
+  },
+  "Q28": {
+   "stem": "As per Maslow's hierarchy of needs, arrange the following needs from basic to self fulfilment needs (Bottom to top)\n\nA. Self actualization\n\nB. Physiological needs\n\nC. Belongingness and love needs\n\nD. Safety needs\n\nE. Esteem needs\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, D, C, E, A",
+    "B, C, E, A, D",
+    "A, B, D, C, E",
+    "C, A, B, D, E"
+   ]
+  },
+  "Q29": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Tom Hanks | I. Titanic |\n| B. Guru Dutt | II. Forest Gump |\n| C. Tom Cruise | III. Pyasa |\n| D. Leonard DiCaprio | IV. Mission Impossible |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-I, B-III, C-II, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-III, B-IV, C-I, D-II"
+   ]
+  },
+  "Q30": {
+   "stem": "Arrange the following industrial sources of noise in descending order as per their noise level (in dB)\n\nA. Steel plate riveting\n\nB. High speed drill\n\nC. Circular saw\n\nD. Farm tractor\n\nE. Milling machine\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, A, D, C, E",
+    "A, C, D, E, B",
+    "D, B, A, E, C",
+    "C, D, E, B, A"
+   ],
+   "note": "The key looks wrong. The usual textbook table is riveting 130, circular saw 110, farm tractor 103, milling machine 90, high-speed drill 85 dB, which is option B. The key is A."
+  },
+  "Q31": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Nalanda | I. Medicine and Arts |\n| B. Ujjain | II. Hinyana Buddhism |\n| C. Takshashila | III. Mahayana Buddhism and Secular Studies |\n| D. Vallabhi | IV. Physics and Astronomy |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-III, D-IV",
+    "A-I, B-II, C-IV, D-III",
+    "A-IV, B-III, C-I, D-II",
+    "A-III, B-IV, C-I, D-II"
+   ]
+  },
+  "Q32": {
+   "stem": "Arrange the following in increasing order\n\nA. True discount for the present worth of 5000 for a period of 4 months with rate of interest 9% per annum\n\nB. True discount for the present worth of 8000 for a period of 3 months with rate of interest 8% per annum\n\nC. True discount for the present worth of 6000 for a period of 6 months with rate of interest 6% per annum\n\nD. True discount for the present worth of 7000 for a period of 4 months with rate of interest 7% per annum\n\nE. True discount for the present worth of 9000 for a period of 6 months with rate of interest 5% per annum\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C&lt;A&lt;D&lt;B&lt;E",
+    "A&lt;B&lt;D&lt;E&lt;C",
+    "B&lt;A&lt;D&lt;C&lt;E",
+    "A&lt;B&lt;D&lt;C&lt;E"
+   ]
+  },
+  "Q33": {
+   "stem": "'A break in the chronology of a narrative in which events from the past are disclosed to reader, listener or viewer and which have a bearing on the present situation' can be easily noticed in cinema. What is this style?",
+   "options": [
+    "Flash forward",
+    "Flash folk",
+    "Flashback",
+    "Flak"
+   ]
+  },
+  "Q34": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Methanol | I. Mixture of ethanol and gasoline |\n| B. Ethanol | II. High energy content |\n| C. Gasohol | III. Produced by bacterial anaerobic digestion |\n| D. Butanol | IV. Can be derived from potato waste |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-II, C-IV, D-III",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-III, C-IV, D-I",
+    "A-III, B-IV, C-I, D-II"
+   ]
+  },
+  "Q35": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Rashtriya Avishkar Abhiyan | I. Identification of talented students |\n| B. e-Pathshala | II. Assessment of learning outcomes |\n| C. NAS | III. To promote scientific temper and innovation |\n| D. NTSE | IV. Digital access to textbooks and resources |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-IV, B-III, C-I, D-II",
+    "A-II, B-I, C-IV, D-III",
+    "A-I, B-II, C-III, D-IV"
+   ]
+  },
+  "Q36": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Arbitrary approach | I. A panel evaluates the items chosen for inclusion in the instrument according to their relevance |\n| B. Factor Scales | II. Scale is developed on adhoc basis |\n| C. Consensus approach | III. Intercorrelation of items which indicates that a common factor accounts for the relationship between items |\n| D. Cumulative Scales | IV. Chosen on the basis of their confirming to some ranking of items with ascending or descending discriminating power. |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-II, C-I, D-IV",
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-III, B-II, C-IV, D-I"
+   ]
+  },
+  "Q37": {
+   "stem": "E-learning strategies are supported by:\n\nA. Virtual Classroom\n\nB. TCP/IP\n\nC. Instant messaging\n\nD. Satellite classroom\n\nE. Web casting\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C only",
+    "C, D, E only",
+    "A, C, E only",
+    "A, D, C only"
+   ]
+  },
+  "Q38": {
+   "stem": "Arrange the following United Nations Conferences/Conventions according to the year they were held:\n\nA. The Stockholm Conference\n\nB. The Kyoto Protocol\n\nC. Montreal Protocol\n\nD. Vienna Convention for the protection of ozone layer\n\nE. The Biodiversity Convention\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C, D, E",
+    "A, C, E, D, B",
+    "A, D, C, E, B",
+    "A, E, B, C, D"
+   ]
+  },
+  "Q39": {
+   "stem": "Arrange the steps of a research sequentially:\n\nA. Writing Report\n\nB. Data analysis\n\nC. Review of literature\n\nD. Choice of research design\n\nE. Sampling and Data collection\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "E, D, A, C, B",
+    "B, A, D, C, E",
+    "E, B, D, C, A",
+    "C, D, E, B, A"
+   ]
+  },
+  "Q40": {
+   "stem": "The difference in sea-surface temperature between one location in the Western Indian Ocean and one location in the Eastern Indian Ocean is called:",
+   "options": [
+    "Indian Ocean Dipole",
+    "Indian Ocean Oscillation",
+    "El Nino Southern Oscillation",
+    "Madden Julian Oscillation"
+   ]
+  },
+  "Q41": {
+   "stem": "Which of the following Pramanas (valid means of knowledge) are accepted by Nyaya school of philosophy?",
+   "options": [
+    "Pratyaksha and Anumana only",
+    "Anumana and Verbal Testimony (Shabda) only",
+    "Pratyaksha and Upamana only",
+    "Pratyaksha, Anumana, Verbal Testimony (Shabda) and Upamana"
+   ]
+  },
+  "Q42": {
+   "stem": "In the first figure, which are the valid moods?\n\nA. AAA\n\nB. AEE\n\nC. EAE\n\nD. AOO\n\nE. EIO\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, C, E only",
+    "B, A, C only",
+    "D, B, A only",
+    "E, A, B only"
+   ]
+  },
+  "Q43": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Personal Basis Model | I. Working in a group |\n| B. Social Interaction Model | II. Teacher as the main figure in class |\n| C. Behaviour Altering Model | III. Memorization, practice and transfer of learning |\n| D. Information Development Model | IV. Instruction based on human relations |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-IV, C-II, D-III",
+    "A-IV, B-I, C-II, D-III",
+    "A-IV, B-III, C-I, D-II",
+    "A-I, B-III, C-II, D-IV"
+   ]
+  },
+  "Q44": {
+   "stem": "Which of the following are methods of control on intervening variables.\n\nA. Deductive manipulation\n\nB. Inferential manipulation\n\nC. Statistical manipulation\n\nD. Physical manipulation\n\nE. Selective manipulation\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C only",
+    "B, C, D only",
+    "C, D, E only",
+    "E, A, B only"
+   ]
+  },
+  "Q45": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Algorithm | I. Range of frequencies over which signals are transmitted |\n| B. Modem | II. Converts digital signals to sine waves and vice-versa |\n| C. Bandwidth | III. Pictorial representation of a computational procedure |\n| D. Flowchart | IV. Finite sequence to solve a problem |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-IV, B-I, C-II, D-III",
+    "A-IV, B-II, C-I, D-III",
+    "A-II, B-IV, C-III, D-I",
+    "A-II, B-III, C-IV, D-I"
+   ]
+  },
+  "Q46": {
+   "stem": "Disability can be done away by:\n\nPerhaps the best known of these sociologists is Oliver (1990), who argues that the biomedical model of disability leads to what he calls an ideology of personal tragedy which stresses the need for the individual disabled person to come to terms with 'their' problem, by struggling to cope as best they can.\n\nOliver calls this the personal tragedy model because it tends to describe disability as some terrible personal problem, which has ruined that person's life. He suggests that this model has now become taken for granted, achieving 'ideological hegemony' in the way that disabled people are viewed.\n\nIn place of the individualistic or personal tragedy model, Oliver argues that disability should be seen as a social problem and that it can only be understood within a wider social and economic framework, that is, within a social model.\n\nOliver argues that a clear distinction can be made between impairment and disability. A person may have a physical impairment of some kind, but it only becomes a disability when society organises social and economic features in such a way as to translate the impairment into a disability. For example, if the only means to enter a cinema is by using steps, then a person who has an impairment which leads them to use a wheelchair becomes disabled. However, if a ramp is provided and the ticket booth is at a lower height, and adequate spaces are provided for wheelchair users, then the person is no longer disabled. So, disability derives from organising society in such a way as to change impairment into disability.",
+   "options": [
+    "Giving adequate medical treatment to everyone.",
+    "Reorganizing society to facilitate access of all social space to the impaired.",
+    "By re-orienting disabled persons.",
+    "By re-orienting parents to prevent birth of disabled children."
+   ]
+  },
+  "Q47": {
+   "stem": "Oliver rebuts personal tragedy model because:\n\nPerhaps the best known of these sociologists is Oliver (1990), who argues that the biomedical model of disability leads to what he calls an ideology of personal tragedy which stresses the need for the individual disabled person to come to terms with 'their' problem, by struggling to cope as best they can.\n\nOliver calls this the personal tragedy model because it tends to describe disability as some terrible personal problem, which has ruined that person's life. He suggests that this model has now become taken for granted, achieving 'ideological hegemony' in the way that disabled people are viewed.\n\nIn place of the individualistic or personal tragedy model, Oliver argues that disability should be seen as a social problem and that it can only be understood within a wider social and economic framework, that is, within a social model.\n\nOliver argues that a clear distinction can be made between impairment and disability. A person may have a physical impairment of some kind, but it only becomes a disability when society organises social and economic features in such a way as to translate the impairment into a disability. For example, if the only means to enter a cinema is by using steps, then a person who has an impairment which leads them to use a wheelchair becomes disabled. However, if a ramp is provided and the ticket booth is at a lower height, and adequate spaces are provided for wheelchair users, then the person is no longer disabled. So, disability derives from organising society in such a way as to change impairment into disability.",
+   "options": [
+    "It is an accident that makes one impaired, not a willful choice.",
+    "In society, disability is a taboo.",
+    "It sees disability as an individualistic problem that disrupts one's life.",
+    "It is not the willingness of God to make someone disabled."
+   ]
+  },
+  "Q48": {
+   "stem": "The society organizes social and economic features in such a way that:\n\nPerhaps the best known of these sociologists is Oliver (1990), who argues that the biomedical model of disability leads to what he calls an ideology of personal tragedy which stresses the need for the individual disabled person to come to terms with 'their' problem, by struggling to cope as best they can.\n\nOliver calls this the personal tragedy model because it tends to describe disability as some terrible personal problem, which has ruined that person's life. He suggests that this model has now become taken for granted, achieving 'ideological hegemony' in the way that disabled people are viewed.\n\nIn place of the individualistic or personal tragedy model, Oliver argues that disability should be seen as a social problem and that it can only be understood within a wider social and economic framework, that is, within a social model.\n\nOliver argues that a clear distinction can be made between impairment and disability. A person may have a physical impairment of some kind, but it only becomes a disability when society organises social and economic features in such a way as to translate the impairment into a disability. For example, if the only means to enter a cinema is by using steps, then a person who has an impairment which leads them to use a wheelchair becomes disabled. However, if a ramp is provided and the ticket booth is at a lower height, and adequate spaces are provided for wheelchair users, then the person is no longer disabled. So, disability derives from organising society in such a way as to change impairment into disability.",
+   "options": [
+    "Enabled bodied are more intelligent citizens.",
+    "Impairment translates into quality of social adjustment of everyone.",
+    "Accessing social space becomes a challenge for the impaired.",
+    "Impaired people must be provided everything within their residence."
+   ]
+  },
+  "Q49": {
+   "stem": "The clear distinction between impairment and disability is:\n\nPerhaps the best known of these sociologists is Oliver (1990), who argues that the biomedical model of disability leads to what he calls an ideology of personal tragedy which stresses the need for the individual disabled person to come to terms with 'their' problem, by struggling to cope as best they can.\n\nOliver calls this the personal tragedy model because it tends to describe disability as some terrible personal problem, which has ruined that person's life. He suggests that this model has now become taken for granted, achieving 'ideological hegemony' in the way that disabled people are viewed.\n\nIn place of the individualistic or personal tragedy model, Oliver argues that disability should be seen as a social problem and that it can only be understood within a wider social and economic framework, that is, within a social model.\n\nOliver argues that a clear distinction can be made between impairment and disability. A person may have a physical impairment of some kind, but it only becomes a disability when society organises social and economic features in such a way as to translate the impairment into a disability. For example, if the only means to enter a cinema is by using steps, then a person who has an impairment which leads them to use a wheelchair becomes disabled. However, if a ramp is provided and the ticket booth is at a lower height, and adequate spaces are provided for wheelchair users, then the person is no longer disabled. So, disability derives from organising society in such a way as to change impairment into disability.",
+   "options": [
+    "Impairment is physical whereas disability is a mental problem.",
+    "Impairment is personal whereas disability is social.",
+    "Impairment can be treated medically and disability can not be cured.",
+    "Impairment is inaccessibility to social spaces whereas disability is fair access to every social space."
+   ]
+  },
+  "Q50": {
+   "stem": "Oliver argues that disability is a social problem because:\n\nPerhaps the best known of these sociologists is Oliver (1990), who argues that the biomedical model of disability leads to what he calls an ideology of personal tragedy which stresses the need for the individual disabled person to come to terms with 'their' problem, by struggling to cope as best they can.\n\nOliver calls this the personal tragedy model because it tends to describe disability as some terrible personal problem, which has ruined that person's life. He suggests that this model has now become taken for granted, achieving 'ideological hegemony' in the way that disabled people are viewed.\n\nIn place of the individualistic or personal tragedy model, Oliver argues that disability should be seen as a social problem and that it can only be understood within a wider social and economic framework, that is, within a social model.\n\nOliver argues that a clear distinction can be made between impairment and disability. A person may have a physical impairment of some kind, but it only becomes a disability when society organises social and economic features in such a way as to translate the impairment into a disability. For example, if the only means to enter a cinema is by using steps, then a person who has an impairment which leads them to use a wheelchair becomes disabled. However, if a ramp is provided and the ticket booth is at a lower height, and adequate spaces are provided for wheelchair users, then the person is no longer disabled. So, disability derives from organising society in such a way as to change impairment into disability.",
+   "options": [
+    "It is a divine curse to be suffered by the society.",
+    "Physical impairment translates into disability due to social and economic structures.",
+    "Individual as a part of society has gone through personal tragedy.",
+    "Impairment and disability are one and the same."
+   ]
   }
  },
  "p2": {
+  "Q1": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Pivot point | I. Reflection |\n| B. Fixed point | II. Shear |\n| C. Mirror image | III. Rotation |\n| D. Distortion | IV. Scaling |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-III, B-IV, C-II, D-I",
+    "A-IV, B-III, C-II, D-I",
+    "A-I, B-II, C-III, D-IV"
+   ]
+  },
+  "Q2": {
+   "stem": "How many edges are there in a graph with 10 vertices each of degree six?",
+   "options": [
+    "60",
+    "15",
+    "20",
+    "30"
+   ]
+  },
+  "Q3": {
+   "stem": "Which of the following have true value if universe of discourse consist of all integers:\n\nA. ∃n (2n = 3n)\n\nB. ∀n (n² ≥ n)\n\nC. ∀n (2n > n)\n\nD. ∃n (n² = 2)\n\nE. ∀x∀y ∃z (xy = z)\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B, C and E only",
+    "A, B and E only",
+    "A, B, C and D only",
+    "B, C, D and E only"
+   ]
+  },
+  "Q4": {
+   "stem": "Arrange the following in the correct order in the context of OSI model (from bottom to top)\n\nA. Network layer\n\nB. Physical layer\n\nC. Presentation layer\n\nD. Data link layer\n\nE. Application layer\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "D A C B E",
+    "A C E B D",
+    "B D A C E",
+    "C A B E D"
+   ]
+  },
+  "Q5": {
+   "stem": "Which topology requires a central controller or a hub?",
+   "options": [
+    "Bus",
+    "Star",
+    "Mesh",
+    "Ring"
+   ]
+  },
+  "Q6": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Wait-for graph | I. Holds all locks until it commits |\n| B. Precedence graph | II. Holds write-locks until it commits |\n| C. Rigorous 2PL | III. Use to check deadlocks |\n| D. Strict 2PL | IV. Used to check serialzability |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-III, B-IV, C-II, D-I",
+    "A-IV, B-I, C-II, D-III",
+    "A-IV, B-III, C-II, D-I"
+   ]
+  },
+  "Q7": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. 214 | I. Service Ready |\n| B. 421 | II. Transaction Failed |\n| C. 220 | III. Help message |\n| D. 554 | IV. Service Not Available |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-III, C-I, D-II",
+    "A-IV, B-I, C-III, D-II",
+    "A-II, B-III, C-IV, D-I"
+   ]
+  },
+  "Q8": {
+   "stem": "Identify the incorrect statements from the following regarding the protocols used in the TCP/IP protocol suite.\n\nA. IP is a reliable connection less protocol.\n\nB. ARP is used to find the physical address of a node given its logical address\n\nC. ICMP is used to send notification of datagram problems to the recipient of the message.\n\nD. IGMP is used to facilitate simultaneous transmission of a message to a group of recipients.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "B and D only",
+    "D only",
+    "A and C only",
+    "A, C and D only"
+   ]
+  },
+  "Q9": {
+   "stem": "Which of the following technologies enables the creation of virtual servers in cloud computing environment?",
+   "options": [
+    "DNS Server",
+    "Hypervisor",
+    "Firewall",
+    "Load Balancer"
+   ]
+  },
+  "Q10": {
+   "stem": "Which document outlines the functional and non-functional requirements of a software system?",
+   "options": [
+    "SRS Document",
+    "Design Document",
+    "Test Plan",
+    "User Manual"
+   ]
+  },
+  "Q11": {
+   "stem": "What does “Amdahl's Law” describe in the cantext of parallel processing ?",
+   "options": [
+    "Maximum speedup achievable, considering serial and parallel portions of a program",
+    "The efficiency of message passing in a distributed memory system",
+    "Computational efficiency of a parallel algorithm",
+    "The reliability of a fault tolerant system"
+   ]
+  },
+  "Q12": {
+   "stem": "Arrange the following in terms of their capacity from smallest to largest :\n\nA. L3 Cache\n\nB. L1 Cache\n\nC. CPU Register\n\nD. L2 Cache\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "C, D, B, A",
+    "C, A, B, D",
+    "C, B, D, A",
+    "A, C, D, B"
+   ]
+  },
   "Q13": {
-   "note": "Statement D is also false: H₁ − H₂ never contains the identity, so it can't be a subgroup. The key accepts only A."
+   "stem": "Let &lt;H1, ∗> and &lt;H2, ∗> be subgroups of group &lt;G, ∗>. Which of the following is False?",
+   "options": [
+    "H1.H2 = {h1 ∗ h2 : h1 ∈ H1 and h2 ∈ H1} is a subgroup.",
+    "H1.H2 = {h1 ∗ h2 : h1 ∈ H1 and h2 ∈ H1} is a normal subgroup given that H1 and H2 are normal subgroups.",
+    "&lt;H1 ∩ H2, ∗> is a subgroup.",
+    "&lt;H1 ∩ H2, ∗> is a subgroup."
+   ],
+   "note": "The paper prints options C and D the same, and \"h₂ ∈ H₁\" is a slip for H₂. The answer, A, is not affected."
+  },
+  "Q14": {
+   "stem": "Which of the following deals with the interaction between computers and humans using the natural language.",
+   "options": [
+    "PROLOG",
+    "ELIZA",
+    "NLP",
+    "LISP"
+   ]
+  },
+  "Q15": {
+   "stem": "In Rate Monotonic scheduling, if a task has a period of 80 ms and an execution time of 55 ms, then its processor utilization and task rate will be",
+   "options": [
+    "0.69, 12.5 Hz",
+    "0.58, 12.3 Hz",
+    "0.48, 11.4 Hz",
+    "0.38, 10.5 Hz"
+   ]
+  },
+  "Q16": {
+   "stem": "What is the correct sequence of database design process?\n\nA. Create conceptual schema\n\nB. Data model mapping\n\nC. Requirements collection and analysis\n\nD. Physical design\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C, A, B, D",
+    "C, B, A, D",
+    "A, B, C, D",
+    "A, C, B, D"
+   ]
+  },
+  "Q17": {
+   "stem": "Choose the correct order for the following sequence in the context of OSI layers (from bottom to top)\n\nA. Transforming the datagrams into frame for transmission\n\nB. Transmission of bits over communication channel\n\nC. Handling user interface\n\nD. Control and monitoring of subnet\n\nE. Transmission of data using either connection-oriented or connection-less protocol\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A B C D E",
+    "B C D E A",
+    "B A D E C",
+    "A B D E C"
+   ]
+  },
+  "Q18": {
+   "stem": "Given the functions:\n\nPredecessor function : Pred (x) = x − 1\n\nand T(x,y+1) = pred (T(x,y)),T(x,0)=x.\n\nWhich of the following operations is a candidate for T?",
+   "options": [
+    "Subtraction Operation",
+    "Addition Operation",
+    "Multiplication Operation",
+    "Division Operation"
+   ]
+  },
+  "Q19": {
+   "stem": "For the relation schema r (M,Y, P, MP, C) and set of functional dependencies F = {M→MP, {M, Y} → P, MP → C}, which of the following is the key?",
+   "options": [
+    "M",
+    "{M, Y}",
+    "{M, C}",
+    "MP"
+   ]
+  },
+  "Q20": {
+   "stem": "The problem(s) in piggybacking acknowledgement frames is :\n\nA. There is no need to send separate acknowledgement frames\n\nB. It requires more bandwidth\n\nC. To ascertain, how long the data link layer must wait for a packet onto which the acknowledgement is attached\n\nD. Numbers of acknowledgement frames decrease\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A and D only",
+    "B only",
+    "B and C only",
+    "C only"
+   ]
+  },
+  "Q21": {
+   "stem": "What is the maximum number of nodes that can be inserted in the following AVL tree without changing its height ?\n\n```mermaid\nflowchart TD\n  n60((60)) --> n50((50))\n  n60 --> n70((70))\n  n70 --> n80((80))\n```",
+   "options": [
+    "2",
+    "4",
+    "3",
+    "5"
+   ]
+  },
+  "Q22": {
+   "stem": "Match the LIST-I with LIST-II\n\nEach of the following relations is defined on set {1, 2, 3, 4}. Match the relation types.\n\n| List I | List II |\n|---|---|\n| A. {(2, 2), (2, 3), (2, 4), (3, 2), (3, 3), (3, 4)} | I. Anti symmetric |\n| B. {(2, 4), (4, 2)} | II. Only transitive |\n| C. {(1, 2), (2, 3), (3, 4)} | III. Only symmetric |\n| D. {(1, 3), (1, 4), (2, 3), (2, 4), (3, 1), (3, 4)} | IV. neither symmetric, nor transitive |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-IV, B-III, C-I, D-II",
+    "A-I, B-III, C-IV, D-II"
+   ]
+  },
+  "Q23": {
+   "stem": "Match List - I with List - II.\n\n| List I | List II |\n|---|---|\n| A. Macros | I. Converts high level code to object (Machine) code |\n| B. Assembler | II. Used for code Expansion |\n| C. Loader | III. Used to translate assembly language code to object code |\n| D. Compiler | IV. Used to allocate memory and relocate program in memory |\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-III, C-IV, D-I",
+    "A-IV, B-I, C-III, D-II"
+   ]
+  },
+  "Q24": {
+   "stem": "How many solution does the equation\n\nx + y + z = 11 have, where x, y, z are non-negative integers?",
+   "options": [
+    "33",
+    "66",
+    "68",
+    "78"
+   ]
+  },
+  "Q25": {
+   "stem": "Out of 32 people, 30 people save paper and 14 people save plastic bottles. What is the total number of people who save both paper and plastic bottles? Assume all people save either paper or plastic bottles or both paper and plastic bottles,",
+   "options": [
+    "12",
+    "14",
+    "16",
+    "18"
+   ]
+  },
+  "Q26": {
+   "stem": "Arrange the following families of languages from specialization to generalization, defined over alphabet Σ :\n\nA. Family of all regular languages.\n\nB. Family of all Turing acceptable languages.\n\nC. Family of all Turing decidable languages.\n\nD. Family of all context free languages.\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A, B, C, D",
+    "A, C, B, D",
+    "A, D, C, B",
+    "A, D, B, C"
+   ]
+  },
+  "Q27": {
+   "stem": "Consider the following binary codes\n\n| Code | Value |\n|---|---|\n| C1 | 00000 |\n| C2 | 01011 |\n| C3 | 10101 |\n\nWhat is the maximum Hamming Distance value for all pairs of above mentioned codes.",
+   "options": [
+    "2",
+    "3",
+    "4",
+    "5"
+   ]
+  },
+  "Q28": {
+   "stem": "Which of the following is not a 'concern' during the management of a software project?",
+   "options": [
+    "Project/Product information",
+    "Product quality",
+    "Time",
+    "Money"
+   ],
+   "note": "Debatable: quality is also a manager's concern. Learn it only as the key's answer."
+  },
+  "Q29": {
+   "stem": "Which of the following relational algebraic expression is equivalent to the SQL query SELECT X FROM B WHERE Y ?",
+   "options": [
+    "σ_Y(π_X(B))",
+    "π_Y(σ_X(B))",
+    "σ_X(π_Y(B))",
+    "π_X(σ_Y(B))"
+   ]
+  },
+  "Q30": {
+   "stem": "Which of the following are true?\n\nA. A database may have only one primary key\n\nB. Every key is a candidate key\n\nC. There can be multiple candidate keys\n\nD. There can be more than one super keys\n\nE. Every candidate key is a primary key.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, C, D only",
+    "A, D, E only",
+    "B, C, D only",
+    "B, D, E only"
+   ]
+  },
+  "Q31": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Commutative law | I. P∧(Q∨R) ≡ (P∧Q) ∨ (P∧R) |\n| B. Distributive law | II. P∧(P∨Q) ≡ P |\n| C. Demorgan law | III. P∧Q ≡ Q∧P |\n| D. Adsorption law | IV. ¬(P∨Q) ≡ ¬P∧¬Q |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-II, B-I, C-IV, D-III",
+    "A-III, B-I, C-IV, D-II",
+    "A-IV, B-II, C-III, D-I"
+   ]
+  },
+  "Q32": {
+   "stem": "Match List - I with List - II.\n\n| List I | List II |\n|---|---|\n| A. Merge sort | I. n² |\n| B. Binary search | II. nlogn |\n| C. Quick sort | III. n |\n| D. Search in an unsorted array | IV. logn |\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A-I, B-IV, C-II, D-III",
+    "A-I, B-II, C-III, D-IV",
+    "A-II, B-I, C-III, D-IV",
+    "A-II, B-IV, C-I, D-III"
+   ]
   },
   "Q33": {
+   "stem": "Which of the following statements is incorrect ?",
+   "options": [
+    "Given a context free grammar G and a string x, an algorithm can be designed to decide whether x∈L(G) in polynomial time.",
+    "Given a context free language L, its complement is also context free.",
+    "The language {aⁿ bᵐ cᵖ : m, n, p ≥ 0, m ≠ n or m ≠ p} is not deterministic context free.",
+    "Class of deterministic context free languages is closed under intersection."
+   ],
    "note": "Statement D is also incorrect: deterministic context-free languages are not closed under intersection. The key accepts only B."
   },
+  "Q34": {
+   "stem": "For sending input I₆ to the output line of an 8 × 1 multiplexer (inputs I₀ to I₇, selection lines S₂ S₁ S₀), which combination of selection lines is required?",
+   "options": [
+    "001",
+    "100",
+    "110",
+    "111"
+   ]
+  },
+  "Q35": {
+   "stem": "Arrange the following data types in non-decreasing order according to the length of their representation in C++.\n\nA. char\n\nB. int\n\nC. float\n\nD. double\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "B, A, C, D",
+    "A, B, D, C",
+    "D, C, B, A",
+    "A, B, C, D"
+   ]
+  },
+  "Q36": {
+   "stem": "The number of leaf nodes in a full 4-ary rooted tree of n nodes is",
+   "options": [
+    "n/2",
+    "(2 n − 1) / 4",
+    "(n + 1) / 4",
+    "(3 n + 1) / 4"
+   ]
+  },
+  "Q37": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Classical Waterfall Model | I. Risk Analysis |\n| B. Prototype Model | II. Large Problem with Incremental delivery |\n| C. Evolutionary Model | III. Clear Requirements |\n| D. Spiral Model | IV. Requirements are not well understood |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-I, B-III, C-II, D-IV",
+    "A-III, B-IV, C-II, D-I",
+    "A-II, B-III, C-IV, D-I",
+    "A-IV, B-I, C-III, D-II"
+   ]
+  },
+  "Q38": {
+   "stem": "Match List - I with List - II.\n\n| List I | List II |\n|---|---|\n| A. Latency | I. number of tasks completed in a given time period |\n| B. Delay | II. causes the current activity to be deferred |\n| C. Throughput | III. time elapsed before next activity starts |\n| D. Interrupt | IV. time to complete a single task |\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A-I, B-III, C-II, D-IV",
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-II, C-III, D-I",
+    "A-IV, B-III, C-I, D-II"
+   ]
+  },
+  "Q39": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. long signed int | I. % lf |\n| B. double | II. % Lf |\n| C. long double | III. % c |\n| D. unsigned character | IV. % ld |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-IV, D-III",
+    "A-IV, B-I, C-II, D-III",
+    "A-III, B-I, C-II, D-IV",
+    "A-I, B-II, C-IV, D-III"
+   ]
+  },
   "Q40": {
-   "note": "No option is strictly right. L₃ is context-sensitive and L₄ is context-free. B is the key's answer."
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. L1 = {aⁿbᵐ \\| n, m ≥ 0} | I. Unrestricted |\n| B. L2 = {aⁿbᵐ \\| (n = m) ≥ 0} | II. Context Sensitive |\n| C. L3 = {aⁿbⁿcⁿdⁿeⁿ \\| n ≥ 1} | III. Regular |\n| D. L4 = {aⁿbⁿcᵐdⁿe² \\| n, m ≥ 0} | IV. Context Free |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-I, C-II, D-IV",
+    "A-III, B-IV, C-I, D-II",
+    "A-III, B-II, C-IV, D-I",
+    "A-II, B-III, C-IV, D-I"
+   ],
+   "note": "L₃ is also context sensitive. It is matched to \"unrestricted\" only because every context-sensitive language is unrestricted too, and L₄ needs II."
   },
-  "Q76": {
-   "note": "Debatable: System V UNIX counts semaphores as an IPC facility too. The key picks D because a semaphore synchronises processes but carries no data."
+  "Q41": {
+   "stem": "The term \"double buffered\" is used in which of the following:",
+   "options": [
+    "Synchronous Communication Interface",
+    "Asynchronous Communication Interface",
+    "Addressing Mode",
+    "Serial Communication"
+   ]
   },
-  "Q85": {
-   "note": "Options A and C are identical in the source, so one of them may be misprinted. The answer, B, is not affected."
+  "Q42": {
+   "stem": "In order to define the relationship between two entity sets, which of the following operations can be used?",
+   "options": [
+    "Concatenation",
+    "Adding",
+    "Cartesian product",
+    "Union"
+   ]
+  },
+  "Q43": {
+   "stem": "What will be the output of the following program\n\n```c\n#include<stdio.h>\nint main ()\n{ int i;\n  for (i = 0; i++<10;)\n    printf (\"%d\", i++);\n  return 0;\n}\n```",
+   "options": [
+    "0 1 2 3 4 5 6 7 8 9",
+    "1 2 3 4 5 6 7 8",
+    "1 3 5 7 9",
+    "2 4 6 8"
+   ]
+  },
+  "Q44": {
+   "stem": "In disk scheduling example, suppose the disk tracks are numbered from 0 to 49. Head is presently positioned at track 15 and requests for tracks 4, 40, 11, 35, 7 and 14 have arrived (in that order). It takes 1 ms to travel from one track to the next adjacent track. Following disk scheduling algorithms are to be executed and total time traversed is to be recorded in ms in ascending order (assume arm-movement toward high numbered request first, wherever needed)\n\nA. FCFS\n\nB. LOOK\n\nC. SSTF\n\nD. SCAN\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "C, B, D, A",
+    "B, A, C, D",
+    "C, D, B, A",
+    "D, B, C, A"
+   ]
+  },
+  "Q45": {
+   "stem": "Consider a linear program {max cᵀx|Ax≤b}. Which of the following statements is true ?",
+   "options": [
+    "the dual program is {min bᵀy|Aᵀy ≤ c, y ≥ 0}",
+    "the dual program is {min bᵀy|Aᵀy ≥ c, y ≥ 0}",
+    "the dual program is {min bᵀy|Aᵀy = c, y ≥ 0}",
+    "the dual program is {max bᵀY|AᵀY = c}"
+   ]
+  },
+  "Q46": {
+   "stem": "Choose the right sequence of stages for data transmission using CSMA/CD.\n\nA. If the channel is clear, the sender sends the data.\n\nB. The sender senses the channel for activity.\n\nC. The sender waits for a random back off time before retransmitting.\n\nD. Collision detection occurs if two devices transmit at the same time.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, D, C",
+    "B, A, D, C",
+    "B, A, C, D",
+    "C, B, A, D"
+   ]
+  },
+  "Q47": {
+   "stem": "Arrange the following in ascending order on the basis of number of district prime numbers in their prime factorization.\n\nA. 729\n\nB. 1001\n\nC. 1111\n\nD. 420\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, C, B, D",
+    "D, A, B, C",
+    "A, B, C, D",
+    "D, A, C, B"
+   ]
+  },
+  "Q48": {
+   "stem": "A problem of size n requires n² bit operations. What is the largest size instance that can be solved in 1 second, if each bit operation is carried out in 10⁻⁹ second?",
+   "options": [
+    "10⁹",
+    "3.16×10⁴",
+    "3.96×10⁷",
+    "2^(10⁹)"
+   ]
+  },
+  "Q49": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Disk Scheduling | I. Round Robin |\n| B. Batch Processing | II. SCAN |\n| C. Time Sharing | III. LIFO |\n| D. Interrupt Processing | IV. FIFO |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-II, D-I",
+    "A-IV, B-III, C-II, D-I",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-I, C-IV, D-III"
+   ]
+  },
+  "Q50": {
+   "stem": "Classifying email as spam, labeling web pages based on their context, voice recognition are the example of which of the following?",
+   "options": [
+    "Reinforcement learning",
+    "Shortest Path Algorithm",
+    "Supervised learning",
+    "Unsupervised learning"
+   ]
+  },
+  "Q51": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Stack | I. First-In-First-Out (FIFO) order |\n| B. Queue | II. Last-In-First-Out (LIFO) order |\n| C. Linked list | III. Nodes with two children ordered |\n| D. Binary search tree | IV. Dynamic size, nodes linked sequentially |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-IV, B-I, C-II, D-III",
+    "A-II, B-I, C-IV, D-III",
+    "A-III, B-IV, C-I, D-II",
+    "A-II, B-I, C-III, D-IV"
+   ]
   },
   "Q52": {
-   "stem": "The combination of selection lines for sending input I₁₄ to the output in the following multiplexer is:\n\n![64 × 1 multiplexer: inputs I0 to I63, selection lines S5 to S0, one output](pyq-papers/img/2026-jun-22-s2/q52.svg)"
+   "stem": "The combination of selection lines for sending input I₁₄ to the output in the following multiplexer is:\n\n![64 × 1 multiplexer: inputs I0 to I63, selection lines S5 to S0, one output](pyq-papers/img/2026-jun-22-s2/q52.svg)",
+   "options": [
+    "001111",
+    "110000",
+    "111100",
+    "001110"
+   ]
+  },
+  "Q53": {
+   "stem": "Match List - I with List - II.\n\n| List I | List II |\n|---|---|\n| A. SMTP | I. Network layer |\n| B. UDP | II. Transport layer |\n| C. Ethernet | III. Application layer |\n| D. IP | IV. Data Link layer |\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A-I, B-II, C-III, D-IV",
+    "A-III, B-II, C-IV, D-I",
+    "A-II, B-III, C-IV, D-I",
+    "A-I, B-II, C-IV, D-III"
+   ]
   },
   "Q54": {
-   "stem": "Consider the following neural network.\n\n![Neural network: inputs 0.5, 0.6 and 0.8 with weights 0.5, −0.8 and 1; bias 0.5](pyq-papers/img/2026-jun-22-s2/q54.svg)\n\nWhat will be the net input yᵢₙ and the final output y, if the activation function is a threshold function defined as follows?\n\nf(x) = 1 if x ≥ 1<br>\nf(x) = 0 if x &lt; 1"
+   "stem": "Consider the following neural network.\n\n![Neural network: inputs 0.5, 0.6 and 0.8 with weights 0.5, −0.8 and 1; bias 0.5](pyq-papers/img/2026-jun-22-s2/q54.svg)\n\nWhat will be the net input yᵢₙ and the final output y, if the activation function is a threshold function defined as follows?\n\nf(x) = 1 if x ≥ 1<br>\nf(x) = 0 if x &lt; 1",
+   "options": [
+    "y_in = 2.03, y = 1",
+    "y_in = 1.53, y = 1",
+    "y_in = 1.07, y = 1",
+    "y_in = 0.57, y = 0"
+   ]
+  },
+  "Q55": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. FDM | I. has four possible Minterms |\n| B. Digital Circuits | II. Frequency Division Multiplexing |\n| C. A Two-Variable function | III. Universal flip-flop |\n| D. J-K flip flop | IV. Combinational or Sequential |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-II, B-I, C-IV, D-III",
+    "A-II, B-IV, C-I, D-III",
+    "A-II, B-III, C-I, D-IV",
+    "A-II, B-I, C-III, D-IV"
+   ]
+  },
+  "Q56": {
+   "stem": "The number of pixel column divided by the number of scan lines that can be displayed by the system, is called",
+   "options": [
+    "Pixmap",
+    "Bitmap",
+    "Aspect ratio",
+    "Depth"
+   ]
+  },
+  "Q57": {
+   "stem": "Which of the following is not a part of the general activation record of a procedure?",
+   "options": [
+    "Local data",
+    "Global data",
+    "Access link",
+    "Temporaries"
+   ]
+  },
+  "Q58": {
+   "stem": "The number of vertices of odd degree in any graph of 'n' vertices with 'e' edges is :",
+   "options": [
+    "odd",
+    "even",
+    "(n − e)",
+    "prime"
+   ]
+  },
+  "Q59": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Waterfall Model | I. Interactive collaboration, customer feedback, rapid releases |\n| B. Agile Methodology | II. Automatic testing, frequent integration, main branch |\n| C. Test-driven Development (TDD) | III. Sequential, fixed steps from requirement to maintenance |\n| D. Continual Integration (CI) | IV. Write tests before code implementation |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-I, C-II, D-IV",
+    "A-II, B-I, C-IV, D-III",
+    "A-I, B-III, C-II, D-IV",
+    "A-III, B-I, C-IV, D-II"
+   ]
+  },
+  "Q60": {
+   "stem": "In the worst case, the smallest number of comparisons required by any sorting algorithm, which does only binary comparisons is",
+   "options": [
+    "⌈log n⌉",
+    "⌈log n!⌉",
+    "⌈log n(n−1)⌉",
+    "2ⁿ"
+   ]
+  },
+  "Q61": {
+   "stem": "The one way propagation delay for a single bit of information (travelling at the speed of light i.e., 3×10⁸ meters per second) over a fiber optic cable from point A to point B, 12000 kilometers apart would be :",
+   "options": [
+    "20 ms",
+    "5 ms",
+    "50 ms",
+    "40 ms"
+   ]
+  },
+  "Q62": {
+   "stem": "Which of the following is/are true for UDP protocol ?\n\nA. It is called Uniform Data Protocol\n\nB. It is called User Datagram Protocol\n\nC. It belongs to Transport Layer\n\nD. It belongs to Network Layer\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A and C only",
+    "B and C only",
+    "A and D only",
+    "B and D only"
+   ]
+  },
+  "Q63": {
+   "stem": "Match the LIST-I with LIST-II\n\nMatch the equivalent propositions in List-I and List-II\n\n| List I | List II |\n|---|---|\n| A. P → (Q → P) | I. (P ∨ Q) ∧ ¬ (P ∧ Q) |\n| B. P → (Q ∨ R) | II. (P ∨ R) → Q |\n| C. (P → Q) ∧ (R → Q) | III. (P → Q) ∨ (P → R) |\n| D. ¬ (P ⇌ Q) | IV. ¬ P → (P → Q) |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-IV, B-II, C-III, D-I",
+    "A-IV, B-III, C-II, D-I",
+    "A-I, B-II, C-III, D-IV",
+    "A-I, B-III, C-II, D-IV"
+   ]
+  },
+  "Q64": {
+   "stem": "Following is not the feature/characteristics of Linked-List allocation of Files in a File system :",
+   "options": [
+    "No space is lost in this allocation to disk fragmentation (except for internal fragmentation in the last block)",
+    "Reading of files or accessing them in Random access is very fast",
+    "Amount of data stored in a block is not in powers of 2 as pointer takes few bytes",
+    "The disadvantages of Linked-List allocation can be overcome by using Table in main memory called FAT"
+   ]
+  },
+  "Q65": {
+   "stem": "A safe expression in relational calculus is one that is guaranteed to yield",
+   "options": [
+    "Finite number of tuples",
+    "Finite number of attributes",
+    "Finite number of null values",
+    "Finite number of indices"
+   ]
+  },
+  "Q66": {
+   "stem": "A doctor knows that the disease Meningitis causes a patient to have a stiff neck say 70% of time. The doctor also knows some unconditional facts : the prior probability that any patient has Meningitis is 1/50,000 and the prior probability that any patient has a stiff neck is 1%. Letting s be the proposition that the patient has a stiff neck and m the proposition that the patient has meningitis, compute the probability P(m/s) using Bayes' rule.",
+   "options": [
+    ".014",
+    ".0014",
+    ".14",
+    ".00014"
+   ]
+  },
+  "Q67": {
+   "stem": "Suppose P (·) is used for power set and ∅ is usual notation of empty set. Arrange following on the basis of their cardinality in non-decreasing order:\n\nA. P ({a, b, {a, b}})\n\nB. P ({∅, a, {a}, {{a}}})\n\nC. P(P(Φ))\n\nD. P(P({a}))\n\nE. P({{a, b}, c})\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "C, D, A, B, E",
+    "D, C, E, A, B",
+    "C, D, E, A, B",
+    "D, C, B, A, E"
+   ]
+  },
+  "Q68": {
+   "stem": "What is the height of the binary search tree obtained by inserting the numbers 40, 60, 50, 37, 52, 15, 8, 22 in the given order",
+   "options": [
+    "4",
+    "3",
+    "2",
+    "1"
+   ]
+  },
+  "Q69": {
+   "stem": "Let R={⟨1, 2⟩, ⟨3, 4⟩, ⟨2, 2⟩} and S={⟨4, 2⟩, ⟨2, 5⟩, ⟨3, 1⟩, ⟨1, 3⟩} be two relations. The composite relation R o S of R and S is :",
+   "options": [
+    "{⟨4, 2⟩, ⟨3, 2⟩, ⟨2, 5⟩}",
+    "{⟨1, 5⟩, ⟨3, 2⟩, ⟨2, 5⟩}",
+    "{⟨1, 3⟩, ⟨3, 1⟩, ⟨2, 5⟩}",
+    "{⟨2, 5⟩, ⟨3, 1⟩, ⟨2, 3⟩, ⟨3, 3⟩}"
+   ]
   },
   "Q70": {
-   "stem": "Which option is the minimum-state DFA of the following?\n\n![DFA with states q0 to q4, and four candidate DFAs](pyq-papers/img/2026-jun-22-s2/q70.svg)"
+   "stem": "Which option is the minimum-state DFA of the following?\n\n![DFA with states q0 to q4, and four candidate DFAs](pyq-papers/img/2026-jun-22-s2/q70.svg)",
+   "options": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)"
+   ]
+  },
+  "Q71": {
+   "stem": "For the reference string: (given that number of frames is 3)\n\n7 0 1 2 0 3 0 4 2 3 0 3 2 1 2 0 1 7 0 1\n\nfor the optimal page replacement algorithm, which of the following will represent the hit ratio?",
+   "options": [
+    "11/20",
+    "10/20",
+    "9/20",
+    "12/20"
+   ]
+  },
+  "Q72": {
+   "stem": "The average memory access time is 130 ns and average time of cache memory is 100 ns. With 75% hit ratio, The average time to access a word is?",
+   "options": [
+    "130 ns",
+    "150 ns",
+    "132.5 ns",
+    "107.5 ns"
+   ],
+   "note": "The key adds up hit and miss times separately. If a miss first checks the cache, the answer is 100 + 0.25 × 130 = 132.5 ns, option C. Read the wording each time."
+  },
+  "Q73": {
+   "stem": "Which of the following ICs has lowest power consumption?",
+   "options": [
+    "ECL",
+    "MOS",
+    "TTL",
+    "CMOS"
+   ]
   },
   "Q74": {
    "stem": "How will the following min-heap appear on inserting the key 32?\n\n![Min-heap, and four candidate heaps](pyq-papers/img/2026-jun-22-s2/q74.svg)",
-   "note": "Heaps (1) and (2) are identical in the original paper too. The answer, C, is not affected."
+   "options": [
+    "(1)",
+    "(2)",
+    "(3)",
+    "(4)"
+   ],
+   "note": "Heaps (1) and (2) are the same in the real paper too. The answer, C, is not affected."
+  },
+  "Q75": {
+   "stem": "What is the maximum bit rate of a noiseless channel with a bandwidth of 2KHz, transmitting a signal with 8 levels",
+   "options": [
+    "12000 bps",
+    "16000 bps",
+    "4000 bps",
+    "32000 bps"
+   ]
+  },
+  "Q76": {
+   "stem": "Which of the following is not an interprocessor communication mechanism in UNIX?",
+   "options": [
+    "Pipes",
+    "Messages",
+    "Shared memory",
+    "Semaphore"
+   ],
+   "note": "Debatable: System V UNIX counts semaphores as an IPC facility too. The key picks D because a semaphore synchronises processes but carries no data."
+  },
+  "Q77": {
+   "stem": "Which of the following are correct about constructors in C++ ?\n\nA. They have the same name as the class.\n\nB. They can return values.\n\nC. They are called automatically when an object is created.\n\nD. They can be overloaded.\n\nE. They can be inherited.\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, B, C & D only",
+    "A, C & D only",
+    "B, C & D only",
+    "C, D & E only"
+   ]
+  },
+  "Q78": {
+   "stem": "A tree is :\n\nA. a circuitless connected graph\n\nB. a connected graph of 'n' vertices with (n−1) edges\n\nC. a circuitless graph of 'n' vertices with (n−1) edges\n\nD. a minimally connected graph\n\nChoose the correct answer from the options given below :",
+   "options": [
+    "A, B and C only",
+    "B, C and D only",
+    "A, B, C and D",
+    "A and B only"
+   ]
+  },
+  "Q79": {
+   "stem": "If f(n) = θ(g(n)) and g(n) = O(h(n)), then which of the following is true ?",
+   "options": [
+    "f(n) = O(h(n))",
+    "f(n) = θ(h(n))",
+    "h(n) = O(f(n))",
+    "h(n) = θ(f(n))"
+   ]
+  },
+  "Q80": {
+   "stem": "Which of the following would be the value of z for the C program code?\n\n```c\nx = 16;\ny = 4;\nz = x >> y;\n```",
+   "options": [
+    "5",
+    "4",
+    "2",
+    "1"
+   ]
+  },
+  "Q81": {
+   "stem": "Simplify the following Boolean expression using 4-variables K-map.\n\nF(A, B, C, D) = Σ m(3, 6, 7, 11, 12, 13, 14, 15)",
+   "options": [
+    "A̅B̅ + B̅C + C̅D̅",
+    "(AB)' + CD̅ + AB̅",
+    "AB + BC + CD",
+    "CD + AC̅ + BD"
+   ]
+  },
+  "Q82": {
+   "stem": "Which of the following additional properties is supposed to be satisfied by a group (G, ∗) to be an abelian group ?",
+   "options": [
+    "Commutative",
+    "Identity",
+    "Inverse",
+    "Associativity"
+   ]
   },
   "Q83": {
-   "stem": "![A triangle on the left of the y axis and its reflected position on the right](pyq-papers/img/2026-jun-22-s2/q83.svg)\n\nThe above figure shows:\n\nA. Reflection of object about x axis.<br>\nB. Reflection of object about y axis.<br>\nC. Reflection of object about x = 0.<br>\nD. Reflection of object about y = 0."
+   "stem": "![A triangle on the left of the y axis and its reflected position on the right](pyq-papers/img/2026-jun-22-s2/q83.svg)\n\nThe above figure shows:\n\nA. Reflection of object about x axis.<br>\nB. Reflection of object about y axis.<br>\nC. Reflection of object about x = 0.<br>\nD. Reflection of object about y = 0.",
+   "options": [
+    "A, D only",
+    "A, C only",
+    "B, C only",
+    "B, D only"
+   ]
+  },
+  "Q84": {
+   "stem": "Which of the following is memory interleaving ?",
+   "options": [
+    "Layering of memory stacks one above the other",
+    "Hierarchy of different type of memories",
+    "Division of memory into multiple modules, allowing the CPU to access multiple modules simultaneously",
+    "Combining different type of memories"
+   ]
+  },
+  "Q85": {
+   "stem": "Consider the following List-I and List-II in context of graph & model.\n\n| List I | List II |\n|---|---|\n| A. Planar Graph | I. Probabilistic Model |\n| B. Bipartite Graph | II. Deterministic Model |\n| C. PERT | III. 4 - Colorable |\n| D. CPM (Critical Path Method) | IV. 2 - Colorable |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-III, B-IV, C-I, D-II",
+    "A-IV, B-III, C-I, D-II",
+    "A-II, B-IV, C-I, D-III",
+    "A-III, B-IV, C-II, D-I"
+   ],
+   "note": "Our source had printed the options in a different order. We follow the real paper, where the right one is A.",
+   "answer": "A"
+  },
+  "Q86": {
+   "stem": "Match the LIST-I with LIST-II\n\n| List I | List II |\n|---|---|\n| A. Data link layer | I. Encryption |\n| B. Network layer | II. Connection Control |\n| C. Transport layer | III. Routing |\n| D. Presentation layer | IV. Framing |\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-III, B-IV, C-II, D-I",
+    "A-IV, B-II, C-III, D-I",
+    "A-IV, B-III, C-II, D-I"
+   ]
+  },
+  "Q87": {
+   "stem": "A binary search tree is obtained by inserting the words \"Mathematics\", \"Physics\", \"Geography\", \"Zoology\", \"Metrology\", \"Geology\", \"Psychology\" and \"Chemistry\" in order. Words are compared by dictionary order. Arrange the following words in increasing order of their level in the tree.\n\nA. Mathematics\n\nB. Zoology\n\nC. Psychology\n\nD. Physics\n\nChoose the correct answer from the options given below:",
+   "options": [
+    "A, D, C, B",
+    "A, C, D, B",
+    "A, D, B, C",
+    "C, B, D, A"
+   ]
+  },
+  "Q88": {
+   "stem": "In open addressing, how are collisions typically resolved ?",
+   "options": [
+    "By probing and finding the next available slot in the table",
+    "By creating a linked list at the point of collision",
+    "By rehashing the entire table",
+    "By storing the colliding elements in a separate array"
+   ]
+  },
+  "Q89": {
+   "stem": "If L1 is a regular language and L2 is a context free language, which of the following statement is correct ?",
+   "options": [
+    "Any subset of L1∪L2 is context free.",
+    "L1∩L2 is a context free language.",
+    "L1∩L2 is a regular language.",
+    "L1∩L2 is accepted by a deterministic push down automatons."
+   ]
+  },
+  "Q90": {
+   "stem": "Which of the following statements maybe false for a decision problem X ∈ NP",
+   "options": [
+    "X can be solved in nondeterministic polynomial time",
+    "X can be solved in exponential time",
+    "X can be solved in polynomial space",
+    "X can be solved in deterministic polynomial time"
+   ]
+  },
+  "Q91": {
+   "stem": "If a project team needs 13 days to completely write the program in FORTRAN and rewriting (converting) the 1% code to assembly language, then the team consists of\n\nIn a particular program, it is found that 1% of the code accounts for 50% of the execution time. To code the program in FORTRAN, it takes 100 man-days. Coding in assembly language is 10 times harder than coding in FORTRAN, but runs 5 times faster. Converting (rewriting) an existing FORTRAN program to an assembly language program is 4 times harder than coding in FORTRAN.",
+   "options": [
+    "13 Programmers",
+    "10 Programmers",
+    "8 Programmers",
+    "100/13 Programmers"
+   ]
+  },
+  "Q92": {
+   "stem": "The entire program is written in FORTRAN. The percentage decrease in the execution time, resulting from rewriting the 1% in assembly language is\n\nIn a particular program, it is found that 1% of the code accounts for 50% of the execution time. To code the program in FORTRAN, it takes 100 man-days. Coding in assembly language is 10 times harder than coding in FORTRAN, but runs 5 times faster. Converting (rewriting) an existing FORTRAN program to an assembly language program is 4 times harder than coding in FORTRAN.",
+   "options": [
+    "20",
+    "32",
+    "40",
+    "60"
+   ]
+  },
+  "Q93": {
+   "stem": "If 99% of the program is written in FORTRAN and the remaining 1% in assembly language, the percentage increase in the programming time compared to writing the entire program in FORTRAN and rewriting (converting) the 1% to assembly language is\n\nIn a particular program, it is found that 1% of the code accounts for 50% of the execution time. To code the program in FORTRAN, it takes 100 man-days. Coding in assembly language is 10 times harder than coding in FORTRAN, but runs 5 times faster. Converting (rewriting) an existing FORTRAN program to an assembly language program is 4 times harder than coding in FORTRAN.",
+   "options": [
+    "10",
+    "5",
+    "13",
+    "8"
+   ]
+  },
+  "Q94": {
+   "stem": "How many days will it take for 2 programmers to write the entire code in FORTRAN and then rewrite the 1% code to assembly language?\n\nIn a particular program, it is found that 1% of the code accounts for 50% of the execution time. To code the program in FORTRAN, it takes 100 man-days. Coding in assembly language is 10 times harder than coding in FORTRAN, but runs 5 times faster. Converting (rewriting) an existing FORTRAN program to an assembly language program is 4 times harder than coding in FORTRAN.",
+   "options": [
+    "52",
+    "53",
+    "54",
+    "55"
+   ]
+  },
+  "Q95": {
+   "stem": "If 99% of the program is written in FORTRAN and the remaining 1% in assembly language, the percentage increase in the execution time, compared to writing the entire program in FORTRAN and rewriting the 1% in assembly language is\n\nIn a particular program, it is found that 1% of the code accounts for 50% of the execution time. To code the program in FORTRAN, it takes 100 man-days. Coding in assembly language is 10 times harder than coding in FORTRAN, but runs 5 times faster. Converting (rewriting) an existing FORTRAN program to an assembly language program is 4 times harder than coding in FORTRAN.",
+   "options": [
+    "0.9",
+    "1",
+    "0.1",
+    "0"
+   ]
+  },
+  "Q96": {
+   "stem": "Find the Follow (A) & Follow (C).\n\nConsider the Following Context Free Grammar (G) :-\n\n```text\nS → A B\nB → +A B | ∈\nA → C D\nD → * C D | ∈\nC → [S] | x\n\nVariable = { S, A, B, C, D }\n\nTerminals = { +, *, [ , ], x }\n```",
+   "options": [
+    "Follow (A) = { ] , $ };   Follow (C) = { +, ], $ };",
+    "Follow (A) = { +, ] , $ };   Follow (C) = { *, + , ], $ };",
+    "Follow (A) = { *, $, [ };   Follow (C) = { *, [, $ };",
+    "Follow (A) = { *, ] , $ };   Follow (C) = { +, ], $ };"
+   ]
+  },
+  "Q97": {
+   "stem": "Identify the correct statement from the following.\n\nConsider the Following Context Free Grammar (G) :-\n\n```text\nS → A B\nB → +A B | ∈\nA → C D\nD → * C D | ∈\nC → [S] | x\n\nVariable = { S, A, B, C, D }\n\nTerminals = { +, *, [ , ], x }\n```",
+   "options": [
+    "The given CFG(G) is Left recursive",
+    "The given CFG(G) needs Left factorization",
+    "[[x * x] + x] is a valid sentence of this grammar",
+    "The given CFG(G) has an SLR(o) Parser as well."
+   ]
+  },
+  "Q98": {
+   "stem": "In the LL(1) Parsing table of the given CFG, how many valid non blank entities will be there in the rows for variables 'B' and 'D' ?\n\nConsider the Following Context Free Grammar (G) :-\n\n```text\nS → A B\nB → +A B | ∈\nA → C D\nD → * C D | ∈\nC → [S] | x\n\nVariable = { S, A, B, C, D }\n\nTerminals = { +, *, [ , ], x }\n```",
+   "options": [
+    "B = 3 entries ;   D = 4 entries",
+    "B = 6 entries ;   D = 5 entries",
+    "B = 2 entries ;   D = 3 entries",
+    "B = 1 entry ;   D = 2 entries"
+   ]
+  },
+  "Q99": {
+   "stem": "What will be the FIRST(S) & FIRST(D)?\n\nConsider the Following Context Free Grammar (G) :-\n\n```text\nS → A B\nB → +A B | ∈\nA → C D\nD → * C D | ∈\nC → [S] | x\n\nVariable = { S, A, B, C, D }\n\nTerminals = { +, *, [ , ], x }\n```",
+   "options": [
+    "FIRST (S) = { + ,[, x };   FIRST (D) = { +, * };",
+    "FIRST (S) = { [,] , x };   FIRST (D) = { +, ∈};",
+    "FIRST (S) = { [, x };   FIRST (D) = {*, ∈};",
+    "FIRST (S) = { [, x, ∈};   FIRST (D) = { *, ∈};"
+   ]
+  },
+  "Q100": {
+   "stem": "The I₀ state of the canonical LR(o) set of the SLR(1) parser of this CFG has how many productions?\n\nConsider the Following Context Free Grammar (G) :-\n\n```text\nS → A B\nB → +A B | ∈\nA → C D\nD → * C D | ∈\nC → [S] | x\n\nVariable = { S, A, B, C, D }\n\nTerminals = { +, *, [ , ], x }\n```",
+   "options": [
+    "3",
+    "4",
+    "5",
+    "6"
+   ],
+   "note": "Our source had changed this question, so its key could not be used. Working out the real question gives 5, option C, which is what we score.",
+   "answer": "C"
   }
  }
 }
