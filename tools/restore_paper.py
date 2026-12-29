@@ -53,7 +53,7 @@ def main(paper):
             if not topic: problems.append(where + ': no topic')
             if not stem: problems.append(where + ': no question text')
             if '](http' in stem: problems.append(where + ': figure still loads from another site')
-            if re.search(r'(?<![\\*])\*(?!\*)', re.sub(r'```.*?```', '', stem, flags=re.S)): problems.append(where + ': unescaped * in the question text')
+            if re.search(r'(?<![\\*])\*(?!\*)', re.sub(r'```.*?```|`[^`\n]*`', '', stem, flags=re.S)): problems.append(where + ': unescaped * in the question text')
             if not why[tag].get(qid): problems.append(where + ': no explanation')
             if '$' in stem: problems.append(where + ': $ in the question text, check how it shows')
             if len({o[1].strip() for o in opts}) < 4 and not f.get('note'): problems.append(where + ': two options are identical')
