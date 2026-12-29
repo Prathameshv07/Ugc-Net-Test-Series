@@ -1,0 +1,20 @@
+{
+ "name": "UGC NET Oct 2022 (8 Oct, Shift 1)",
+ "p2": {
+  "Q7": {"sub": [["D1 + D3 + D5 + D0", "D1 + D3 + D5 + D7"]], "note": "Our source printed D0 as the last term of A0. An octal encoder needs D7 there, so it is corrected here."},
+  "Q10": {"note": "No option is right as printed. Both constraints are equations, so **both** y₁ and y₂ are unrestricted. The key is C."},
+  "Q39": {"note": "Debatable. Most books give splitting and re-assembling a *message* to the **transport** layer (as segments). The key says network layer because of the word “packets”."},
+  "Q40": {"note": "The options should be in **microseconds**. The true total is 165.5 μs."},
+  "Q50": {"sub": [["Superior call", "Supervisor call"]]},
+  "Q54": {"note": "The question leaves out the gap between blocks. The key fits only if the gap is 0.25 inch."},
+  "Q57": {"note": "No option is right. The correct match is A-III, B-IV, C-II, D-I. Option A, the key, has the first two right and the last two swapped."},
+  "Q59": {"note": "The string really has **5** parse trees. Read “two” as “at least two”."},
+  "Q60": {"note": "Doubtful. Alpha-beta pruning can be used at any depth. The key takes the root level and “depends on utility value”."},
+  "Q62": {"sub": [["({a,b},*)", "({a,b},\\*)"], ["a*a=b", "a\\*a=b"], ["a*b = b*a", "a\\*b = b\\*a"]]},
+  "Q75": {"stem": "Match each algorithm with its running-time complexity.\n\n| Algorithm | Complexity |\n|---|---|\n| A. Breadth First Search | I. θ(V+E) |\n| B. Rabin-Karp Algorithm | II. O(V+E) |\n| C. Depth-First Search | III. θ((n−m+1)m) |\n| D. Heap sort (worst case) | IV. O(n²) |\n| E. Quick sort (worst case) | V. O(n lg n) |"},
+  "Q86": {"note": "Debatable. Commas in place of the semicolons in a for loop give a *syntax* error, so D is not a logical error either. The key is B."},
+  "Q87": {"note": "Debatable. Beck's System Software says a load-and-go assembler *can* be one-pass or two-pass, which would make R true. The key treats R as false."},
+  "Q91": {"note": "Options A and C are the same in our source, so both are accepted."},
+  "Q99": {"note": "The key uses a window of 2⁶ = 64. Go-Back-N allows only 2⁶ − 1 = 63, which gives 0.578 (option C)."}
+ }
+}
