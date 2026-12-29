@@ -1,0 +1,13 @@
+{
+ "name": "UGC NET Nov 2021 (26 Nov, Shift 2)",
+ "missing": {"p2": [27, 36]},
+ "p1": {
+  "Q9": {"note": "Sources differ. The key here is A (MHRD and Google), but another key we saw gives B (MHRD and Microsoft), which helped build the first version."},
+  "Q48": {"note": "The key accepts all four options. The passage best supports C."}
+ },
+ "p2": {
+  "Q26": {"note": "The key counts n as **all** vertices, including the hub. If n counts only the rim, as in Rosen's book, the same graph is called W₃ and the answer would be 3."},
+  "Q66": {"note": "The key works only for a **B⁺ tree**, where internal nodes have no record pointers."},
+  "Q100": {"note": "In modulo-2 arithmetic x + 1 and x − 1 are the same, so B says the same thing. The key is A."}
+ }
+}

@@ -7,6 +7,7 @@ var PYQ_PAPERS = [   // this week's paper goes on top
   { id: '2019-dec-04-s1', name: 'December 2019', session: '4 December 2019, Shift 1' },
   { id: '2020-nov-11-s2', name: 'November 2020', session: '11 November 2020, Shift 2',
     missing: [61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 81, 83, 85, 87, 89, 90] },
+  { id: '2021-nov-26-s2', name: 'November 2021', session: '26 November 2021, Shift 2', missing: [27, 36] },   // figures not usable
   { id: '2023-jun-17-s1', name: 'June 2023', session: '17 June 2023, Shift 1', sets: false }   // Sunday mock, 10 January
 ];
 

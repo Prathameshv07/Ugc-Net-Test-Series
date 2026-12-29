@@ -36,6 +36,7 @@ def main(paper):
         for label, body in zip(parts[1::2], parts[2::2]):
             qid, _, kind = label.partition(' - ')
             q.setdefault(qid, {})[kind or 'stem'] = body.strip()
+        for n in fx.get('missing', {}).get(tag, []): q.pop('Q%d' % n, None)      # left out on purpose: text or figure is not readable
         out = ['<!-- %s · Paper %s. Made by tools/restore_paper.py -->\n' % (fx['name'], tag[1])]
         fixes = fx.get(tag, {})
         for qid, d in q.items():
