@@ -1,0 +1,147 @@
+{
+ "name": "UGC NET Jan 2025 (6 Jan, Shift 1)",
+ "missing": {
+  "p2": [
+   91
+  ]
+ },
+ "p1": {
+  "Q9": {
+   "note": "The key looks wrong. DELHI is coded by position + 1 (D = 4 → 5, E = 5 → 6, …). By the same rule MUMBAI = 14 22 14 3 2 10, which is option A. The key is C."
+  },
+  "Q24": {
+   "stem": "Sound with frequencies below and above the audible frequency range are known as:\n\nA. Feeble sound\n\nB. Infrasound\n\nC. Parasound\n\nD. Ultrasound\n\nChoose the correct answer from the options given below:"
+  },
+  "Q34": {
+   "note": "The key looks wrong. The Associated Press began in 1846, so it comes first: A, B, C, E, D, option A. The key is D."
+  },
+  "Q46": {
+   "stem": "Cardiac myopathy is a medical condition related to\n\nA radical new surgery procedure, laughed at not long ago, is holding out fresh hope for patients of cardiac myopathy, or enlargement of the heart. The technique, now in India, allows patients to go home two weeks after the operation, to lead a near-normal sedentary life. Cardiac myopathy is a condition that has a variety of causative factors. An attack from one of the 20 identified viruses, parasite infection, long-term alcohol abuse and blood pressure could bring it on, and in rare cases, it could follow child birth and is even known to run in families. The condition is marked by an increase in the size of the heart's chambers and a decrease in the efficiency of pumping."
+  },
+  "Q47": {
+   "stem": "Which of the following is incorrect about causative factors of cardiac myopathy?\n\nA radical new surgery procedure, laughed at not long ago, is holding out fresh hope for patients of cardiac myopathy, or enlargement of the heart. The technique, now in India, allows patients to go home two weeks after the operation, to lead a near-normal sedentary life. Cardiac myopathy is a condition that has a variety of causative factors. An attack from one of the 20 identified viruses, parasite infection, long-term alcohol abuse and blood pressure could bring it on, and in rare cases, it could follow child birth and is even known to run in families. The condition is marked by an increase in the size of the heart's chambers and a decrease in the efficiency of pumping."
+  },
+  "Q48": {
+   "stem": "In patients suffering from cardiac myopathy there is\n\nA radical new surgery procedure, laughed at not long ago, is holding out fresh hope for patients of cardiac myopathy, or enlargement of the heart. The technique, now in India, allows patients to go home two weeks after the operation, to lead a near-normal sedentary life. Cardiac myopathy is a condition that has a variety of causative factors. An attack from one of the 20 identified viruses, parasite infection, long-term alcohol abuse and blood pressure could bring it on, and in rare cases, it could follow child birth and is even known to run in families. The condition is marked by an increase in the size of the heart's chambers and a decrease in the efficiency of pumping."
+  },
+  "Q50": {
+   "stem": "Which of the following is true about cardiac myopathy surgery?\n\nA radical new surgery procedure, laughed at not long ago, is holding out fresh hope for patients of cardiac myopathy, or enlargement of the heart. The technique, now in India, allows patients to go home two weeks after the operation, to lead a near-normal sedentary life. Cardiac myopathy is a condition that has a variety of causative factors. An attack from one of the 20 identified viruses, parasite infection, long-term alcohol abuse and blood pressure could bring it on, and in rare cases, it could follow child birth and is even known to run in families. The condition is marked by an increase in the size of the heart's chambers and a decrease in the efficiency of pumping."
+  }
+ },
+ "p2": {
+  "Q2": {
+   "note": "The key fits n = 4 only. Kₙ and Wₙ tie at n = 5 (10 edges each), and from n = 6 the complete graph has more edges than the wheel."
+  },
+  "Q6": {
+   "stem": "Which of the following is the complement of the Boolean function A′B + CD′ + A′B + CD′?"
+  },
+  "Q7": {
+   "note": "Read this as “best among the listed points”. The real maximum is at (20, 0), where z = 600."
+  },
+  "Q17": {
+   "note": "The key looks wrong. The usual order (Morris Mano) is save, check flag, service, restore, interrupt on = A, D, C, E, B, option D. The key is B."
+  },
+  "Q21": {
+   "note": "NTA dropped this question (marks to all). All four descriptions are true, but no option has all four."
+  },
+  "Q22": {
+   "note": "Debatable. A neural network *can* be simulated on an ordinary computer, so statement B is also true. The key is A, C and D only."
+  },
+  "Q24": {
+   "sub": [
+    [
+     "Quick play",
+     "Quick play (that is, quick plan)"
+    ]
+   ]
+  },
+  "Q30": {
+   "stem": "Which of the following statements are true about the sets?\n\nA. 0 ∈ ∅\n\nB. ∅ ∈ {0}\n\nC. ∅ ∈ {∅}\n\nD. {∅} ∈ {∅}\n\nE. {∅} ⊂ {∅, {∅}}\n\nChoose the correct answer from the options given below:"
+  },
+  "Q34": {
+   "stem": "Which of the following do not represent a memory-reference instruction? (The first bit is the mode, the next three bits are the opcode, the rest is the address field.)\n\nA. mode = 1, opcode = 010\n\nB. mode = 0, opcode = 111\n\nC. mode = 1, opcode = 111\n\nD. mode = 1, opcode = 110\n\nE. mode = 1, opcode = 001\n\nChoose the correct answer from the options given below:",
+   "note": "The key looks wrong. In Mano's basic computer only opcode **111** is not a memory reference, so the answer should be B and C, option A. The key is B."
+  },
+  "Q37": {
+   "note": "(11011)₂ = 27 = (33) in base **8**, not base 16. The match still works by elimination."
+  },
+  "Q47": {
+   "stem": "Consider the following graph of disk scheduling and identify the algorithm it represents.\n\nQueue: 84, 125, 11, 36, 170, 20, 172, 45. The disk has cylinders 0 to 199.\n\nThe head starts at 28 and the graph visits, in order: 28 → 36 → 45 → 84 → 125 → 170 → 172 → 11 → 20."
+  },
+  "Q48": {
+   "stem": "Given the following processes with their times and priority (lower number indicates higher priority):\n\n| Process | Burst time | Priority |\n|---|---|---|\n| P1 | 10 | 3 |\n| P2 | 1 | 1 |\n| P3 | 2 | 4 |\n| P4 | 1 | 5 |\n| P5 | 5 | 2 |\n\nWhich of the following is the value of average waiting time using the priority scheduling algorithm?"
+  },
+  "Q62": {
+   "note": "Strictly, grammar B has every rule as two variables or one terminal, so only B is in CNF."
+  },
+  "Q71": {
+   "stem": "Choose the correct statement(s).\n\nA. A problem which is NP-Complete will have the property that it can be solved in polynomial time iff all other NP-complete problems can also be solved in polynomial time.\n\nB. All NP-complete problems are NP-hard problems.\n\nC. If an NP-hard problem can be solved in polynomial time, then all NP-complete problems can be solved in polynomial time.\n\nD. All NP-hard problems are not NP-complete.\n\nChoose the correct answer from the options given below:"
+  },
+  "Q72": {
+   "stem": "Which language is accepted by the Turing machine with this transition function?\n\n- δ(q0, a) = (q1, x, R)\n- δ(q1, a) = (q1, a, R)\n- δ(q1, y) = (q1, y, R)\n- δ(q1, b) = (q2, y, L)\n- δ(q2, y) = (q2, y, L)\n- δ(q2, a) = (q2, a, L)\n- δ(q2, x) = (q0, x, R)\n- δ(q0, y) = (q3, y, R)\n- δ(q3, y) = (q3, y, R)\n- δ(q3, □) = (qf, □, R)",
+   "options": [
+    "L = {aⁿbⁿ | n ≥ 0}",
+    "L = {aⁿbⁿ | n ≥ 1}",
+    "L = {aⁿbⁿ | n > 0}",
+    "L = {aⁿbⁿ | n > 1}"
+   ],
+   "answer": "B, C",
+   "note": "Options B and C mean the same thing, so both are accepted. The key is B."
+  },
+  "Q81": {
+   "note": "No option is right. Type 2 goes with GNF and Type 3 with linear grammar: A-IV, B-III, C-II, D-I. The key is D."
+  },
+  "Q83": {
+   "stem": "Which of the following graphs is/are planar?\n\n![Three graphs. A: a triangle a-d-f with midpoints b, c, e and two crossing lines b-f and c-d. B: six vertices, ten edges. C: nine vertices, fifteen edges](pyq-papers/img/2025-jan-06-s1/q83.svg)\n\nChoose the most appropriate answer from the options given below:",
+   "note": "The key looks wrong. Checked by computer: A **and** B are planar, and only C isn't. That is option D. The key is C."
+  },
+  "Q86": {
+   "options": [
+    "A-IV, B-III, C-I, D-II",
+    "A-III, B-I, C-II, D-IV",
+    "A-III, B-I, C-IV, D-II",
+    "A-II, B-III, C-I, D-IV"
+   ]
+  },
+  "Q92": {
+   "stem": "Which of the following finite automata is correct for the machine described below?\n\n**Machine.** A machine is represented by states Q, input alphabet Σ, transition function δ, initial state q₀ and final state F. It accepts all the strings over Σ = {a, b} which start and end with any combination of the alphabet and in which abb lies as a substring.\n\n![Four automata labelled A to D](pyq-papers/img/2025-jan-06-s1/q92.svg)",
+   "options": [
+    "Automaton (A)",
+    "Automaton (B)",
+    "Automaton (C)",
+    "Automaton (D)"
+   ]
+  },
+  "Q93": {
+   "stem": "Which of the following is a DFA for the language accepted by the machine described below?\n\n**Machine.** A machine is represented by states Q, input alphabet Σ, transition function δ, initial state q₀ and final state F. It accepts all the strings over Σ = {a, b} which start and end with any combination of the alphabet and in which abb lies as a substring.\n\n![Four automata labelled A to D](pyq-papers/img/2025-jan-06-s1/q93.svg)",
+   "options": [
+    "Automaton (A)",
+    "Automaton (B)",
+    "Automaton (C)",
+    "Automaton (D)"
+   ]
+  },
+  "Q94": {
+   "stem": "Which of the following regular expressions represents the language of the machine described below?\n\n**Machine.** A machine is represented by states Q, input alphabet Σ, transition function δ, initial state q₀ and final state F. It accepts all the strings over Σ = {a, b} which start and end with any combination of the alphabet and in which abb lies as a substring."
+  },
+  "Q95": {
+   "stem": "Which of the following grammars represents the language accepted by the machine described below?\n\n**Machine.** A machine is represented by states Q, input alphabet Σ, transition function δ, initial state q₀ and final state F. It accepts all the strings over Σ = {a, b} which start and end with any combination of the alphabet and in which abb lies as a substring."
+  },
+  "Q96": {
+   "stem": "What is the average waiting time for these processes with the non-preemptive Shortest Job First (SJF) scheduling algorithm?\n\n| Process | Arrival time (ms) | Burst time (ms) |\n|---|---|---|\n| P₁ | 0 | 5 |\n| P₂ | 2 | 3 |\n| P₃ | 2 | 2 |\n| P₄ | 5 | 3 |\n| P₅ | 6 | 1 |"
+  },
+  "Q98": {
+   "stem": "Find the average weighted turnaround time for these processes using the Highest Response Ratio Next (HRN) algorithm.\n\n| Process | Arrival time (ms) | Burst time (ms) |\n|---|---|---|\n| P₁ | 0 | 5 |\n| P₂ | 2 | 3 |\n| P₃ | 2 | 2 |\n| P₄ | 5 | 3 |\n| P₅ | 6 | 1 |"
+  },
+  "Q99": {
+   "stem": "When we apply the Shortest Job First (SJF) scheduling algorithm, a process may face partial starvation and wait for a longer time to execute. Which one of the following algorithms addresses this problem?",
+   "note": "Debatable. **Highest Response Ratio Next** (C) was designed exactly for this, as a waiting job's ratio keeps growing. Round Robin also prevents starvation, and it is the key."
+  },
+  "Q100": {
+   "stem": "What is the average turnaround time for these processes with the First Come First Serve (FCFS) scheduling algorithm?\n\n| Process | Arrival time (ms) | Burst time (ms) |\n|---|---|---|\n| P₁ | 0 | 5 |\n| P₂ | 2 | 3 |\n| P₃ | 2 | 2 |\n| P₄ | 5 | 3 |\n| P₅ | 6 | 1 |"
+  },
+  "Q69": {
+   "note": "Options B and D are the same in our source. It doesn't affect the answer."
+  }
+ }
+}
