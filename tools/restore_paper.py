@@ -46,6 +46,7 @@ def main(paper):
                 if old_s not in stem: problems.append(where + ': correction text not found: ' + old_s)
                 stem = stem.replace(old_s, new_s)
             opts = re.findall(r'^\(([A-E])\)\s*(.*)$', d.get('Options', ''), flags=re.M)
+            if 'options' in f: opts = list(zip('ABCD', f['options']))
             ans = re.search(r'\*\*Answer:\*\*[ \t]*(.*)', d.get('Hint', ''))
             topic = re.search(r'\*\*Topic:\*\*[ \t]*(.*)', d.get('Hint', ''))
             if [o[0] for o in opts] != list('ABCD') or not all(o[1].strip() for o in opts): problems.append(where + ': options are not A-D')
@@ -64,7 +65,9 @@ def main(paper):
                     '**Source:** %s · Paper %s · %s' % (fx['name'], tag[1], qid), '']
             if f.get('note'): out += ['> **⚠ Note:** ' + f['note'], '']
             out += [why[tag].get(qid, ''), '']
-        if len(q) != EXPECT[tag]: problems.append('%s: %d questions, expected %d' % (tag, len(q), EXPECT[tag]))
+        gone = sorted(set(range(1, EXPECT[tag] + 1)) - {int(k[1:]) for k in q})
+        if gone != fx.get('missing', {}).get(tag, []): problems.append('%s: question numbers missing: %s' % (tag, gone))
+        if len(q) + len(gone) != EXPECT[tag]: problems.append('%s: %d questions, expected %d' % (tag, len(q), EXPECT[tag] - len(gone)))
         for k in set(fixes) - set(q): problems.append('%s: fix for missing %s' % (tag, k))
         path = os.path.join(ROOT, 'pyq-papers', '%s-%s.md' % (paper, tag))
         open(path, 'w', encoding='utf-8').write('\n'.join(out))

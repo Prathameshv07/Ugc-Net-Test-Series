@@ -1,0 +1,23 @@
+{
+ "name": "UGC NET Nov 2020 (11 Nov, Shift 2)",
+ "missing": {"p2": [61, 62, 63, 64, 65, 66, 67, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 81, 83, 85, 87, 89, 90]},
+ "p1": {
+  "Q5": {"note": "The key is the simple average of the six percentages. Counting actual students gives 1,310 out of 3,310 = 39.6%, which isn't in the options."},
+  "Q21": {"note": "E being a *grandson* is assumed. The question never says whether E is a boy or a girl."},
+  "Q23": {"note": "Only C follows. A (“All pencils are pens”) does not follow from “some pens are pencils”. No option has C alone, and the key is A."},
+  "Q36": {"note": "Doubtful. The Kyoto Protocol was also legally binding on its parties, which points to option C. The key is B."},
+  "Q37": {"note": "Debatable. Burning biomass can release as much CO₂ per unit of energy as fossil fuel. The key treats R as true."}
+ },
+ "p2": {
+  "Q20": {"note": "Debatable. Many books put restructuring under *preventive* maintenance. The key is perfective."},
+  "Q30": {"note": "Doubtful. Syntax trees, three-address code and postfix are all intermediate forms, and quadruples are a way to store three-address code. The key is A."},
+  "Q48": {"sub": [["they belong to different transactions.", "they belong to different transactions.\nD. (missing in our source)"]]},
+  "Q52": {"sub": [["is O(g(n)) if and only if", "is θ(g(n)) if and only if"]], "note": "Our source printed O in the question. The statement is the standard rule for **θ**, so it is corrected here."},
+  "Q68": {"stem": "Match List I with List II, with reference to the CMM developed by the Software Engineering Institute (SEI).\n\n| List I | List II |\n|---|---|\n| A. Initial | I. Process measurement |\n| B. Repeatable | II. Process definition |\n| C. Defined | III. Project management |\n| D. Managed | IV. Ad hoc |",
+   "options": ["A-III, B-IV, C-II, D-I", "A-IV, B-III, C-I, D-II", "A-IV, B-III, C-II, D-I", "A-III, B-IV, C-I, D-II"]},
+  "Q80": {"stem": "Given below are two statements:\n\nStatement I: 5 divides n⁵ − n whenever n is a nonnegative integer.\n\nStatement II: 6 divides n³ − n whenever n is a nonnegative integer.\n\nChoose the correct answer from the options given below."},
+  "Q84": {"stem": "Assuming that the system call fork() never fails, consider the following C programs P1 and P2 executed on a UNIX/Linux system:\n\n```\n/* P1 */\nint main() {\n  fork();\n  fork();\n  fork();\n  printf(\"Happy\\n\");\n}\n\n/* P2 */\nint main() {\n  fork();\n  printf(\"Happy\\n\");\n  fork();\n  printf(\"Happy\\n\");\n  fork();\n  printf(\"Happy\\n\");\n}\n```\n\nStatement I: P1 displays \"Happy\" 8 times.\n\nStatement II: P2 displays \"Happy\" 12 times.\n\nChoose the correct answer from the options given below."},
+  "Q86": {"stem": "Let G be a simple undirected graph, T_D be a DFS tree on G, and T_B be a BFS tree on G. Consider the following statements.\n\nStatement I: No edge of G is a cross edge with respect to T_D.\n\nStatement II: For every edge (u, v) of G, if u is at depth i and v is at depth j in T_B, then |i − j| = 1.\n\nChoose the correct answer from the options given below."},
+  "Q88": {"stem": "Given below are two statements:\n\nThe laws of nature put two fundamental limits on the data rate of a channel.\n\nStatement I: The H. Nyquist limit restricts the number of independent samples per second to twice the bandwidth in a noiseless channel.\n\nStatement II: Shannon's major result about a noisy channel is that the maximum data rate of a channel whose bandwidth is H Hz, and whose signal-to-noise ratio is S/N, is given by: maximum number of bits/sec = H log₂(1 + S/N).\n\nChoose the correct answer from the options given below."}
+ }
+}
