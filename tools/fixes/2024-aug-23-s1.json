@@ -1,0 +1,56 @@
+{
+ "name": "UGC NET Aug 2024 (23 Aug, Shift 1)",
+ "p1": {
+  "Q25": {
+   "note": "Not checked. We could not find one coding rule that fits all four words, so don't spend time on this one."
+  },
+  "Q30": {
+   "note": "Doubtful. Standard books (Chatterjee and Datta) say that *Vedantins* take the universal as the main meaning (D), while Samkhya takes the individual. The key is A."
+  },
+  "Q41": {
+   "note": "The key looks wrong. From east to west: Vikramshila (Bhagalpur), Nalanda, Shardapeeth, Takshashila = C, B, D, A, option D. The key is B."
+  },
+  "Q43": {
+   "answer": "A, C",
+   "note": "Options A and C are the same, so both are accepted. The key is C."
+  }
+ },
+ "p2": {
+  "Q6": {
+   "stem": "Consider the function in C code :\n\n```\nCal(a, b) {\nif( b!=1 ) {\nif( a!=1 ) {\nprintf(\"*\");\nCal(a/2,b);\n}\nelse {\nb=b-1;\nCal(10,b);\n}\n}\n}\n```\n\nHow many times is \\* going to be printed if the function is called with Cal(10, 10)?"
+  },
+  "Q12": {
+   "stem": "Consider the following C program :\n\n```\n#include<stdio.h>\nint main() {\nint x[] = {2,4,6,8,10};\nint a, b=0, *y=x+4;\nfor( a=0; a<5; a++) {\nb = b +(*y-a) - *(y-a);\n}\nprintf(\"%d\\n\",b);\nreturn 0;\n}\n```\n\nWhat will be the output of the above C program?"
+  },
+  "Q42": {
+   "stem": "```\n#include<iostream.h>\nusing namespace std;\nvoid swap(int &x, int &y)\n{\nint temp=x;\nx=y;\ny=temp;\n}\nint main()\n{\nint a=5, b=10;\nswap(a,b);\nswap(a,b);\ncout<<a<<\" \"<<b;\nreturn 0;\n}\n```\n\nWhat will be the output of the above code?"
+  },
+  "Q50": {
+   "stem": "Consider the following C code:\n\n```\n#include<stdio.h>\nint temp =0;\nint fun(int x, int y)\n{\nint z; temp++;\nif(y==3) return (x*x*x);\nelse {\nz=fun(x,y/3);\nreturn (z*z*z);\n}\n}\nint main() {\nfun(4,81);\nprintf(\"%d\",temp);\n}\n```\n\nWhat will be the output of the above code?"
+  },
+  "Q76": {
+   "stem": "```\n#include<stdio.h>\nvoid main()\n{\nint arr[ ] = {1, 2, 3, 4, 5};\nint *p = arr;\nprintf(\"%d\", *p++);\nprintf(\"%d\", *(p+1));\n}\n```\n\nFind the output of the above code."
+  },
+  "Q41": {
+   "note": "The key looks wrong. A splits cleanly into (V,W,X), (W,Y) and (Y,Z). It is C and D that lose VW → X when they are put into BCNF. The key is A."
+  },
+  "Q49": {
+   "options": [
+    "L₁ ∩ L₂ is context free",
+    "L₁ ∩ L₂ is regular",
+    "L₁ ∩ L₂ is recursively enumerable",
+    "L₁ ∩ L₂ is context sensitive"
+   ],
+   "note": "D is also true, and it is the stronger statement, since every CFL is context sensitive and those languages are closed under intersection. The key is C."
+  },
+  "Q86": {
+   "note": "The key looks wrong. T(n/2) + 1 grows as log n, so it can only match O(n), and 2T(n/2) + 1 is exactly θ(n). That gives A-I, B-IV, C-III, D-II, option A. The key is C."
+  },
+  "Q88": {
+   "note": "Doubtful. 1024 ÷ 16 = 64 rounds, and 64 × 5 = **320** cycles, which isn't an option. The key, 80, is 16 × 5."
+  },
+  "Q1": {
+   "plain_dollar": true
+  }
+ }
+}

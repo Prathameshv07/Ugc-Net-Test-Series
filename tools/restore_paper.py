@@ -52,6 +52,7 @@ def main(paper):
             opts = re.findall(r'^\(([A-E])\)\s*(.*)$', d.get('Options', ''), flags=re.M)
             if 'options' in f: opts = list(zip('ABCD', f['options']))
             ans = re.search(r'\*\*Answer:\*\*[ \t]*(.*)', d.get('Hint', ''))
+            if 'answer' in f: ans = ['', f['answer']]     # only when two options are the same text
             topic = re.search(r'\*\*Topic:\*\*[ \t]*(.*)', d.get('Hint', ''))
             if [o[0] for o in opts] != list('ABCD') or not all(o[1].strip() for o in opts): problems.append(where + ': options are not A-D')
             if not ans or not re.fullmatch(r'[A-D](, [A-D])*', ans[1].strip()): problems.append(where + ': no valid answer')
