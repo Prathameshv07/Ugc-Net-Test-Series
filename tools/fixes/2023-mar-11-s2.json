@@ -1,0 +1,74 @@
+{
+ "name": "UGC NET Mar 2023 (11 Mar, Shift 2)",
+ "missing": {
+  "p2": [
+   82
+  ]
+ },
+ "p1": {},
+ "p2": {
+  "Q25": {
+   "note": "The key counts **rooted, labelled** trees. For ordinary labelled trees Cayley's formula gives nⁿ⁻², which isn't an option."
+  },
+  "Q55": {
+   "note": "Debatable. The Open Source Definition does allow selling the software. The key still marks C as the false one."
+  },
+  "Q58": {
+   "sub": [
+    [
+     "aa*bb*cc*dd*",
+     "aa\\*bb\\*cc\\*dd\\*"
+    ]
+   ]
+  },
+  "Q73": {
+   "stem": "Match List I (grammar) with List II (length of the strings it generates).\n\n| List I | List II |\n|---|---|\n| A. S→aSa \\| aa | I. (2n × 3) − 4, n ≥ 1 |\n| B. S→aaSaa \\| aa | II. 2n, n ≥ 1 |\n| C. S→aaaSaaa \\| aa | III. (4 × 2n) − 6, n ≥ 1 |\n| D. S→aaaaSaaaa \\| aa | IV. (2 × 2n) − 2, n ≥ 1 |",
+   "note": "Our source printed 2ⁿ for 2n, and a shorter line IV. Only the values shown here fit the grammars, so they are corrected."
+  },
+  "Q76": {
+   "note": "Strictly, no polynomial algorithm for integer programming is *known*; it can't exist only if P ≠ NP. The key takes A as true."
+  },
+  "Q96": {
+   "sub": [
+    [
+     "(q2,X1,R)",
+     "(q3,X1,R)"
+    ]
+   ],
+   "note": "In Q96 to Q100, our source printed the q2/X1 cell as (q2,X1,R). That would make the machine loop for ever, so it is corrected to (q3,X1,R)."
+  },
+  "Q97": {
+   "sub": [
+    [
+     "(q2,X1,R)",
+     "(q3,X1,R)"
+    ]
+   ]
+  },
+  "Q98": {
+   "sub": [
+    [
+     "(q2,X1,R)",
+     "(q3,X1,R)"
+    ]
+   ]
+  },
+  "Q99": {
+   "sub": [
+    [
+     "(q2,X1,R)",
+     "(q3,X1,R)"
+    ]
+   ],
+   "note": "Doubtful. When q5 meets Y1 it must turn right and go to q3 for the next b, which is (q3,Y1,R), option B. With the key, (q5,Y1,L), the machine gets stuck."
+  },
+  "Q100": {
+   "sub": [
+    [
+     "(q2,X1,R)",
+     "(q3,X1,R)"
+    ]
+   ]
+  }
+ }
+}
