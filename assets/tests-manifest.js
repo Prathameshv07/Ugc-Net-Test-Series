@@ -10,6 +10,7 @@ var PYQ_PAPERS = [   // this week's paper goes on top
   { id: '2021-nov-26-s2', name: 'November 2021', session: '26 November 2021, Shift 2', missing: [27, 36] },   // figures not usable
   { id: '2022-oct-08-s1', name: 'October 2022', session: '8 October 2022, Shift 1' },
   { id: '2023-mar-11-s2', name: 'March 2023 (11 March)', session: '11 March 2023, Shift 2', missing: [82] },   // graph has no weights in our source
+  { id: '2023-mar-15-s1', name: 'March 2023 (15 March)', session: '15 March 2023, Shift 1', missing: [81, 100] },   // 81: no figure, 100: no text
   { id: '2023-jun-17-s1', name: 'June 2023', session: '17 June 2023, Shift 1', sets: false }   // Sunday mock, 10 January
 ];
 

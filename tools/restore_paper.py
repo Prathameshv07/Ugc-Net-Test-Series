@@ -20,6 +20,9 @@ def esc_option(s):
     s = re.sub(r'(?<!\\)\*', r'\\*', s)
     return s.replace('$', '<span>$</span>')    # one $ per element can't pair up as KaTeX maths
 
+def money(s):                                    # a plain $ in our own text must not start KaTeX maths; code is left alone
+    return re.sub(r'(```.*?```|`[^`\n]*`)|\$', lambda m: m[1] or '<span>$</span>', s, flags=re.S)
+
 def main(paper):
     fx_path = os.path.join(ROOT, 'tools', 'fixes', paper + '.json')
     fx = json.load(open(fx_path, encoding='utf-8'))
@@ -57,15 +60,16 @@ def main(paper):
             if '](http' in stem: problems.append(where + ': figure still loads from another site')
             if re.search(r'(?<![\\*])\*(?!\*)', re.sub(r'```.*?```|`[^`\n]*`', '', stem, flags=re.S)): problems.append(where + ': unescaped * in the question text')
             if not why[tag].get(qid): problems.append(where + ': no explanation')
-            if '$' in stem: problems.append(where + ': $ in the question text, check how it shows')
+            if f.get('plain_dollar'): stem = money(stem)
+            if '$' in stem.replace('<span>$</span>', ''): problems.append(where + ': $ in the question text, check how it shows')
             if len({o[1].strip() for o in opts}) < 4 and not f.get('note'): problems.append(where + ': two options are identical')
             out += ['## ' + qid, stem, '', '## %s - Options' % qid]
             out += ['(%s) %s' % (a, esc_option(t)) for a, t in opts]
             out += ['', '## %s - Hint' % qid, '**Answer:** ' + (ans[1].strip() if ans else ''),
                     '**Topic:** ' + (topic[1].strip() if topic else ''),
                     '**Source:** %s · Paper %s · %s' % (fx['name'], tag[1], qid), '']
-            if f.get('note'): out += ['> **⚠ Note:** ' + f['note'], '']
-            out += [why[tag].get(qid, ''), '']
+            if f.get('note'): out += ['> **⚠ Note:** ' + money(f['note']), '']
+            out += [money(why[tag].get(qid, '')), '']
         gone = sorted(set(range(1, EXPECT[tag] + 1)) - {int(k[1:]) for k in q})
         if gone != fx.get('missing', {}).get(tag, []): problems.append('%s: question numbers missing: %s' % (tag, gone))
         if len(q) + len(gone) != EXPECT[tag]: problems.append('%s: %d questions, expected %d' % (tag, len(q), EXPECT[tag] - len(gone)))
